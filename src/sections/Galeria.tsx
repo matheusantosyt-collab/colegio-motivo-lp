@@ -1,3 +1,4 @@
+import { SplitText } from '../components/SplitText'
 import { useState } from 'react'
 import { motion, type PanInfo } from 'motion/react'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
@@ -27,7 +28,7 @@ export function Galeria() {
       <div className="mx-auto grid max-w-6xl items-center gap-14 md:grid-cols-2">
         <Reveal>
           <p className="eyebrow text-brand-ink">Vida no Motivo</p>
-          <h2 className="section-title mt-3">Um pouco do nosso <span className="text-navy">dia a dia.</span></h2>
+          <SplitText className="section-title mt-3" parts={[['Um pouco do nosso '], ['dia a dia.', 'text-navy']]} />
           <p className="mt-4 max-w-md">
             Escolinhas, projetos, eventos e o dia a dia em sala. Um pouco do que acontece dentro das nossas unidades.
           </p>
@@ -38,7 +39,10 @@ export function Galeria() {
             <button type="button" onClick={next} aria-label="Próxima foto" className="hairline grid size-11 place-items-center rounded-full bg-white text-navy transition hover:bg-brand hover:text-white">
               <ChevronRight className="size-5" strokeWidth={2.25} />
             </button>
-            <p className="ml-2 text-sm font-semibold text-ink" aria-live="polite">{atual.legenda}</p>
+            <p className="ml-2 text-sm font-semibold text-ink" aria-live="polite">
+              <span className="mr-2 font-mono text-brand-ink tabular-nums">0{order[0] + 1}/0{fotos.length}</span>
+              {atual.legenda}
+            </p>
           </div>
         </Reveal>
 

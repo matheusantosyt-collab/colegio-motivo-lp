@@ -1,3 +1,4 @@
+import { SplitText } from '../components/SplitText'
 import { MapPin, Phone, Rotate3d } from 'lucide-react'
 import { Reveal } from '../components/Reveal'
 import { content } from '../content'
@@ -9,9 +10,7 @@ export function Unidades() {
         <Reveal className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="eyebrow text-brand-ink">Nossas unidades</p>
-            <h2 className="section-title mt-3 max-w-xl">
-              Perto de você em <span className="text-navy">Recife, Caruaru e Petrolina.</span>
-            </h2>
+            <SplitText className="section-title mt-3 max-w-xl" parts={[['Perto de você em '], ['Recife, Caruaru e Petrolina.', 'text-navy']]} />
           </div>
           <p className="max-w-sm">Faça o tour virtual e conheça os espaços antes da visita.</p>
         </Reveal>

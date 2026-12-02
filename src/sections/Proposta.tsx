@@ -1,3 +1,4 @@
+import { SplitText } from '../components/SplitText'
 import { useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { Plus } from 'lucide-react'
@@ -35,9 +36,10 @@ export function Proposta() {
       <div className="mx-auto max-w-6xl">
         <Reveal className="max-w-2xl">
           <p className="eyebrow text-brand-ink">Por que o Motivo</p>
-          <h2 className="section-title mt-3">
-            Há 25 anos acompanhando cada etapa, <span className="text-navy">do primeiro dia ao vestibular.</span>
-          </h2>
+          <SplitText
+            className="section-title mt-3"
+            parts={[['Há 25 anos acompanhando cada etapa, '], ['do primeiro dia ao vestibular.', 'text-navy']]}
+          />
         </Reveal>
 
         <Reveal delay={0.1} className="mt-12">
@@ -50,10 +52,10 @@ export function Proposta() {
                   src={pilares[ativo].img}
                   alt=""
                   className="absolute inset-0 size-full object-cover"
-                  initial={{ opacity: 0, scale: 1.06 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  exit={{ opacity: 0 }}
-                  transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+                  initial={{ clipPath: 'circle(0% at 85% 15%)', scale: 1.12 }}
+                  animate={{ clipPath: 'circle(150% at 85% 15%)', scale: 1 }}
+                  exit={{ opacity: 0, transition: { delay: 0.5 } }}
+                  transition={{ duration: 0.9, ease: [0.65, 0, 0.35, 1] }}
                 />
               </AnimatePresence>
             </div>
@@ -69,7 +71,8 @@ export function Proposta() {
                       onClick={() => setAtivo(i)}
                       className="flex w-full items-center gap-4 px-5 py-4 text-left"
                     >
-                      <span className={`flex-1 text-lg font-semibold ${open ? 'text-ink' : 'text-text'}`}>{p.titulo}</span>
+                      <span className={`w-8 font-mono text-sm tabular-nums transition-colors ${open ? 'text-brand-ink' : 'text-text/50'}`}>0{i + 1}</span>
+                      <span className={`flex-1 text-lg font-semibold transition-transform duration-300 ${open ? 'translate-x-1 text-ink' : 'text-text'}`}>{p.titulo}</span>
                       <span
                         className={`grid size-8 place-items-center rounded-full transition duration-300 ${
                           open ? 'rotate-45 bg-brand text-white' : 'bg-sand text-navy'
