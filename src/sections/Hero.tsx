@@ -1,4 +1,4 @@
-import { motion, useMotionTemplate, useReducedMotionConfig, useScroll, useSpring, useTransform } from 'motion/react'
+import { motion, useInView, useMotionTemplate, useReducedMotionConfig, useScroll, useSpring, useTransform } from 'motion/react'
 import { ArrowRight, Award, FileText, MapPin, Sparkles } from 'lucide-react'
 import { useRef } from 'react'
 import { EnrollButton } from '../components/EnrollContext'
@@ -30,6 +30,7 @@ function Chip({ children, className, delay }: { children: React.ReactNode; class
 export function Hero() {
   const reduce = useReducedMotionConfig()
   const ref = useRef<HTMLElement>(null)
+  const heroVisible = useInView(ref)
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] })
   const bgScale = useTransform(scrollYProgress, [0, 1], [1, reduce ? 1 : 1.18])
   const kidsY = useTransform(scrollYProgress, [0, 1], [0, reduce ? 0 : 140])
@@ -179,7 +180,7 @@ export function Hero() {
         <span className="flex h-10 w-6 justify-center rounded-full border-2 border-white/50 pt-2">
           <motion.span
             className="size-1.5 rounded-full bg-white"
-            animate={reduce ? undefined : { y: [0, 12, 0], opacity: [1, 0.2, 1] }}
+            animate={heroVisible ? { y: [0, 12, 0], opacity: [1, 0.2, 1] } : { y: 0, opacity: 1 }}
             transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
           />
         </span>

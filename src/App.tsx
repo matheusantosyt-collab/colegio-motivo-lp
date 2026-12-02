@@ -1,4 +1,6 @@
+import { useEffect } from 'react'
 import { MotionConfig } from 'motion/react'
+import { pauseOffscreen } from './components/pauseOffscreen'
 import { EnrollProvider } from './components/EnrollContext'
 import { EnrollModal } from './components/EnrollModal'
 import { Nav } from './components/Nav'
@@ -15,13 +17,11 @@ import { Galeria } from './sections/Galeria'
 import { CtaFinal } from './sections/CtaFinal'
 import { Footer } from './sections/Footer'
 
-// ?motion=full mostra todas as animações mesmo com "reduzir movimento" ligado no sistema
-const forceMotion = typeof location !== 'undefined' && new URLSearchParams(location.search).get('motion') === 'full'
-if (forceMotion) document.documentElement.classList.add('force-motion')
-
 export function App() {
+  // loops CSS só rodam quando visíveis
+  useEffect(() => pauseOffscreen(document), [])
   return (
-    <MotionConfig reducedMotion={forceMotion ? 'never' : 'user'}>
+    <MotionConfig reducedMotion="never">
     <EnrollProvider>
       <ScrollProgress />
       <Nav />

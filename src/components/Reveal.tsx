@@ -1,7 +1,7 @@
 import { motion } from 'motion/react'
 import type { ReactNode } from 'react'
 
-/** Entrada suave ao rolar. Desligada com prefers-reduced-motion. */
+/** Entrada suave: só dispara quando o elemento entra na tela. */
 export function Reveal({ children, delay = 0, className, as = 'div' }: { children: ReactNode; delay?: number; className?: string; as?: 'div' | 'li' }) {
   const M = as === 'li' ? motion.li : motion.div
   return (

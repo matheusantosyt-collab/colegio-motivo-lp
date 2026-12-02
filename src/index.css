@@ -85,13 +85,6 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html:not(.force-motion) { scroll-behavior: auto; }
-  html:not(.force-motion) *, html:not(.force-motion) *::before, html:not(.force-motion) *::after {
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-  }
-}
 
 /* ---------- Motion kit ---------- */
 @keyframes marquee { to { transform: translateX(-100%); } }
@@ -144,9 +137,7 @@
   -webkit-text-stroke: 1.5px rgb(255 255 255 / 0.6);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html:not(.force-motion) :is(.marquee-track, .orbit-spin, .float-y, .border-glow, .animate-ping),
-  html:not(.force-motion) .shine::after {
-    animation: none !important;
-  }
+/* Animações em loop pausadas enquanto fora da tela (ver pauseOffscreen.ts) */
+.offscreen, .offscreen *, .offscreen::after, .offscreen *::after {
+  animation-play-state: paused !important;
 }
