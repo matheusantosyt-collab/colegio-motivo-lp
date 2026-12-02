@@ -45,7 +45,7 @@ export function Hero() {
     <section
       ref={ref}
       id="topo"
-      className="relative h-[115dvh] bg-ink"
+      className="relative h-[115dvh] bg-page"
       onPointerMove={(e) => {
         if (e.pointerType !== 'mouse') return
         const r = e.currentTarget.getBoundingClientRect()

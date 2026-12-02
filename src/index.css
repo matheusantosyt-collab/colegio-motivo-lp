@@ -18,10 +18,9 @@
   --color-ink-raised: oklch(0.27 0.08 272); /* superfícies elevadas no escuro */
   --color-navy-deep: oklch(0.29 0.11 272); /* topo das seções escuras em degradê */
 
-  /* Regra 60/30/10 (na pegada do hero)
-     60% azul-marinho da marca (ink + brilhos navy): fundo contínuo de todas as seções
-     30% claros (branco, névoa, fotos): cards, textos e controles
-     10% laranja da marca (brand): ações e pontos de atenção — botões, rótulos, números, ícones, destaques de título */
+  /* Regra 60/30/10 — escuro: 60% marinho · 30% claros (cards, fotos, texto) · 10% laranja
+                     claro:  60% papel/névoa · 30% marinho (hero, Programas, Resultados, CTA, rodapé) · 10% laranja
+     Laranja só em ações e pontos de atenção: botões, rótulos, números, ícones. */
   /* neutros puxados para o azul-marinho do logo (matiz 272), não para o verde-amarelo */
   --color-cream: oklch(0.985 0.004 272); /* papel: fundo base */
   --color-sand: oklch(0.955 0.013 272); /* névoa: painéis e superfícies */
@@ -31,13 +30,44 @@
   --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+/* ── Temas ─────────────────────────────────────────────────────────────
+   escuro (padrão): fundo marinho contínuo, na pegada do hero
+   claro (?tema=claro): papel + névoa, seções escuras pontuais
+   As seções usam só estes tokens; nenhuma cor de fundo/texto fixa. */
+:root {
+  --page: var(--color-ink);
+  --fg: oklch(1 0 0 / 0.75);
+  --heading: oklch(1 0 0);
+  --accent: var(--color-brand);
+  --eyebrow: var(--color-brand);
+  --card-shadow: 0 30px 60px -24px oklch(0 0 0 / 0.5);
+  --glow-cool: oklch(0.4 0.15 272 / 0.45);
+  --glow-warm: oklch(0.69 0.17 50 / 0.12);
+}
+[data-theme='light'] {
+  --page: var(--color-cream);
+  --fg: var(--color-text);
+  --heading: var(--color-ink);
+  --accent: var(--color-navy);
+  --eyebrow: var(--color-brand-ink);
+  --card-shadow: 0 24px 48px -24px oklch(0.21 0.07 272 / 0.25);
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-fg: var(--fg);
+  --color-heading: var(--heading);
+  --color-accent: var(--accent);
+  --color-eyebrow: var(--eyebrow);
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
     scroll-padding-top: 5rem;
   }
   body {
-    @apply bg-ink font-sans text-text antialiased;
+    @apply bg-page font-sans text-fg antialiased;
   }
   h1, h2, h3 {
     @apply font-bold text-ink;
@@ -83,9 +113,25 @@
     letter-spacing: -0.035em;
   }
   /* ritmo vertical único para todas as seções */
-  .section { @apply py-24 md:py-32; }
+  .section { @apply py-20 md:py-28; }
   /* card de conteúdo claro padrão */
-  .card { @apply rounded-card bg-white p-6 text-text shadow-2xl shadow-black/30 md:p-7; border: 1px solid rgb(0 0 0 / 8%); }
+  .card { @apply rounded-card bg-white p-6 text-text md:p-7; box-shadow: var(--card-shadow); border: 1px solid rgb(0 0 0 / 8%); }
+  /* fundos por seção — escuro: brilhos longe das bordas (sem emenda); claro: degradês */
+  .bg-proposta { background: radial-gradient(35% 30% at 0% 55% in oklab, var(--glow-cool), transparent), radial-gradient(30% 25% at 100% 35% in oklab, var(--glow-warm), transparent); }
+  .bg-etapas { background: radial-gradient(35% 30% at 100% 45% in oklab, var(--glow-cool), transparent), radial-gradient(28% 22% at 0% 60% in oklab, var(--glow-warm), transparent); }
+  .bg-unidades { background: radial-gradient(35% 30% at 0% 50% in oklab, var(--glow-cool), transparent), radial-gradient(30% 25% at 100% 55% in oklab, var(--glow-warm), transparent); }
+  .bg-resultados { background: radial-gradient(35% 30% at 100% 50% in oklab, var(--glow-cool), transparent), radial-gradient(35% 28% at 0% 45% in oklab, var(--glow-warm), transparent); }
+  .bg-galeria { background: radial-gradient(40% 32% at 50% 50% in oklab, var(--glow-cool), transparent), radial-gradient(28% 22% at 100% 40% in oklab, var(--glow-warm), transparent); }
+  [data-theme='light'] .bg-proposta { background: radial-gradient(45% 60% at 100% 10% in oklab, oklch(0.69 0.17 50 / 0.09), transparent), linear-gradient(180deg in oklab, var(--color-cream), var(--color-sand)); }
+  [data-theme='light'] .bg-etapas { background: radial-gradient(50% 45% at 0% 20% in oklab, oklch(0.69 0.17 50 / 0.08), transparent), radial-gradient(60% 50% at 100% 60% in oklab, oklch(0.45 0.15 272 / 0.16), transparent), linear-gradient(180deg in oklab, var(--color-sand), var(--color-mist-deep)); }
+  [data-theme='light'] .bg-unidades { background: var(--color-cream); }
+  [data-theme='light'] .bg-resultados { background: radial-gradient(70% 55% at 85% 25% in oklab, oklch(0.69 0.17 50 / 0.14), transparent), linear-gradient(180deg in oklab, var(--color-navy-deep), var(--color-ink)); }
+  [data-theme='light'] .bg-galeria { background: white; }
+  [data-theme='light'] .bg-cta { background: var(--color-sand); }
+  /* transições em degradê entre seções: só existem no tema claro */
+  .blend { display: none; }
+  [data-theme='light'] .blend { display: block; }
+
   .lead {
     @apply text-base leading-relaxed md:text-lg;
   }

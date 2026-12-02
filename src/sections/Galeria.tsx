@@ -12,11 +12,10 @@ const fotos = [
 
 export function Galeria() {
   return (
-    <section className="section overflow-hidden"
-      style={{ background: 'radial-gradient(40% 32% at 50% 50% in oklab, oklch(0.4 0.15 272 / 0.45), transparent), radial-gradient(28% 22% at 100% 40% in oklab, oklch(0.69 0.17 50 / 0.12), transparent)' }}>
+    <section className="section overflow-hidden bg-galeria">
       <SectionHeader
         eyebrow="Vida no Motivo"
-        parts={[['Um pouco do nosso '], ['dia a dia.', 'text-brand']]}
+        parts={[['Um pouco do nosso '], ['dia a dia.', 'text-accent']]}
         lead="Escolinhas, projetos, eventos e o dia a dia em sala. Passe o mouse (ou toque) para abrir o leque."
       />
       <div className="mt-12 px-5 pb-10 md:mt-16">

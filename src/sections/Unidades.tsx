@@ -8,15 +8,14 @@ const items = content.unidades.map((u) => ({ ...u, id: u.nome, image: u.imagem }
 
 export function Unidades() {
   return (
-    <section id="unidades" className="section overflow-hidden"
-      style={{ background: 'radial-gradient(35% 30% at 0% 50% in oklab, oklch(0.4 0.15 272 / 0.45), transparent), radial-gradient(30% 25% at 100% 55% in oklab, oklch(0.69 0.17 50 / 0.12), transparent)' }}>
+    <section id="unidades" className="section overflow-hidden bg-unidades">
       <SectionHeader
         eyebrow="Nossas unidades"
-        parts={[['Perto de você em '], ['Recife, Caruaru e Petrolina.', 'text-brand']]}
+        parts={[['Perto de você em '], ['Recife, Caruaru e Petrolina.', 'text-accent']]}
         lead="Arraste os cards e faça o tour virtual para conhecer os espaços antes da visita."
       />
 
-      <Reveal delay={0.1} className="mx-auto mt-12 max-w-6xl md:mt-16">
+      <Reveal delay={0.1} className="mx-auto mt-12 max-w-6xl px-5 md:mt-16 md:px-8">
         <SkewedCarousel
           label="Unidades"
           items={items}

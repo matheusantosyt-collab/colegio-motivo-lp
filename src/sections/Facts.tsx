@@ -66,7 +66,7 @@ function FactItem({ icon: Icon, n, unit, small, i }: Fact & { i: number }) {
  */
 export function Facts() {
   return (
-    <section aria-label="O Motivo em números" className="relative z-10 px-[18px] pt-3 pb-16 md:pb-20">
+    <section aria-label="O Motivo em números" className="relative z-10 px-[18px] pt-3">
       <div
         className="hairline-light grain relative isolate overflow-hidden rounded-card text-white"
         style={{
@@ -74,7 +74,7 @@ export function Facts() {
             'radial-gradient(55% 90% at 100% 0% in oklab, oklch(0.69 0.17 50 / 0.18), transparent), radial-gradient(50% 80% at 0% 100% in oklab, oklch(0.45 0.15 272 / 0.5), transparent), linear-gradient(180deg in oklab, var(--color-navy-deep), var(--color-ink))',
         }}
       >
-        <ul className="mx-auto grid max-w-6xl grid-cols-2 md:grid-cols-4 md:px-3">
+        <ul className="mx-auto grid max-w-6xl grid-cols-2 md:grid-cols-4">
           {facts.map((f, i) => (
             <FactItem key={f.unit} {...f} i={i} />
           ))}

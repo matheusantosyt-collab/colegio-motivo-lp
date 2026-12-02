@@ -15,15 +15,11 @@ export function Etapas() {
   return (
     <section
       id="etapas"
-      className="section relative overflow-hidden"
-      style={{
-        background:
-          'radial-gradient(35% 30% at 100% 45% in oklab, oklch(0.4 0.15 272 / 0.45), transparent), radial-gradient(28% 22% at 0% 60% in oklab, oklch(0.69 0.17 50 / 0.12), transparent)',
-      }}
+      className="section relative overflow-hidden bg-etapas"
     >
       <SectionHeader
         eyebrow="Etapas de ensino"
-        parts={[['Uma escola para cada '], ['fase do seu filho.', 'text-brand']]}
+        parts={[['Uma escola para cada '], ['fase do seu filho.', 'text-accent']]}
         lead="Passe o mouse pelos cards (ou toque) para escolher a etapa e seguir direto para a pré-inscrição 2027."
       />
 

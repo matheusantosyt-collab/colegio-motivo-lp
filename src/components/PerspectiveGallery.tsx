@@ -19,13 +19,15 @@ export function PerspectiveGallery<T extends Item>({ items, label, renderDetail 
   const strip = useRef<HTMLDivElement>(null)
   const [w, setW] = useState({ on: 300, off: 120 })
 
-  // largura do card em foco e dos demais, a partir do espaço disponível
+  // larguras que preenchem exatamente a coluna de conteúdo (alinha com o título, simétrico)
   useLayoutEffect(() => {
     const m = () => {
-      const total = Math.min(strip.current?.clientWidth ?? 1000, 1100) - 24
-      const gap = total < 600 ? 8 : 12
-      const on = Math.min(320, Math.max(150, total * 0.36))
-      const off = Math.min(150, Math.max(34, (total - on - gap * (items.length - 1)) / (items.length - 1)))
+      const el = strip.current
+      const cs = el ? getComputedStyle(el) : null
+      const total = el && cs ? el.clientWidth - (parseFloat(cs.paddingLeft) || 0) - (parseFloat(cs.paddingRight) || 0) : 1000
+      const gap = window.innerWidth >= 768 ? 12 : 8
+      const on = Math.min(360, Math.max(150, total * 0.34))
+      const off = Math.min(200, Math.max(34, (total - on - gap * (items.length - 1)) / (items.length - 1)))
       setW({ on, off })
     }
     m()
@@ -55,7 +57,7 @@ export function PerspectiveGallery<T extends Item>({ items, label, renderDetail 
           if (r.width <= 0) return
           go(Math.floor(((e.clientX - r.left) / r.width) * items.length))
         }}
-        className="mx-auto flex max-w-6xl items-center justify-center gap-2 px-3 [perspective:1100px] md:gap-3"
+        className="mx-auto flex max-w-6xl items-center justify-center gap-2 px-5 md:px-8 [perspective:1100px] md:gap-3"
         style={{ transformStyle: 'preserve-3d' }}
       >
         {items.map((it, i) => {
@@ -69,7 +71,7 @@ export function PerspectiveGallery<T extends Item>({ items, label, renderDetail 
               aria-label={it.title}
               aria-pressed={on}
               onClick={() => go(i)}
-              style={{ height: w.on * 1.3 }}
+              style={{ height: w.on * 1.25 }}
               className="relative shrink-0 overflow-hidden rounded-inner bg-ink-raised shadow-xl shadow-ink/25 outline-none focus-visible:ring-4 focus-visible:ring-brand"
               animate={{
                 width: on ? w.on : w.off,
@@ -128,7 +130,7 @@ export function PerspectiveGallery<T extends Item>({ items, label, renderDetail 
           >
             <ChevronLeft className="size-5" strokeWidth={2.25} />
           </button>
-          <span className="text-sm font-semibold text-white/80 tabular-nums">
+          <span className="text-sm font-semibold text-heading/80 tabular-nums">
             0{active + 1} / 0{items.length}
           </span>
           <button

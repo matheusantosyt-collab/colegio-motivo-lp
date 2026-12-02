@@ -54,7 +54,7 @@ export function FanGallery({ items }: { items: Item[] }) {
               </div>
               <motion.figcaption
                 animate={{ opacity: lifted ? 1 : 0, y: lifted ? 0 : 8 }}
-                className="absolute inset-x-0 -bottom-10 text-center text-sm font-semibold whitespace-nowrap text-white/85"
+                className="absolute inset-x-0 -bottom-10 text-center text-sm font-semibold whitespace-nowrap text-heading"
               >
                 {it.legenda}
               </motion.figcaption>
