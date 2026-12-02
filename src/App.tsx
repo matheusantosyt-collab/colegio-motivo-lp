@@ -5,6 +5,8 @@ import { FloatingPhone } from './components/FloatingPhone'
 import { Hero } from './sections/Hero'
 import { Facts } from './sections/Facts'
 import { Proposta } from './sections/Proposta'
+import { Etapas } from './sections/Etapas'
+import { Programas } from './sections/Programas'
 
 export function App() {
   return (
@@ -14,6 +16,8 @@ export function App() {
         <Hero />
         <Facts />
         <Proposta />
+        <Etapas />
+        <Programas />
       </main>
       <FloatingPhone />
       <EnrollModal />
