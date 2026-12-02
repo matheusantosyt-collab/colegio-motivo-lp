@@ -16,7 +16,7 @@ type Props = {
  * Cabeçalho padrão de seção: mesma escala, mesmo ritmo em toda a página.
  * eyebrow (12px) → título (section-title) → lead (16–18px).
  */
-export function SectionHeader({ eyebrow, parts, lead, align = 'left', tone = 'light', aside }: Props) {
+export function SectionHeader({ eyebrow, parts, lead, align = 'left', tone = 'dark', aside }: Props) {
   const center = align === 'center'
   const dark = tone === 'dark'
   return (

@@ -43,7 +43,7 @@ export function FanGallery({ items }: { items: Item[] }) {
               onPointerLeave={() => setHover(null)}
               onTap={() => setHover((h) => (h === i ? null : i))}
             >
-              <div className="rounded-card bg-white p-2 shadow-2xl shadow-ink/25">
+              <div className="rounded-card bg-white p-2 shadow-2xl shadow-black/40">
                 <img
                   src={it.src}
                   alt={it.legenda}
@@ -54,7 +54,7 @@ export function FanGallery({ items }: { items: Item[] }) {
               </div>
               <motion.figcaption
                 animate={{ opacity: lifted ? 1 : 0, y: lifted ? 0 : 8 }}
-                className="absolute inset-x-0 -bottom-10 text-center text-sm font-semibold whitespace-nowrap text-ink"
+                className="absolute inset-x-0 -bottom-10 text-center text-sm font-semibold whitespace-nowrap text-white/85"
               >
                 {it.legenda}
               </motion.figcaption>

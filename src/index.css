@@ -18,10 +18,10 @@
   --color-ink-raised: oklch(0.27 0.08 272); /* superfícies elevadas no escuro */
   --color-navy-deep: oklch(0.29 0.11 272); /* topo das seções escuras em degradê */
 
-  /* Regra 60/30/10
-     60% neutros claros (cream, sand, white): fundo da maioria das seções
-     30% azul-marinho da marca (navy → ink): hero, Programas, Resultados, CTA, rodapé, destaques de título
-     10% laranja da marca (brand): só ações e pontos de atenção — botões, rótulos, números, ícones */
+  /* Regra 60/30/10 (na pegada do hero)
+     60% azul-marinho da marca (ink + brilhos navy): fundo contínuo de todas as seções
+     30% claros (branco, névoa, fotos): cards, textos e controles
+     10% laranja da marca (brand): ações e pontos de atenção — botões, rótulos, números, ícones, destaques de título */
   /* neutros puxados para o azul-marinho do logo (matiz 272), não para o verde-amarelo */
   --color-cream: oklch(0.985 0.004 272); /* papel: fundo base */
   --color-sand: oklch(0.955 0.013 272); /* névoa: painéis e superfícies */
@@ -37,7 +37,7 @@
     scroll-padding-top: 5rem;
   }
   body {
-    @apply bg-cream font-sans text-text antialiased;
+    @apply bg-ink font-sans text-text antialiased;
   }
   h1, h2, h3 {
     @apply font-bold text-ink;
@@ -85,7 +85,7 @@
   /* ritmo vertical único para todas as seções */
   .section { @apply py-24 md:py-32; }
   /* card de conteúdo claro padrão */
-  .card { @apply rounded-card bg-white p-6 shadow-xl shadow-ink/10 md:p-7; border: 1px solid rgb(0 0 0 / 8%); }
+  .card { @apply rounded-card bg-white p-6 text-text shadow-2xl shadow-black/30 md:p-7; border: 1px solid rgb(0 0 0 / 8%); }
   .lead {
     @apply text-base leading-relaxed md:text-lg;
   }

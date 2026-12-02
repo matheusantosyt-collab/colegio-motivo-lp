@@ -17,7 +17,7 @@ export function Resultados() {
   return (
     <section
       className="section relative overflow-hidden text-white"
-      style={{ background: 'radial-gradient(70% 55% at 85% 25% in oklch, oklch(0.69 0.17 50 / 0.14), transparent), linear-gradient(180deg in oklch, var(--color-navy-deep), var(--color-ink))' }}
+      style={{ background: 'radial-gradient(35% 30% at 100% 50% in oklab, oklch(0.4 0.15 272 / 0.45), transparent), radial-gradient(35% 28% at 15% 45% in oklab, oklch(0.69 0.17 50 / 0.12), transparent)' }}
     >
       <div
         className="pointer-events-none absolute -right-40 -bottom-40 size-[34rem] rounded-full border-[56px] border-white/10"

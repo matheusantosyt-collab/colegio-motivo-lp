@@ -6,7 +6,6 @@ import { EnrollModal } from './components/EnrollModal'
 import { Nav } from './components/Nav'
 import { ScrollProgress } from './components/ScrollProgress'
 import { FloatingPhone } from './components/FloatingPhone'
-import { Blend } from './components/Blend'
 import { LoaderProvider, useReady } from './components/Loader'
 import { Hero } from './sections/Hero'
 import { Facts } from './sections/Facts'
@@ -19,16 +18,6 @@ import { Galeria } from './sections/Galeria'
 import { CtaFinal } from './sections/CtaFinal'
 import { Footer } from './sections/Footer'
 
-// cores das bordas de cada seção (topo/base), para os degradês de transição
-const c = {
-  cream: 'var(--color-cream)',
-  ink: 'var(--color-ink)',
-  white: 'white',
-  sand: 'var(--color-sand)',
-  navyDeep: 'var(--color-navy-deep)',
-  mistDeep: 'var(--color-mist-deep)',
-}
-
 function Page() {
   const ready = useReady()
   // loops CSS só rodam quando visíveis (reaplica quando o hero monta)
@@ -37,22 +26,16 @@ function Page() {
     <>
       <ScrollProgress />
       <Nav />
-      <main>
+      <main className="bg-ink text-white/75">
         <Hero />
         <Facts />
         <Proposta />
         <Etapas />
-        <Blend from={c.mistDeep} to={c.ink} />
         <Programas />
-        <Blend from={c.ink} to={c.cream} />
         <Unidades />
-        <Blend from={c.cream} to={c.navyDeep} />
         <Resultados />
-        <Blend from={c.ink} to={c.white} />
         <Galeria />
-        <Blend from={c.white} to={c.sand} size="sm" />
         <CtaFinal />
-        <Blend from={c.sand} to={c.ink} />
       </main>
       <Footer />
       <FloatingPhone />

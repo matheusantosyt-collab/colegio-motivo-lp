@@ -16,15 +16,14 @@ export function Etapas() {
     <section
       id="etapas"
       className="section relative overflow-hidden"
-      // continua o degradê da Proposta (névoa) e escurece rumo ao marinho de Programas
       style={{
         background:
-          'radial-gradient(50% 45% at 0% 20% in oklab, oklch(0.69 0.17 50 / 0.08), transparent), radial-gradient(60% 50% at 100% 60% in oklab, oklch(0.45 0.15 272 / 0.16), transparent), linear-gradient(180deg in oklab, var(--color-sand), var(--color-mist-deep))',
+          'radial-gradient(35% 30% at 100% 45% in oklab, oklch(0.4 0.15 272 / 0.45), transparent), radial-gradient(28% 22% at 0% 60% in oklab, oklch(0.69 0.17 50 / 0.12), transparent)',
       }}
     >
       <SectionHeader
         eyebrow="Etapas de ensino"
-        parts={[['Uma escola para cada '], ['fase do seu filho.', 'text-navy']]}
+        parts={[['Uma escola para cada '], ['fase do seu filho.', 'text-brand']]}
         lead="Passe o mouse pelos cards (ou toque) para escolher a etapa e seguir direto para a pré-inscrição 2027."
       />
 

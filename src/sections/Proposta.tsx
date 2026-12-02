@@ -34,14 +34,11 @@ export function Proposta() {
   return (
     <section
       className="pt-6 pb-10 md:pb-12"
-      style={{
-        background:
-          'radial-gradient(45% 60% at 100% 10% in oklab, oklch(0.69 0.17 50 / 0.09), transparent), linear-gradient(180deg in oklab, var(--color-cream), var(--color-sand))',
-      }}
+      style={{ background: 'radial-gradient(35% 30% at 0% 55% in oklab, oklch(0.4 0.15 272 / 0.45), transparent), radial-gradient(30% 25% at 100% 35% in oklab, oklch(0.69 0.17 50 / 0.12), transparent)' }}
     >
       <SectionHeader
         eyebrow="Por que o Motivo"
-        parts={[['Há 25 anos acompanhando cada etapa, '], ['do primeiro dia ao vestibular.', 'text-navy']]}
+        parts={[['Há 25 anos acompanhando cada etapa, '], ['do primeiro dia ao vestibular.', 'text-brand']]}
         lead="Passe o mouse ou toque nos painéis para conhecer os pilares da escola."
       />
       <Reveal delay={0.1} className="mx-auto mt-12 max-w-6xl px-5 md:mt-16 md:px-8">

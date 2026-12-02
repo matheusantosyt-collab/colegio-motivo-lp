@@ -128,7 +128,7 @@ export function PerspectiveGallery<T extends Item>({ items, label, renderDetail 
           >
             <ChevronLeft className="size-5" strokeWidth={2.25} />
           </button>
-          <span className="text-sm font-semibold text-ink tabular-nums">
+          <span className="text-sm font-semibold text-white/80 tabular-nums">
             0{active + 1} / 0{items.length}
           </span>
           <button
