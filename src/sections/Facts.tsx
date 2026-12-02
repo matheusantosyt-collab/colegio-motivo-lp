@@ -48,7 +48,7 @@ function FactCard({ icon: Icon, n, unit, small, i }: Fact & { i: number }) {
 export function Facts() {
   return (
     <section aria-label="O Motivo em números" className="relative z-10 -mt-px overflow-x-clip bg-cream">
-      <div className="mx-auto max-w-6xl -translate-y-10 px-5">
+      <div className="mx-auto max-w-6xl -translate-y-10 px-5 md:px-8">
         <ul className="hairline grid grid-cols-2 gap-1.5 rounded-[28px] bg-white p-1.5 shadow-xl shadow-ink/5 md:grid-cols-4">
           {facts.map((f, i) => (
             <FactCard key={f.unit} {...f} i={i} />
@@ -58,17 +58,17 @@ export function Facts() {
 
       {/* faixa dupla inclinada */}
       <div className="relative py-6" aria-hidden="true">
-        <div className="-rotate-2 bg-navy py-4 text-white shadow-xl shadow-navy/20">
+        <div className="-rotate-2 bg-navy py-3.5 text-white shadow-xl shadow-navy/20">
           <Marquee
             items={['Educação Infantil', 'Anos Iniciais', 'Anos Finais', 'Ensino Médio', 'Pré-ITA/IME', 'Programa de Bolsas 2027']}
-            itemClassName="text-2xl font-bold md:text-4xl"
+            itemClassName="text-xl font-bold md:text-[1.75rem]"
             speed={38}
           />
         </div>
         <div className="mt-[-6px] rotate-1 bg-brand-strong py-3 text-white">
           <Marquee
             items={['Bilíngue', 'Integral', 'Escolinhas', 'LIV', 'Simulação ONU', 'Noite da Poesia', 'Motivo Cultural']}
-            itemClassName="text-lg font-semibold md:text-2xl"
+            itemClassName="text-base font-semibold md:text-xl"
             reverse
             speed={30}
           />

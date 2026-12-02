@@ -7,7 +7,7 @@ import { content } from '../content'
 
 export function CtaFinal() {
   return (
-    <section className="bg-sand px-3 py-20 md:px-5 md:py-28">
+    <section className="bg-sand px-3 py-24 md:px-8 md:py-28">
       <Reveal className="mx-auto max-w-6xl">
         <div className="border-glow grain relative isolate flex min-h-[520px] flex-col items-center justify-center overflow-hidden rounded-[36px] px-6 py-20 text-center text-white md:min-h-[560px] md:px-16">
           <div

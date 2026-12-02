@@ -16,14 +16,14 @@ const itens = [
 export function Resultados() {
   return (
     <section
-      className="relative overflow-hidden px-5 py-24 text-white md:py-28"
+      className="relative overflow-hidden py-24 text-white md:py-28"
       style={{ background: 'radial-gradient(80% 60% at 85% 30% in oklch, oklch(0.66 0.17 55 / 0.55), transparent), linear-gradient(180deg in oklch, var(--color-orange-top), var(--color-orange-bottom))' }}
     >
       <div
         className="pointer-events-none absolute -right-40 -bottom-40 size-[34rem] rounded-full border-[56px] border-white/10"
         aria-hidden="true"
       />
-      <div className="relative mx-auto max-w-6xl">
+      <div className="relative mx-auto max-w-6xl px-5 md:px-8">
         <div className="flex flex-wrap items-center justify-between gap-8">
           <Reveal className="max-w-2xl">
             <p className="eyebrow text-white">Resultados</p>
@@ -37,7 +37,7 @@ export function Resultados() {
           </OrbitBadge>
         </div>
 
-        <ul className="mt-12 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-12 grid md:mt-16 gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {itens.map((it, i) => (
             <motion.li
               key={it.titulo}

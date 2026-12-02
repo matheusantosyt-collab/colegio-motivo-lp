@@ -66,8 +66,12 @@
   .eyebrow {
     @apply inline-flex items-center gap-2 text-xs font-semibold tracking-[0.18em] uppercase;
   }
+  /* escala tipográfica: títulos de seção 32→52px, lead 16→18px */
   .section-title {
-    @apply text-[clamp(1.9rem,4vw,3rem)] leading-[1.08];
+    @apply text-[clamp(2rem,2.6vw+1rem,3.25rem)] leading-[1.06];
+  }
+  .lead {
+    @apply text-base leading-relaxed md:text-lg;
   }
   .hairline { border: 1px solid rgb(0 0 0 / 10%); }
   .hairline-light { border: 1px solid rgb(255 255 255 / 12%); }

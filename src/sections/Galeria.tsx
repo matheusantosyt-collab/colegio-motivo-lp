@@ -1,5 +1,4 @@
-import { SplitText } from '../components/SplitText'
-import { Reveal } from '../components/Reveal'
+import { SectionHeader } from '../components/SectionHeader'
 import { FanGallery } from '../components/FanGallery'
 
 const fotos = [
@@ -13,15 +12,14 @@ const fotos = [
 
 export function Galeria() {
   return (
-    <section className="overflow-hidden bg-white px-5 pt-20 pb-28 md:pt-24 md:pb-36">
-      <Reveal className="mx-auto max-w-2xl text-center">
-        <p className="eyebrow justify-center text-brand-ink">Vida no Motivo</p>
-        <SplitText className="section-title mt-3" parts={[['Um pouco do nosso '], ['dia a dia.', 'text-navy']]} />
-        <p className="mx-auto mt-4 max-w-md">
-          Escolinhas, projetos, eventos e o dia a dia em sala. Passe o mouse (ou toque) para abrir o leque.
-        </p>
-      </Reveal>
-      <div className="mt-10 md:mt-14">
+    <section className="overflow-hidden bg-white py-24 md:py-28">
+      <SectionHeader
+        align="center"
+        eyebrow="Vida no Motivo"
+        parts={[['Um pouco do nosso '], ['dia a dia.', 'text-navy']]}
+        lead="Escolinhas, projetos, eventos e o dia a dia em sala. Passe o mouse (ou toque) para abrir o leque."
+      />
+      <div className="mt-12 px-5 pb-10 md:mt-16">
         <FanGallery items={fotos} />
       </div>
     </section>

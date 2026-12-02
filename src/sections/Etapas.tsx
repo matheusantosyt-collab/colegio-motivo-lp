@@ -1,5 +1,5 @@
+import { SectionHeader } from '../components/SectionHeader'
 import { ArrowUpRight, MapPin } from 'lucide-react'
-import { SplitText } from '../components/SplitText'
 import { Reveal } from '../components/Reveal'
 import { PerspectiveGallery } from '../components/PerspectiveGallery'
 import { content } from '../content'
@@ -19,21 +19,17 @@ export function Etapas() {
   return (
     <section
       id="etapas"
-      className="relative overflow-hidden py-20 md:py-24"
+      className="relative overflow-hidden py-24 md:py-28"
       style={{ background: 'linear-gradient(180deg in oklch, var(--color-sky-top), var(--color-sky-bottom))' }}
     >
-      <Reveal className="relative mx-auto max-w-6xl px-5 text-center">
-        <p className="eyebrow justify-center text-ink/70">Etapas de ensino</p>
-        <SplitText
-          className="section-title mx-auto mt-3 max-w-2xl"
-          parts={[['Uma escola para cada '], ['fase do seu filho.', 'text-navy']]}
-        />
-        <p className="mx-auto mt-4 max-w-md text-ink/75">
-          Passe o mouse pelos cards (ou toque) para escolher a etapa e seguir direto para a pré-inscrição 2027.
-        </p>
-      </Reveal>
+      <SectionHeader
+        align="center"
+        eyebrow="Etapas de ensino"
+        parts={[['Uma escola para cada '], ['fase do seu filho.', 'text-navy']]}
+        lead="Passe o mouse pelos cards (ou toque) para escolher a etapa e seguir direto para a pré-inscrição 2027."
+      />
 
-      <Reveal delay={0.1} className="mt-14">
+      <Reveal delay={0.1} className="mt-12 md:mt-16">
         <PerspectiveGallery
           label="Etapas de ensino"
           items={items}

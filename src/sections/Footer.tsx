@@ -1,4 +1,5 @@
-import { Mail, Phone } from 'lucide-react'
+import { motion } from 'motion/react'
+import type { ReactNode } from 'react'
 import { content } from '../content'
 
 const redes = [
@@ -8,61 +9,105 @@ const redes = [
   { href: content.redes.linkedin, label: 'LinkedIn' },
 ]
 
+const ext = { target: '_blank', rel: 'noopener noreferrer' } as const
+const link = 'text-sm text-white underline decoration-white/50 underline-offset-[5px] transition hover:decoration-brand hover:text-brand'
+
+function Col({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <div>
+      <h2 className="text-[0.7rem] font-semibold tracking-[0.12em] text-white/50 uppercase">{title}</h2>
+      <ul className="mt-5 grid gap-4">{children}</ul>
+    </div>
+  )
+}
+
+const WORD = 'MOTIVO'
+
 export function Footer() {
   return (
-    <footer className="bg-ink px-5 pt-20 pb-10 text-white/75">
-      <div className="mx-auto grid max-w-6xl gap-12 md:grid-cols-[1.3fr_1fr_1fr]">
-        <div>
-          <img src={content.logo} alt="Colégio Motivo" className="h-12 w-auto brightness-0 invert" width={219} height={156} />
-          <p className="mt-5 max-w-sm text-sm leading-relaxed">{content.instituicao.apresentacao}</p>
-          <div className="mt-6 grid gap-2 text-sm">
-            <a href={content.contato.telefoneLink} className="flex items-center gap-2 hover:text-white">
-              <Phone className="size-4 text-brand" strokeWidth={2} /> {content.contato.telefone}
-            </a>
-            <a href={`mailto:${content.contato.email}`} className="flex items-center gap-2 hover:text-white">
-              <Mail className="size-4 text-brand" strokeWidth={2} /> {content.contato.email}
-            </a>
-          </div>
-        </div>
-
-        <div>
-          <h2 className="text-sm font-semibold tracking-[0.14em] text-white uppercase">Unidades</h2>
-          <ul className="mt-4 grid gap-3 text-sm">
+    <footer className="overflow-hidden bg-ink pt-28 pb-6 text-white md:pt-32">
+      <div className="mx-auto max-w-6xl px-5 md:px-8">
+        <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
+          <Col title="Contato">
+            <li>
+              <a href={content.contato.telefoneLink} className={link}>
+                {content.contato.telefone}
+              </a>
+            </li>
+            <li>
+              <a href={`mailto:${content.contato.email}`} className={link}>
+                {content.contato.email}
+              </a>
+            </li>
+          </Col>
+          <Col title="Unidades">
             {content.unidades.map((u) => (
-              <li key={u.nome}>
-                <span className="block font-medium text-white">{u.nome}</span>
-                <a href={u.link_telefone} className="hover:text-white">{u.telefone}</a>
+              <li key={u.nome} className="flex flex-wrap items-baseline gap-x-2">
+                <a href={u.tour_virtual} {...ext} className={link}>
+                  {u.nome}
+                </a>
+                <a href={u.link_telefone} className="text-xs text-white/50 hover:text-white">
+                  {u.telefone}
+                </a>
               </li>
             ))}
-          </ul>
-        </div>
-
-        <div>
-          <h2 className="text-sm font-semibold tracking-[0.14em] text-white uppercase">Acesso rápido</h2>
-          <ul className="mt-4 grid gap-2 text-sm">
-            <li><a href="#etapas" className="hover:text-white">Etapas de ensino</a></li>
-            <li><a href={content.edital} target="_blank" rel="noopener noreferrer" className="hover:text-white">Edital do Programa de Bolsas</a></li>
-            <li><a href={content.portalAtlas} target="_blank" rel="noopener noreferrer" className="hover:text-white">Portal Atlas (famílias matriculadas)</a></li>
-          </ul>
-          <ul className="mt-6 flex flex-wrap gap-2">
+          </Col>
+          <Col title="Matrículas 2027">
+            <li>
+              <a href="#etapas" className={link}>
+                Etapas de ensino
+              </a>
+            </li>
+            <li>
+              <a href={content.edital} {...ext} className={link}>
+                Edital do Programa de Bolsas
+              </a>
+            </li>
+            <li>
+              <a href={content.portalAtlas} {...ext} className={link}>
+                Portal Atlas (famílias matriculadas)
+              </a>
+            </li>
+          </Col>
+          <Col title="Redes">
             {redes.map((r) => (
               <li key={r.label}>
-                <a
-                  href={r.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hairline-light inline-block rounded-full bg-ink-raised px-4 py-2 text-xs font-semibold text-white transition hover:bg-brand"
-                >
+                <a href={r.href} {...ext} className={link}>
                   {r.label}
                 </a>
               </li>
             ))}
-          </ul>
+          </Col>
         </div>
+
+        <div className="mt-20 flex flex-wrap items-center gap-x-8 gap-y-4">
+          <img src={content.logo} alt="Colégio Motivo" className="h-10 w-auto brightness-0 invert" width={219} height={156} />
+          <span className="font-serif text-lg text-white/70 italic">Excelência que dá resultado · desde 2001</span>
+        </div>
+        <p className="mt-6 text-xs text-white/60">
+          © {new Date().getFullYear()} Colégio Motivo. Todos os direitos reservados. {content.instituicao.apresentacao}
+        </p>
+
+        {/* nome da escola em escala monumental, letras distribuídas na largura */}
+        <p
+          aria-hidden="true"
+          className="mt-16 flex justify-between font-serif text-[min(23vw,15.5rem)] leading-[0.78] text-white select-none md:mt-20"
+        >
+          {WORD.split('').map((ch, i) => (
+            <span key={i} className="inline-block overflow-hidden pb-[0.04em]">
+              <motion.span
+                className="inline-block"
+                initial={{ y: '105%' }}
+                whileInView={{ y: '0%' }}
+                viewport={{ once: true, margin: '0px 0px -40px 0px' }}
+                transition={{ duration: 1.1, delay: i * 0.08, ease: [0.22, 1, 0.36, 1] }}
+              >
+                {ch}
+              </motion.span>
+            </span>
+          ))}
+        </p>
       </div>
-      <p className="mx-auto mt-16 max-w-6xl border-t border-white/10 pt-6 text-xs text-white/50">
-        © {new Date().getFullYear()} Colégio Motivo. Todos os direitos reservados.
-      </p>
     </footer>
   )
 }

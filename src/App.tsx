@@ -53,7 +53,7 @@ function Page() {
         <Resultados />
         <Blend from={c.orangeBottom} to={c.white} />
         <Galeria />
-        <Blend from={c.white} to={c.sand} className="h-16 md:h-24" />
+        <Blend from={c.white} to={c.sand} size="sm" />
         <CtaFinal />
         <Blend from={c.sand} to={c.ink} />
       </main>

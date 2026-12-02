@@ -1,5 +1,5 @@
+import { SectionHeader } from '../components/SectionHeader'
 import { MapPin, Phone, Rotate3d } from 'lucide-react'
-import { SplitText } from '../components/SplitText'
 import { Reveal } from '../components/Reveal'
 import { SkewedCarousel } from '../components/SkewedCarousel'
 import { content } from '../content'
@@ -9,15 +9,13 @@ const items = content.unidades.map((u) => ({ ...u, id: u.nome, image: u.imagem }
 export function Unidades() {
   return (
     <section id="unidades" className="overflow-hidden bg-cream py-24 md:py-28">
-      <Reveal className="mx-auto flex max-w-6xl flex-wrap items-end justify-between gap-4 px-5">
-        <div>
-          <p className="eyebrow text-brand-ink">Nossas unidades</p>
-          <SplitText className="section-title mt-3 max-w-xl" parts={[['Perto de você em '], ['Recife, Caruaru e Petrolina.', 'text-navy']]} />
-        </div>
-        <p className="max-w-sm">Arraste os cards e faça o tour virtual para conhecer os espaços antes da visita.</p>
-      </Reveal>
+      <SectionHeader
+        eyebrow="Nossas unidades"
+        parts={[['Perto de você em '], ['Recife, Caruaru e Petrolina.', 'text-navy']]}
+        lead="Arraste os cards e faça o tour virtual para conhecer os espaços antes da visita."
+      />
 
-      <Reveal delay={0.1} className="mx-auto mt-10 max-w-6xl">
+      <Reveal delay={0.1} className="mx-auto mt-10 max-w-6xl md:mt-14">
         <SkewedCarousel
           label="Unidades"
           items={items}

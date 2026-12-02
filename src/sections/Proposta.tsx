@@ -1,4 +1,4 @@
-import { SplitText } from '../components/SplitText'
+import { SectionHeader } from '../components/SectionHeader'
 import { Reveal } from '../components/Reveal'
 import { ElasticGallery } from '../components/ElasticGallery'
 
@@ -32,23 +32,15 @@ const pilares = [
 
 export function Proposta() {
   return (
-    <section className="bg-cream px-5 pt-6 pb-24 md:pb-28">
-      <div className="mx-auto max-w-6xl">
-        <Reveal className="flex flex-wrap items-end justify-between gap-6">
-          <div className="max-w-2xl">
-            <p className="eyebrow text-brand-ink">Por que o Motivo</p>
-            <SplitText
-              className="section-title mt-3"
-              parts={[['Há 25 anos acompanhando cada etapa, '], ['do primeiro dia ao vestibular.', 'text-navy']]}
-            />
-          </div>
-          <p className="max-w-xs text-sm">Passe o mouse ou toque nos painéis para conhecer os pilares da escola.</p>
-        </Reveal>
-
-        <Reveal delay={0.1} className="mt-12">
-          <ElasticGallery items={pilares} />
-        </Reveal>
-      </div>
+    <section className="bg-cream pt-6 pb-24 md:pb-28">
+      <SectionHeader
+        eyebrow="Por que o Motivo"
+        parts={[['Há 25 anos acompanhando cada etapa, '], ['do primeiro dia ao vestibular.', 'text-navy']]}
+        lead="Passe o mouse ou toque nos painéis para conhecer os pilares da escola."
+      />
+      <Reveal delay={0.1} className="mx-auto mt-12 max-w-6xl px-5 md:mt-16 md:px-8">
+        <ElasticGallery items={pilares} />
+      </Reveal>
     </section>
   )
 }
