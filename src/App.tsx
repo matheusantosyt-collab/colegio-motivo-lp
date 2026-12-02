@@ -1,3 +1,4 @@
+import { MotionConfig } from 'motion/react'
 import { EnrollProvider } from './components/EnrollContext'
 import { EnrollModal } from './components/EnrollModal'
 import { Nav } from './components/Nav'
@@ -15,6 +16,7 @@ import { Footer } from './sections/Footer'
 
 export function App() {
   return (
+    <MotionConfig reducedMotion="user">
     <EnrollProvider>
       <Nav />
       <main>
@@ -32,5 +34,6 @@ export function App() {
       <FloatingPhone />
       <EnrollModal />
     </EnrollProvider>
+    </MotionConfig>
   )
 }

@@ -26,7 +26,7 @@ export function Galeria() {
     <section className="overflow-hidden bg-white px-5 py-24 md:py-32">
       <div className="mx-auto grid max-w-6xl items-center gap-14 md:grid-cols-2">
         <Reveal>
-          <p className="eyebrow text-brand">Vida no Motivo</p>
+          <p className="eyebrow text-brand-ink">Vida no Motivo</p>
           <h2 className="section-title mt-3">Um pouco do nosso <span className="text-navy">dia a dia.</span></h2>
           <p className="mt-4 max-w-md">
             Escolinhas, projetos, eventos e o dia a dia em sala. Um pouco do que acontece dentro das nossas unidades.

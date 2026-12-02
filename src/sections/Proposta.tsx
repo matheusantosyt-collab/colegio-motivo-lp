@@ -7,7 +7,7 @@ import { Reveal } from '../components/Reveal'
 const pilares = [
   {
     titulo: 'Acolhimento',
-    texto: 'Cada estudante é conhecido pelo nome. A escola acompanha de perto a adaptação, a rotina e o desenvolvimento de cada um.',
+    texto: 'Desde a Educação Infantil, brincadeiras, descobertas e experiências em grupo ajudam a criança a construir autonomia.',
     img: '/assets/institucional/acolhimento-8ae90de.webp',
   },
   {
@@ -17,7 +17,7 @@ const pilares = [
   },
   {
     titulo: 'Protagonismo',
-    texto: 'Projetos, eventos como a Simulação ONU e a Noite da Poesia e o grêmio estudantil abrem espaço para o aluno se posicionar.',
+    texto: 'Eventos como a Simulação ONU, a Noite da Poesia e o Motivo Cultural abrem espaço para o aluno se posicionar.',
     img: '/assets/institucional/protagonismo-bec7374.webp',
   },
   {
@@ -34,7 +34,7 @@ export function Proposta() {
     <section className="bg-cream px-5 pt-6 pb-24 md:pb-32">
       <div className="mx-auto max-w-6xl">
         <Reveal className="max-w-2xl">
-          <p className="eyebrow text-brand">Por que o Motivo</p>
+          <p className="eyebrow text-brand-ink">Por que o Motivo</p>
           <h2 className="section-title mt-3">
             Há 25 anos acompanhando cada etapa, <span className="text-navy">do primeiro dia ao vestibular.</span>
           </h2>

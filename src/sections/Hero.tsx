@@ -32,25 +32,25 @@ export function Hero() {
       <div className="mx-auto grid w-full max-w-6xl flex-1 items-center gap-6 px-5 pt-28 pb-10 md:grid-cols-[1.1fr_1fr] md:pt-24 md:pb-0">
         <div className="relative z-10 max-w-xl">
           <motion.p
-            initial={{ opacity: 0, y: 12 }}
+            initial={reduce ? false : { opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             className="eyebrow hairline-light rounded-full bg-white/10 px-3.5 py-1.5 text-white backdrop-blur-md"
           >
-            <span className="size-1.5 rounded-full bg-brand" /> 25 anos · Inscrições 2027 abertas
+            <span className="size-1.5 rounded-full bg-brand" /> 25 anos · Excelência que dá resultado
           </motion.p>
 
           <motion.h1
-            initial={{ opacity: 0, y: 24, filter: 'blur(8px)' }}
+            initial={reduce ? false : { opacity: 0, y: 24, filter: 'blur(8px)' }}
             animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
             transition={{ duration: 0.8, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
             className="mt-6 text-[clamp(2.6rem,6.4vw,4.6rem)] leading-[1.02] text-white"
           >
-            Excelência que dá <span className="text-brand">resultado.</span>
+            Inscrições 2027 <span className="block text-brand">Programa de Bolsas</span>
           </motion.h1>
 
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={reduce ? false : { opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.25 }}
           >
@@ -71,7 +71,7 @@ export function Hero() {
 
         <motion.div
           style={{ y: kidsY }}
-          initial={{ opacity: 0, y: 40 }}
+          initial={reduce ? false : { opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
           className="relative -mb-px self-end justify-self-center md:justify-self-end"

@@ -20,11 +20,15 @@ export function EnrollModal() {
     if (!isOpen) return
     const previous = document.activeElement as HTMLElement | null
     document.body.style.overflow = 'hidden'
+    // foco preso: o resto da página fica inerte
+    const behind = Array.from(document.querySelectorAll<HTMLElement>('main, header, footer'))
+    behind.forEach((el) => el.setAttribute('inert', ''))
     dialogRef.current?.focus()
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && close()
     window.addEventListener('keydown', onKey)
     return () => {
       document.body.style.overflow = ''
+      behind.forEach((el) => el.removeAttribute('inert'))
       window.removeEventListener('keydown', onKey)
       previous?.focus()
     }
@@ -46,7 +50,7 @@ export function EnrollModal() {
             aria-modal="true"
             aria-labelledby="enroll-title"
             tabIndex={-1}
-            className="relative w-full max-w-lg rounded-[28px] bg-cream p-2 shadow-2xl outline-none"
+            className="relative max-h-[calc(100dvh-1.5rem)] w-full max-w-lg overflow-y-auto overscroll-contain rounded-[28px] bg-cream p-2 shadow-2xl outline-none sm:max-h-[calc(100dvh-3rem)]"
             initial={{ y: 40, scale: 0.97 }}
             animate={{ y: 0, scale: 1 }}
             exit={{ y: 30, scale: 0.98 }}

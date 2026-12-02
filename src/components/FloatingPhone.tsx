@@ -6,7 +6,7 @@ export function FloatingPhone() {
     <a
       href={content.contato.telefoneLink}
       aria-label={`Ligar para o Colégio Motivo: ${content.contato.telefone}`}
-      className="group fixed right-4 bottom-4 z-30 flex items-center gap-2 rounded-full bg-brand p-3.5 text-white shadow-xl shadow-brand/30 transition hover:pr-5 sm:right-6 sm:bottom-6"
+      className="group fixed right-4 bottom-4 z-30 flex items-center gap-2 rounded-full bg-brand-strong p-3.5 text-white shadow-xl shadow-brand/30 transition hover:pr-5 sm:right-6 sm:bottom-6"
     >
       <span className="absolute inset-0 -z-10 animate-ping rounded-full bg-brand/40 [animation-duration:2.4s]" aria-hidden="true" />
       <Phone className="size-5" strokeWidth={2.25} />

@@ -5,7 +5,8 @@
 
   /* Marca: laranja #EA721F + azul-marinho do logo rgb(40 55 135) */
   --color-brand: oklch(0.69 0.17 50);
-  --color-brand-strong: oklch(0.62 0.18 45);
+  --color-brand-strong: oklch(0.54 0.17 40);
+  --color-brand-ink: oklch(0.55 0.17 42); /* laranja para texto em fundo claro: ≥4.5:1 */
   --color-brand-soft: oklch(0.93 0.05 60);
   --color-navy: oklch(0.36 0.14 272);
   --color-ink: oklch(0.21 0.07 272);
@@ -44,7 +45,7 @@
   }
   .btn-brand {
     @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[0.95rem] font-semibold transition duration-300 text-white;
-    background: linear-gradient(180deg in oklch, var(--color-brand), var(--color-brand-strong));
+    background: linear-gradient(180deg in oklch, oklch(0.585 0.175 46), var(--color-brand-strong)); /* branco ≥4.5:1 */
     box-shadow: 0 1px 0 rgb(255 255 255 / 25%) inset, 0 10px 24px -10px oklch(0.62 0.18 45 / 70%);
   }
   .btn-brand:hover { @apply -translate-y-0.5; }

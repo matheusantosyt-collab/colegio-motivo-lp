@@ -8,7 +8,7 @@ export function Unidades() {
       <div className="mx-auto max-w-6xl">
         <Reveal className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="eyebrow text-brand">Nossas unidades</p>
+            <p className="eyebrow text-brand-ink">Nossas unidades</p>
             <h2 className="section-title mt-3 max-w-xl">
               Perto de você em <span className="text-navy">Recife, Caruaru e Petrolina.</span>
             </h2>
@@ -28,14 +28,14 @@ export function Unidades() {
                   />
                 </div>
                 <div className="flex flex-col p-4">
-                  <p className="text-xs font-semibold tracking-[0.14em] text-brand uppercase">{u.cidade} · {u.uf}</p>
+                  <p className="text-xs font-semibold tracking-[0.14em] text-brand-ink uppercase">{u.cidade} · {u.uf}</p>
                   <h3 className="mt-1 text-2xl">{u.nome}</h3>
                   <p className="mt-2 text-sm leading-relaxed">{u.descricao}</p>
                   <div className="mt-4 grid gap-2 text-sm">
                     <p className="flex gap-2">
                       <MapPin className="mt-0.5 size-4 shrink-0 text-navy" strokeWidth={2} /> {u.endereco}
                     </p>
-                    <a href={u.link_telefone} className="flex gap-2 font-semibold text-navy hover:text-brand">
+                    <a href={u.link_telefone} className="flex gap-2 font-semibold text-navy hover:text-brand-ink">
                       <Phone className="mt-0.5 size-4 shrink-0" strokeWidth={2.25} /> {u.telefone}
                     </a>
                   </div>

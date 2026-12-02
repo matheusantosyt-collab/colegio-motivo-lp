@@ -40,6 +40,25 @@ describe('EnrollModal', () => {
     expect(document.body.style.overflow).toBe('')
   })
 
+  it('rola dentro da tela em celulares baixos', async () => {
+    const user = setup()
+    await user.click(screen.getByRole('button', { name: 'Quero me inscrever' }))
+    const dialog = screen.getByRole('dialog')
+    expect(dialog.className).toMatch(/max-h-\[calc\(100dvh/)
+    expect(dialog.className).toMatch(/overflow-y-auto/)
+  })
+
+  it('deixa o resto da página inerte enquanto aberto (foco preso)', async () => {
+    const main = document.createElement('main')
+    document.body.appendChild(main)
+    const user = setup()
+    await user.click(screen.getByRole('button', { name: 'Quero me inscrever' }))
+    expect(main.hasAttribute('inert')).toBe(true)
+    await user.keyboard('{Escape}')
+    expect(main.hasAttribute('inert')).toBe(false)
+    main.remove()
+  })
+
   it('fecha no botão Fechar', async () => {
     const user = setup()
     await user.click(screen.getByRole('button', { name: 'Quero me inscrever' }))
