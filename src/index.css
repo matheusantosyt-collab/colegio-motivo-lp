@@ -22,8 +22,9 @@
      60% neutros claros (cream, sand, white): fundo da maioria das seções
      30% azul-marinho da marca (navy → ink): hero, Programas, Resultados, CTA, rodapé, destaques de título
      10% laranja da marca (brand): só ações e pontos de atenção — botões, rótulos, números, ícones */
-  --color-cream: oklch(0.99 0.02 110); /* #FCFEF1 */
-  --color-sand: oklch(0.96 0.015 115); /* #F1F3EA */
+  /* neutros puxados para o azul-marinho do logo (matiz 272), não para o verde-amarelo */
+  --color-cream: oklch(0.985 0.004 272); /* papel: fundo base */
+  --color-sand: oklch(0.955 0.013 272); /* névoa: painéis e superfícies */
   --color-text: oklch(0.44 0.008 260); /* #53565A */
 
   --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);

@@ -32,7 +32,7 @@ const pilares = [
 
 export function Proposta() {
   return (
-    <section className="bg-cream pt-8 pb-24 md:pb-32">
+    <section className="bg-cream pt-8 pb-16 md:pb-20">
       <SectionHeader
         eyebrow="Por que o Motivo"
         parts={[['Há 25 anos acompanhando cada etapa, '], ['do primeiro dia ao vestibular.', 'text-navy']]}

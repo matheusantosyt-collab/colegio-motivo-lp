@@ -40,9 +40,8 @@ function Page() {
         <Hero />
         <Facts />
         <Proposta />
-        <Blend from={c.cream} to={c.sand} size="sm" />
         <Etapas />
-        <Blend from={c.sand} to={c.ink} />
+        <Blend from={c.cream} to={c.ink} />
         <Programas />
         <Blend from={c.ink} to={c.cream} />
         <Unidades />
