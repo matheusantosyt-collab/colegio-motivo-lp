@@ -89,24 +89,29 @@ export function Footer() {
         </p>
 
         {/* nome da escola em escala monumental, letras distribuídas na largura */}
-        <p
+        {/* o gatilho fica no bloco (visível); as letras mascaradas herdam o estado */}
+        <motion.p
+          data-wordmark
           aria-hidden="true"
+          initial="hidden"
+          whileInView="show"
+          viewport={{ once: true, amount: 0.3 }}
           className="mt-16 flex justify-between font-serif text-[min(23vw,15.5rem)] leading-[0.78] text-white select-none md:mt-20"
         >
           {WORD.split('').map((ch, i) => (
             <span key={i} className="inline-block overflow-hidden pb-[0.04em]">
               <motion.span
                 className="inline-block"
-                initial={{ y: '105%' }}
-                whileInView={{ y: '0%' }}
-                viewport={{ once: true, margin: '0px 0px -40px 0px' }}
-                transition={{ duration: 1.1, delay: i * 0.08, ease: [0.22, 1, 0.36, 1] }}
+                variants={{
+                  hidden: { y: '105%' },
+                  show: { y: '0%', transition: { duration: 1.1, delay: i * 0.08, ease: [0.22, 1, 0.36, 1] } },
+                }}
               >
                 {ch}
               </motion.span>
             </span>
           ))}
-        </p>
+        </motion.p>
       </div>
     </footer>
   )
