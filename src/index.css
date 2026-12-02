@@ -31,8 +31,8 @@
 }
 
 /* ── Temas ─────────────────────────────────────────────────────────────
-   escuro (padrão): fundo marinho contínuo, na pegada do hero
-   claro (?tema=claro): papel + névoa, seções escuras pontuais
+   escuro (?tema=escuro): fundo marinho contínuo, na pegada do hero
+   claro (padrão): papel + névoa, seções escuras pontuais
    As seções usam só estes tokens; nenhuma cor de fundo/texto fixa. */
 :root {
   --page: var(--color-ink);
@@ -113,7 +113,7 @@
     letter-spacing: -0.035em;
   }
   /* ritmo vertical único para todas as seções */
-  .section { @apply py-20 md:py-28; }
+  .section { @apply py-16 md:py-24; }
   /* card de conteúdo claro padrão */
   .card { @apply rounded-card bg-white p-6 text-text md:p-7; box-shadow: var(--card-shadow); border: 1px solid rgb(0 0 0 / 8%); }
   /* fundos por seção — escuro: brilhos longe das bordas (sem emenda); claro: degradês */

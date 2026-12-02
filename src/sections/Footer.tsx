@@ -25,7 +25,7 @@ const WORD = 'MOTIVO'
 
 export function Footer() {
   return (
-    <footer className="overflow-hidden bg-ink pt-28 pb-6 text-white md:pt-32">
+    <footer className="overflow-hidden bg-ink pt-24 pb-6 text-white md:pt-28">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
           <Col title="Contato">

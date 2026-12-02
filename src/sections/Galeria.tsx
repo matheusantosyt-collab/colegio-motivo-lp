@@ -18,7 +18,7 @@ export function Galeria() {
         parts={[['Um pouco do nosso '], ['dia a dia.', 'text-accent']]}
         lead="Escolinhas, projetos, eventos e o dia a dia em sala. Passe o mouse (ou toque) para abrir o leque."
       />
-      <div className="mt-12 px-5 pb-10 md:mt-16">
+      <div className="mt-8 px-5 pb-10 md:mt-12">
         <FanGallery items={fotos} />
       </div>
     </section>

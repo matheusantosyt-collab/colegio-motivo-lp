@@ -40,7 +40,7 @@ export function Proposta() {
         parts={[['Há 25 anos acompanhando cada etapa, '], ['do primeiro dia ao vestibular.', 'text-accent']]}
         lead="Passe o mouse ou toque nos painéis para conhecer os pilares da escola."
       />
-      <Reveal delay={0.1} className="mx-auto mt-12 max-w-6xl px-5 md:mt-16 md:px-8">
+      <Reveal delay={0.1} className="mx-auto mt-8 max-w-6xl px-5 md:mt-12 md:px-8">
         <ElasticGallery items={pilares} />
       </Reveal>
     </section>

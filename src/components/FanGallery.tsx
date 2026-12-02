@@ -11,7 +11,7 @@ export function FanGallery({ items }: { items: Item[] }) {
 
   return (
     <div
-      className="relative mx-auto h-[300px] w-full max-w-5xl sm:h-[380px] md:h-[440px]"
+      className="relative mx-auto h-[300px] w-full max-w-6xl sm:h-[380px] md:h-[440px] lg:h-[500px]"
       onPointerEnter={() => setOpen(true)}
       onPointerLeave={() => {
         setOpen(false)
@@ -19,7 +19,7 @@ export function FanGallery({ items }: { items: Item[] }) {
       }}
     >
       {/* o leque inteiro encolhe no celular */}
-      <div className="absolute bottom-0 left-1/2 origin-bottom scale-[0.5] sm:scale-[0.68] md:scale-[0.82] lg:scale-100">
+      <div className="absolute bottom-0 left-1/2 origin-bottom scale-[0.5] sm:scale-[0.68] md:scale-[0.82] lg:scale-[1.15]">
         {items.map((it, i) => {
           const t = i - mid
           const lifted = hover === i

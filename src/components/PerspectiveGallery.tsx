@@ -106,8 +106,8 @@ export function PerspectiveGallery<T extends Item>({ items, label, renderDetail 
         })}
       </div>
 
-      <div className="mx-auto mt-8 flex max-w-3xl flex-col items-center gap-6 px-5">
-        <div className="relative min-h-[150px] w-full">
+      <div className="mx-auto mt-8 flex max-w-6xl flex-col items-center gap-6 px-5 md:px-8">
+        <div className="relative min-h-[120px] w-full">
           <AnimatePresence mode="wait">
             <motion.div
               key={items[active].id}

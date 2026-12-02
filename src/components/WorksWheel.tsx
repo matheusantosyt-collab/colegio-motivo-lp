@@ -61,8 +61,10 @@ export function WorksWheel<T extends Item>({ items, title, renderDetail, id }: {
     const m = () => {
       const vw = window.innerWidth
       const vh = window.innerHeight
-      const w = vw < 768 ? 140 : 210
-      setDims({ w, ringR: Math.min(vw * 0.36, vh * 0.34, 360), drumR: w * 1.12 })
+      // cards proporcionais à tela (cabem entre o título no topo e o detalhe na base)
+      const w = vw < 768 ? 140 : Math.round(Math.min(vw * 0.2, vh * 0.3, 300))
+      // anel: cards (escala 0,62) não encostam no menu nem na base da tela
+      setDims({ w, ringR: Math.min(vw * 0.36, vh / 2 - w * 1.3 * 0.31 - 56, 360), drumR: w * 1.12 })
     }
     m()
     window.addEventListener('resize', m)
@@ -81,7 +83,7 @@ export function WorksWheel<T extends Item>({ items, title, renderDetail, id }: {
   const topTitle = useTransform(open, [0.4, 1], [0, 1])
 
   return (
-    <section ref={ref} id={id} className="relative bg-ink text-white" style={{ height: `${100 + n * 55}vh` }}>
+    <section ref={ref} id={id} className="relative bg-ink text-white" style={{ height: `${100 + n * 32}vh` }}>
       <div className="sticky top-0 h-dvh overflow-hidden">
         {/* título no centro do anel */}
         <motion.div style={{ opacity: ringTitle, scale: ringTitleScale }} className="pointer-events-none absolute inset-0 z-10 grid place-items-center px-6 text-center">

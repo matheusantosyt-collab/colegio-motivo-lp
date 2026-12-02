@@ -15,7 +15,7 @@ export function Unidades() {
         lead="Arraste os cards e faça o tour virtual para conhecer os espaços antes da visita."
       />
 
-      <Reveal delay={0.1} className="mx-auto mt-12 max-w-6xl px-5 md:mt-16 md:px-8">
+      <Reveal delay={0.1} className="mx-auto mt-8 max-w-6xl px-5 md:mt-12 md:px-8">
         <SkewedCarousel
           label="Unidades"
           items={items}

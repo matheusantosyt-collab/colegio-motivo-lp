@@ -36,7 +36,7 @@ export function Resultados() {
           </OrbitBadge>
         </div>
 
-        <ul className="mt-12 grid md:mt-16 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-8 grid gap-3 md:mt-12 sm:grid-cols-2 lg:grid-cols-4">
           {itens.map((it, i) => (
             <motion.li
               key={it.titulo}

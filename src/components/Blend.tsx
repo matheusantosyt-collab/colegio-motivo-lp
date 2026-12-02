@@ -4,7 +4,7 @@
  * Em oklab (não oklch): entre creme e marinho o matiz em oklch passaria pelo verde/ciano.
  */
 export function Blend({ from, to, size = 'lg' }: { from: string; to: string; size?: 'lg' | 'sm' }) {
-  const cls = size === 'lg' ? 'h-40 -my-20 md:h-48 md:-my-24' : 'h-24 -my-12 md:h-32 md:-my-16'
+  const cls = size === 'lg' ? 'h-32 -my-16 md:h-40 md:-my-20' : 'h-20 -my-10 md:h-28 md:-my-14'
   return (
     <div
       aria-hidden="true"
