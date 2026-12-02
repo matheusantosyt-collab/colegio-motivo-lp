@@ -1,56 +1,56 @@
-import { SplitText } from '../components/SplitText'
 import { MapPin, Phone, Rotate3d } from 'lucide-react'
+import { SplitText } from '../components/SplitText'
 import { Reveal } from '../components/Reveal'
+import { SkewedCarousel } from '../components/SkewedCarousel'
 import { content } from '../content'
+
+const items = content.unidades.map((u) => ({ ...u, id: u.nome, image: u.imagem }))
 
 export function Unidades() {
   return (
-    <section id="unidades" className="bg-cream px-5 py-24 md:py-32">
-      <div className="mx-auto max-w-6xl">
-        <Reveal className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <p className="eyebrow text-brand-ink">Nossas unidades</p>
-            <SplitText className="section-title mt-3 max-w-xl" parts={[['Perto de você em '], ['Recife, Caruaru e Petrolina.', 'text-navy']]} />
-          </div>
-          <p className="max-w-sm">Faça o tour virtual e conheça os espaços antes da visita.</p>
-        </Reveal>
+    <section id="unidades" className="overflow-hidden bg-cream py-24 md:py-28">
+      <Reveal className="mx-auto flex max-w-6xl flex-wrap items-end justify-between gap-4 px-5">
+        <div>
+          <p className="eyebrow text-brand-ink">Nossas unidades</p>
+          <SplitText className="section-title mt-3 max-w-xl" parts={[['Perto de você em '], ['Recife, Caruaru e Petrolina.', 'text-navy']]} />
+        </div>
+        <p className="max-w-sm">Arraste os cards e faça o tour virtual para conhecer os espaços antes da visita.</p>
+      </Reveal>
 
-        <ul className="mt-12 grid gap-4 md:grid-cols-2">
-          {content.unidades.map((u, i) => (
-            <Reveal as="li" key={u.nome} delay={(i % 2) * 0.08} className="hairline group grid h-full gap-2 rounded-[28px] bg-white p-2 sm:grid-cols-[0.9fr_1fr]">
-                <div className="relative aspect-[16/10] overflow-hidden rounded-[20px] bg-sand sm:aspect-auto">
-                  <img
-                    src={u.imagem}
-                    alt={`Fachada da unidade ${u.nome}`}
-                    loading="lazy"
-                    className="absolute inset-0 size-full object-cover transition duration-700 group-hover:scale-105"
-                  />
-                </div>
-                <div className="flex flex-col p-4">
-                  <p className="text-xs font-semibold tracking-[0.14em] text-brand-ink uppercase">{u.cidade} · {u.uf}</p>
-                  <h3 className="mt-1 text-2xl">{u.nome}</h3>
-                  <p className="mt-2 text-sm leading-relaxed">{u.descricao}</p>
-                  <div className="mt-4 grid gap-2 text-sm">
-                    <p className="flex gap-2">
-                      <MapPin className="mt-0.5 size-4 shrink-0 text-navy" strokeWidth={2} /> {u.endereco}
-                    </p>
-                    <a href={u.link_telefone} className="flex gap-2 font-semibold text-navy hover:text-brand-ink">
-                      <Phone className="mt-0.5 size-4 shrink-0" strokeWidth={2.25} /> {u.telefone}
-                    </a>
-                  </div>
-                  <a
-                    href={u.tour_virtual}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-5 inline-flex items-center justify-center gap-2 self-start rounded-full bg-navy px-5 py-2.5 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-ink"
-                  >
-                    <Rotate3d className="size-4" strokeWidth={2.25} /> Tour virtual
-                  </a>
-                </div>
-            </Reveal>
-          ))}
-        </ul>
-      </div>
+      <Reveal delay={0.1} className="mx-auto mt-10 max-w-6xl">
+        <SkewedCarousel
+          label="Unidades"
+          items={items}
+          renderContent={(u) => (
+            <>
+              <p className="text-xs font-semibold tracking-[0.16em] text-white/80 uppercase">
+                {u.cidade} · {u.uf}
+              </p>
+              <h3 className="mt-1 text-3xl text-white">{u.nome}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-white/85">{u.descricao}</p>
+              <p className="mt-3 flex gap-2 text-xs text-white/80">
+                <MapPin className="mt-0.5 size-3.5 shrink-0" strokeWidth={2} /> {u.endereco}
+              </p>
+              <div className="mt-4 flex flex-wrap gap-2">
+                <a
+                  href={u.tour_virtual}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-ink transition hover:bg-brand-soft"
+                >
+                  <Rotate3d className="size-4" strokeWidth={2.25} /> Tour virtual
+                </a>
+                <a
+                  href={u.link_telefone}
+                  className="hairline-light inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-semibold text-white backdrop-blur transition hover:bg-white/20"
+                >
+                  <Phone className="size-4" strokeWidth={2.25} /> {u.telefone}
+                </a>
+              </div>
+            </>
+          )}
+        />
+      </Reveal>
     </section>
   )
 }

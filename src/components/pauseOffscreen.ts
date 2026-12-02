@@ -1,5 +1,5 @@
 /** Elementos com animação CSS em loop infinito. */
-export const LOOP_SELECTOR = '.marquee, .orbit-spin, .orbit-ring, .float-y, .border-glow, .shine, .animate-ping'
+export const LOOP_SELECTOR = '.marquee, .orbit-spin, .float-y, .border-glow, .shine, .animate-ping'
 
 /**
  * Pausa as animações em loop enquanto estão fora da tela (classe `offscreen`)

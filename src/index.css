@@ -147,9 +147,3 @@
   animation-play-state: paused !important;
 }
 
-/* Anel 3D da galeria em órbita */
-@keyframes ring-spin {
-  from { transform: rotateX(-12deg) rotateY(0deg); }
-  to { transform: rotateX(-12deg) rotateY(-360deg); }
-}
-.orbit-ring { animation: ring-spin 40s linear infinite; }

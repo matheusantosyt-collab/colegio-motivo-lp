@@ -3,30 +3,23 @@ import { EnrollButton } from '../components/EnrollContext'
 import { Reveal } from '../components/Reveal'
 import { Magnetic } from '../components/Magnetic'
 import { SplitText } from '../components/SplitText'
-import { OrbitGallery } from '../components/OrbitGallery'
 import { content } from '../content'
-
-// fotos das unidades e das etapas girando em volta da chamada
-const orbita = [
-  ...content.unidades.map((u) => u.imagem),
-  ...content.etapas.map((e) => e.imagem),
-  'assets/programas/escolinhas/futsal-610dd4e.webp',
-]
 
 export function CtaFinal() {
   return (
     <section className="bg-sand px-3 py-20 md:px-5 md:py-28">
       <Reveal className="mx-auto max-w-6xl">
-        <div className="border-glow grain relative isolate flex min-h-[640px] flex-col items-center justify-center overflow-hidden rounded-[36px] px-6 py-20 text-center text-white md:min-h-[720px] md:px-16">
+        <div className="border-glow grain relative isolate flex min-h-[520px] flex-col items-center justify-center overflow-hidden rounded-[36px] px-6 py-20 text-center text-white md:min-h-[560px] md:px-16">
           <div
             className="absolute inset-0 -z-30"
             style={{ background: 'radial-gradient(ellipse at 50% 60% in oklch, oklch(0.3 0.1 272), var(--color-ink) 70%)' }}
           />
 
-          {/* anel 3D de fotos */}
-          <OrbitGallery
-            images={orbita}
-            className="absolute inset-x-0 top-[54%] -z-20 -translate-y-1/2 [--card-h:128px] [--card-w:96px] [--radius:200px] md:[--card-h:200px] md:[--card-w:150px] md:[--radius:330px]"
+          <img
+            src="assets/campanha-2027/bg-desktop.webp"
+            alt=""
+            loading="lazy"
+            className="absolute inset-0 -z-20 size-full object-cover opacity-40"
           />
 
           {/* vinheta central para leitura */}
