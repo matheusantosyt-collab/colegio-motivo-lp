@@ -10,10 +10,8 @@ export function Etapas() {
     <section
       id="etapas"
       className="relative overflow-hidden py-24 md:py-28"
-      style={{ background: 'linear-gradient(160deg in oklch, oklch(0.8 0.1 232), oklch(0.66 0.13 255))' }}
+      style={{ background: 'linear-gradient(180deg in oklch, var(--color-sky-top), var(--color-sky-bottom))' }}
     >
-      {/* curva de transição vinda da seção creme */}
-      <div className="absolute inset-x-0 -top-px h-16 bg-cream [clip-path:ellipse(60%_100%_at_50%_0%)]" aria-hidden="true" />
 
       <Reveal className="relative mx-auto max-w-6xl px-5">
         <p className="eyebrow text-ink/70">Etapas de ensino</p>

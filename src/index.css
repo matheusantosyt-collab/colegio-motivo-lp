@@ -2,6 +2,7 @@
 
 @theme {
   --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Instrument Serif', ui-serif, Georgia, serif;
 
   /* Marca: laranja #EA721F + azul-marinho do logo rgb(40 55 135) */
   --color-brand: oklch(0.69 0.17 50);
@@ -12,6 +13,10 @@
   --color-ink: oklch(0.21 0.07 272);
   --color-ink-raised: oklch(0.27 0.08 272); /* superfícies elevadas no escuro */
   --color-sky: oklch(0.72 0.11 235);
+  --color-sky-top: oklch(0.8 0.1 232);
+  --color-sky-bottom: oklch(0.66 0.13 255);
+  --color-orange-top: oklch(0.58 0.17 46);
+  --color-orange-bottom: oklch(0.5 0.17 36);
   --color-cream: oklch(0.99 0.02 110); /* #FCFEF1 */
   --color-sand: oklch(0.96 0.015 115); /* #F1F3EA */
   --color-text: oklch(0.44 0.008 260); /* #53565A */
