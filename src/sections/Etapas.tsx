@@ -14,7 +14,7 @@ export function Etapas() {
       <div className="absolute inset-x-0 -top-px h-16 bg-cream [clip-path:ellipse(60%_100%_at_50%_0%)]" aria-hidden="true" />
 
       <Reveal className="relative mx-auto max-w-6xl px-5">
-        <p className="eyebrow text-ink/70">Trajetória Motivo</p>
+        <p className="eyebrow text-ink/70">Etapas de ensino</p>
         <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
           <h2 className="section-title max-w-xl">Uma escola para cada fase do seu filho.</h2>
           <p className="max-w-sm text-ink/75">Escolha a etapa e siga direto para a pré-inscrição 2027.</p>

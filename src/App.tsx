@@ -7,6 +7,11 @@ import { Facts } from './sections/Facts'
 import { Proposta } from './sections/Proposta'
 import { Etapas } from './sections/Etapas'
 import { Programas } from './sections/Programas'
+import { Unidades } from './sections/Unidades'
+import { Resultados } from './sections/Resultados'
+import { Galeria } from './sections/Galeria'
+import { CtaFinal } from './sections/CtaFinal'
+import { Footer } from './sections/Footer'
 
 export function App() {
   return (
@@ -18,7 +23,12 @@ export function App() {
         <Proposta />
         <Etapas />
         <Programas />
+        <Unidades />
+        <Resultados />
+        <Galeria />
+        <CtaFinal />
       </main>
+      <Footer />
       <FloatingPhone />
       <EnrollModal />
     </EnrollProvider>

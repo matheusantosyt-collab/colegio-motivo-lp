@@ -61,7 +61,7 @@ export function Programas() {
   return (
     <section id="programas" className="bg-ink py-24 text-white md:py-28">
       <Reveal className="mx-auto max-w-6xl px-5">
-        <p className="eyebrow text-brand">Programas Motivo</p>
+        <p className="eyebrow text-brand">Programas</p>
         <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
           <h2 className="section-title max-w-xl text-white">Muito além da sala de aula.</h2>
           <p className="max-w-sm text-white/70">Inglês, esporte, cultura e educação socioemocional no dia a dia.</p>
