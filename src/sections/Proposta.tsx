@@ -32,7 +32,13 @@ const pilares = [
 
 export function Proposta() {
   return (
-    <section className="bg-cream pt-8 pb-16 md:pb-20">
+    <section
+      className="pt-6 pb-10 md:pb-12"
+      style={{
+        background:
+          'radial-gradient(45% 60% at 100% 10% in oklab, oklch(0.69 0.17 50 / 0.09), transparent), linear-gradient(180deg in oklab, var(--color-cream), var(--color-sand))',
+      }}
+    >
       <SectionHeader
         eyebrow="Por que o Motivo"
         parts={[['Há 25 anos acompanhando cada etapa, '], ['do primeiro dia ao vestibular.', 'text-navy']]}

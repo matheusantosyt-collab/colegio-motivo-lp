@@ -29,7 +29,7 @@ export function Hero() {
 
   // ao rolar, o quadro do hero encolhe e vira um cartão arredondado
   const inset = useTransform(scrollYProgress, [0, 0.6], [0, 18])
-  const radius = useTransform(scrollYProgress, [0, 0.6], [0, 40])
+  const radius = useTransform(scrollYProgress, [0, 0.6], [0, 28])
   const clip = useMotionTemplate`inset(${inset}px ${inset}px ${inset}px ${inset}px round ${radius}px)`
   const wordY = useTransform(scrollYProgress, [0, 1], [0, -160])
   const kidsY = useTransform(scrollYProgress, [0, 1], [0, 90])

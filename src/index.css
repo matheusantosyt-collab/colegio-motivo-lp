@@ -25,6 +25,7 @@
   /* neutros puxados para o azul-marinho do logo (matiz 272), não para o verde-amarelo */
   --color-cream: oklch(0.985 0.004 272); /* papel: fundo base */
   --color-sand: oklch(0.955 0.013 272); /* névoa: painéis e superfícies */
+  --color-mist-deep: oklch(0.87 0.045 272); /* fim do degradê claro, antes do marinho */
   --color-text: oklch(0.44 0.008 260); /* #53565A */
 
   --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);

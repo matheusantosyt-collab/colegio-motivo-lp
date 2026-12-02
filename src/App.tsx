@@ -26,6 +26,7 @@ const c = {
   white: 'white',
   sand: 'var(--color-sand)',
   navyDeep: 'var(--color-navy-deep)',
+  mistDeep: 'var(--color-mist-deep)',
 }
 
 function Page() {
@@ -41,7 +42,7 @@ function Page() {
         <Facts />
         <Proposta />
         <Etapas />
-        <Blend from={c.cream} to={c.ink} />
+        <Blend from={c.mistDeep} to={c.ink} />
         <Programas />
         <Blend from={c.ink} to={c.cream} />
         <Unidades />
