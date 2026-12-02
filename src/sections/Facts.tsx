@@ -32,7 +32,7 @@ function FactCard({ icon: Icon, n, unit, small, i }: Fact & { i: number }) {
         x.set(-200)
         y.set(-200)
       }}
-      className="group relative overflow-hidden rounded-[22px] bg-sand/60 px-5 py-5"
+      className="group relative overflow-hidden rounded-inner bg-sand/60 p-5"
     >
       <motion.div className="pointer-events-none absolute inset-0" style={{ background: bg }} aria-hidden="true" />
       <Icon className="relative size-5 text-brand-ink transition-transform duration-500 group-hover:scale-125 group-hover:rotate-12" strokeWidth={2.25} />
@@ -49,7 +49,7 @@ export function Facts() {
   return (
     <section aria-label="O Motivo em números" className="relative z-10 -mt-px overflow-x-clip bg-cream">
       <div className="mx-auto max-w-6xl -translate-y-10 px-5 md:px-8">
-        <ul className="hairline grid grid-cols-2 gap-1.5 rounded-[28px] bg-white p-1.5 shadow-xl shadow-ink/5 md:grid-cols-4">
+        <ul className="hairline grid grid-cols-2 gap-2 rounded-card bg-white p-2 shadow-xl shadow-ink/10 md:grid-cols-4">
           {facts.map((f, i) => (
             <FactCard key={f.unit} {...f} i={i} />
           ))}

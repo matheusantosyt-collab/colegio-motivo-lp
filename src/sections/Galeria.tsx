@@ -12,9 +12,8 @@ const fotos = [
 
 export function Galeria() {
   return (
-    <section className="overflow-hidden bg-white py-24 md:py-28">
+    <section className="section overflow-hidden bg-white">
       <SectionHeader
-        align="center"
         eyebrow="Vida no Motivo"
         parts={[['Um pouco do nosso '], ['dia a dia.', 'text-navy']]}
         lead="Escolinhas, projetos, eventos e o dia a dia em sala. Passe o mouse (ou toque) para abrir o leque."

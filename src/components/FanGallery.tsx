@@ -43,13 +43,13 @@ export function FanGallery({ items }: { items: Item[] }) {
               onPointerLeave={() => setHover(null)}
               onTap={() => setHover((h) => (h === i ? null : i))}
             >
-              <div className="rounded-[26px] bg-white p-2 shadow-2xl shadow-ink/25">
+              <div className="rounded-card bg-white p-2 shadow-2xl shadow-ink/25">
                 <img
                   src={it.src}
                   alt={it.legenda}
                   loading="lazy"
                   draggable={false}
-                  className="aspect-[3/4] w-full rounded-[18px] object-cover"
+                  className="aspect-[3/4] w-full rounded-inner object-cover"
                 />
               </div>
               <motion.figcaption

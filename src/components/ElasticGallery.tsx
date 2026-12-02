@@ -17,7 +17,7 @@ export function ElasticGallery({ items }: { items: Item[] }) {
         return (
           <li
             key={it.title}
-            className="relative min-h-[64px] overflow-hidden rounded-[28px] transition-[flex-grow] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] md:min-w-[72px]"
+            className="relative min-h-[64px] overflow-hidden rounded-card transition-[flex-grow] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] md:min-w-[72px]"
             style={{ flexGrow: open ? 6 : 1, flexBasis: 0 }}
           >
             <button
@@ -44,7 +44,7 @@ export function ElasticGallery({ items }: { items: Item[] }) {
               {!open && <span className="absolute inset-0 bg-ink/35 transition-colors group-hover:bg-ink/20" />}
 
               {/* número e título recolhidos */}
-              <span className={`absolute top-4 left-4 font-mono text-xs font-semibold text-white/80 tabular-nums ${open ? '' : 'max-md:top-1/2 max-md:-translate-y-1/2'}`}>
+              <span className={`absolute top-4 left-4 text-xs font-semibold text-white/80 tabular-nums ${open ? '' : 'max-md:top-1/2 max-md:-translate-y-1/2'}`}>
                 0{i + 1}
               </span>
               {!open && (

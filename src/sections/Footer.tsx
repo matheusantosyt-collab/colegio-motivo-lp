@@ -82,7 +82,7 @@ export function Footer() {
 
         <div className="mt-20 flex flex-wrap items-center gap-x-8 gap-y-4">
           <img src={content.logo} alt="Colégio Motivo" className="h-10 w-auto brightness-0 invert" width={219} height={156} />
-          <span className="font-serif text-lg text-white/70 italic">Excelência que dá resultado · desde 2001</span>
+          <span className="text-sm font-semibold text-white/70">Excelência que dá resultado · desde 2001</span>
         </div>
         <p className="mt-6 text-xs text-white/60">
           © {new Date().getFullYear()} Colégio Motivo. Todos os direitos reservados. {content.instituicao.apresentacao}
@@ -96,7 +96,7 @@ export function Footer() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, amount: 0.3 }}
-          className="mt-16 flex justify-between font-serif text-[min(23vw,15.5rem)] leading-[0.78] text-white select-none md:mt-20"
+          className="mt-16 flex justify-between text-[min(19vw,14rem)] leading-[0.8] font-extrabold tracking-[-0.04em] text-white select-none md:mt-20"
         >
           {WORD.split('').map((ch, i) => (
             <span key={i} className="inline-block overflow-hidden pb-[0.04em]">

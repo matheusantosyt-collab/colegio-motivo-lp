@@ -94,7 +94,7 @@ export function Nav() {
             initial={{ opacity: 0, y: -8 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
-            className="hairline-light mx-auto mt-2 grid max-w-6xl gap-1 rounded-[28px] bg-ink-raised/95 p-2 backdrop-blur-xl md:hidden"
+            className="hairline-light mx-auto mt-2 grid max-w-6xl gap-1 rounded-card bg-ink-raised/95 p-2 backdrop-blur-xl md:hidden"
           >
             {[...links, { href: content.portalAtlas, label: 'Portal Atlas' }].map((l) => (
               <li key={l.href}>
@@ -102,7 +102,7 @@ export function Nav() {
                   href={l.href}
                   onClick={() => setOpen(false)}
                   {...(l.href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-                  className="block rounded-[20px] px-5 py-3.5 font-medium text-white hover:bg-white/10"
+                  className="block rounded-inner px-5 py-3.5 font-medium text-white hover:bg-white/10"
                 >
                   {l.label}
                 </a>

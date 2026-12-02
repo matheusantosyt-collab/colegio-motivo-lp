@@ -97,8 +97,8 @@ export function Hero() {
               >
                 <Laurel />
                 <span className="text-center leading-tight">
-                  <span className="block font-serif text-2xl md:text-3xl">25 anos</span>
-                  <span className="block font-serif text-sm text-white/70 italic">desde 2001</span>
+                  <span className="block text-xl font-bold tracking-tight md:text-2xl">25 anos</span>
+                  <span className="eyebrow mt-1 block text-[0.65rem] text-white/70">desde 2001</span>
                 </span>
                 <Laurel flip />
               </motion.div>
@@ -106,7 +106,7 @@ export function Hero() {
                 initial={{ opacity: 0, y: 14 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.85, ease }}
-                className="ml-auto text-right font-serif text-lg leading-snug text-white/85 italic md:text-2xl"
+                className="ml-auto text-right text-sm leading-snug font-semibold text-white/85 md:text-lg"
               >
                 Recife · Caruaru · Petrolina
               </motion.p>
@@ -145,7 +145,7 @@ export function Hero() {
                 initial={{ opacity: 0, y: 24, filter: 'blur(10px)' }}
                 animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
                 transition={{ duration: 1, delay: 0.9, ease }}
-                className="font-serif text-[clamp(2.2rem,4.6vw,3.8rem)] leading-[0.95] font-normal tracking-normal text-white italic [text-shadow:0_4px_30px_oklch(0.21_0.07_272/0.8)]"
+                className="display-title text-white [text-shadow:0_4px_30px_oklch(0.21_0.07_272/0.8)]"
               >
                 Inscrições 2027 <span className="block text-brand">Programa de Bolsas</span>
               </motion.h1>

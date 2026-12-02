@@ -12,7 +12,7 @@ export function Programas() {
         <div>
           <p className="eyebrow justify-center text-brand">Programas</p>
           <h2 className="section-title mt-3 text-white">
-            Muito além da <span className="font-serif font-normal text-brand italic">sala de aula.</span>
+            Muito além da <span className="text-brand">sala de aula.</span>
           </h2>
         </div>
       }

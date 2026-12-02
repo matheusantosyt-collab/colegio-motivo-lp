@@ -8,14 +8,14 @@ const items = content.unidades.map((u) => ({ ...u, id: u.nome, image: u.imagem }
 
 export function Unidades() {
   return (
-    <section id="unidades" className="overflow-hidden bg-cream py-24 md:py-28">
+    <section id="unidades" className="section overflow-hidden bg-cream">
       <SectionHeader
         eyebrow="Nossas unidades"
         parts={[['Perto de você em '], ['Recife, Caruaru e Petrolina.', 'text-navy']]}
         lead="Arraste os cards e faça o tour virtual para conhecer os espaços antes da visita."
       />
 
-      <Reveal delay={0.1} className="mx-auto mt-10 max-w-6xl md:mt-14">
+      <Reveal delay={0.1} className="mx-auto mt-12 max-w-6xl md:mt-16">
         <SkewedCarousel
           label="Unidades"
           items={items}

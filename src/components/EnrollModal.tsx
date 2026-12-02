@@ -50,14 +50,14 @@ export function EnrollModal() {
             aria-modal="true"
             aria-labelledby="enroll-title"
             tabIndex={-1}
-            className="relative max-h-[calc(100dvh-1.5rem)] w-full max-w-lg overflow-y-auto overscroll-contain rounded-[28px] bg-cream p-2 shadow-2xl outline-none sm:max-h-[calc(100dvh-3rem)]"
+            className="relative max-h-[calc(100dvh-1.5rem)] w-full max-w-lg overflow-y-auto overscroll-contain rounded-card bg-cream p-2 shadow-2xl outline-none sm:max-h-[calc(100dvh-3rem)]"
             initial={{ y: 40, scale: 0.97 }}
             animate={{ y: 0, scale: 1 }}
             exit={{ y: 30, scale: 0.98 }}
             transition={{ type: 'spring', stiffness: 380, damping: 32 }}
           >
             {/* raio interno = 28 - 8 = 20 */}
-            <div className="relative overflow-hidden rounded-[20px] bg-ink px-6 pt-6 pb-7 text-white">
+            <div className="relative overflow-hidden rounded-inner bg-ink px-6 pt-6 pb-7 text-white">
               <div
                 className="pointer-events-none absolute -top-16 -right-10 size-48 rounded-full opacity-60 blur-2xl"
                 style={{ background: 'radial-gradient(circle in oklch, var(--color-brand), transparent 70%)' }}
@@ -86,7 +86,7 @@ export function EnrollModal() {
                     href={i.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group hairline flex items-center gap-4 rounded-[20px] bg-white px-5 py-3.5 transition hover:border-brand/40 hover:bg-brand-soft/40"
+                    className="group hairline flex items-center gap-4 rounded-inner bg-white px-5 py-3.5 transition hover:border-brand/40 hover:bg-brand-soft/40"
                   >
                     <span className="flex-1">
                       <span className="block font-semibold text-ink">{i.rotulo.replace(' | ', ' · ')}</span>
@@ -105,13 +105,13 @@ export function EnrollModal() {
                 href={content.edital}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hairline flex flex-1 items-center justify-center gap-2 rounded-[20px] bg-white px-4 py-3 text-sm font-semibold text-navy hover:bg-sand"
+                className="hairline flex flex-1 items-center justify-center gap-2 rounded-inner bg-white px-4 py-3 text-sm font-semibold text-navy hover:bg-sand"
               >
                 <FileText className="size-4" strokeWidth={2.25} /> Edital do Programa de Bolsas
               </a>
               <a
                 href={content.contato.telefoneLink}
-                className="hairline flex flex-1 items-center justify-center gap-2 rounded-[20px] bg-white px-4 py-3 text-sm font-semibold text-navy hover:bg-sand"
+                className="hairline flex flex-1 items-center justify-center gap-2 rounded-inner bg-white px-4 py-3 text-sm font-semibold text-navy hover:bg-sand"
               >
                 <Phone className="size-4" strokeWidth={2.25} /> {content.contato.telefone}
               </a>

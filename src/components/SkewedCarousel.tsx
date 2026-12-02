@@ -54,7 +54,7 @@ export function SkewedCarousel<T extends Item>({ items, label, renderContent }: 
         >
           {items.map((it, i) => (
             <li key={it.id} className="shrink-0" style={{ width: geo.card }}>
-              <article className="group relative h-[460px] -skew-x-6 overflow-hidden rounded-[28px] shadow-2xl shadow-ink/20 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] focus-within:skew-x-0 hover:skew-x-0">
+              <article className="group relative h-[460px] -skew-x-6 overflow-hidden rounded-card shadow-2xl shadow-ink/20 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] focus-within:skew-x-0 hover:skew-x-0">
                 <img
                   src={it.image}
                   alt=""

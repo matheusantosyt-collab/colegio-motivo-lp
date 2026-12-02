@@ -16,7 +16,7 @@ const itens = [
 export function Resultados() {
   return (
     <section
-      className="relative overflow-hidden py-24 text-white md:py-28"
+      className="section relative overflow-hidden text-white"
       style={{ background: 'radial-gradient(80% 60% at 85% 30% in oklch, oklch(0.66 0.17 55 / 0.55), transparent), linear-gradient(180deg in oklch, var(--color-orange-top), var(--color-orange-bottom))' }}
     >
       <div
@@ -46,13 +46,13 @@ export function Resultados() {
               whileHover={{ y: -8, rotate: i % 2 ? 1.5 : -1.5 }}
               viewport={{ once: true, margin: '-60px' }}
               transition={{ type: 'spring', stiffness: 160, damping: 18, delay: i * 0.08 }}
-              className="group h-full rounded-[28px] border border-white/25 bg-white/12 p-2 backdrop-blur-sm"
+              className="group h-full"
             >
-                <div className="h-full rounded-[20px] bg-white p-5 text-text">
+                <div className="card h-full text-text">
                   <div className="grid size-16 place-items-center rounded-full bg-brand-soft/60">
                     <img src={it.icon} alt="" className="size-11 object-contain transition-transform duration-500 group-hover:scale-110 group-hover:-rotate-6" />
                   </div>
-                  <h3 className="mt-5 text-xl">{it.titulo}</h3>
+                  <h3 className="mt-5 text-2xl">{it.titulo}</h3>
                   <p className="mt-1.5 text-sm leading-relaxed">{it.texto}</p>
                 </div>
             </motion.li>

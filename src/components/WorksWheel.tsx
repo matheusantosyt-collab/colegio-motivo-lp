@@ -36,7 +36,7 @@ function Card({ it, i, n, open, turn, dims }: { it: Item; i: number; n: number; 
   const opacity = useTransform(pose, (p) => p.opacity)
   return (
     <motion.div
-      className="absolute top-1/2 left-1/2 overflow-hidden rounded-[22px] border border-white/10 bg-ink-raised shadow-2xl shadow-black/40"
+      className="absolute top-1/2 left-1/2 overflow-hidden rounded-inner border border-white/10 bg-ink-raised shadow-2xl shadow-black/40"
       style={{ width: dims.w, height: dims.w * 1.3, marginLeft: -dims.w / 2, marginTop: (-dims.w * 1.3) / 2, x, y, z, rotateY, scale, opacity }}
     >
       <img src={it.image} alt={it.title} draggable={false} className="size-full object-cover" />

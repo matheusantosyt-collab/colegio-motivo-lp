@@ -19,11 +19,10 @@ export function Etapas() {
   return (
     <section
       id="etapas"
-      className="relative overflow-hidden py-24 md:py-28"
+      className="section relative overflow-hidden"
       style={{ background: 'linear-gradient(180deg in oklch, var(--color-sky-top), var(--color-sky-bottom))' }}
     >
       <SectionHeader
-        align="center"
         eyebrow="Etapas de ensino"
         parts={[['Uma escola para cada '], ['fase do seu filho.', 'text-navy']]}
         lead="Passe o mouse pelos cards (ou toque) para escolher a etapa e seguir direto para a pré-inscrição 2027."
@@ -34,7 +33,7 @@ export function Etapas() {
           label="Etapas de ensino"
           items={items}
           renderDetail={(e, i) => (
-            <div className="hairline rounded-[28px] bg-white/85 p-6 text-center shadow-xl shadow-ink/10 backdrop-blur md:p-7">
+            <div className="card text-center">
               <p className="text-xs font-semibold tracking-[0.16em] text-brand-ink uppercase">
                 {e.unidade ? (
                   <span className="inline-flex items-center gap-1">

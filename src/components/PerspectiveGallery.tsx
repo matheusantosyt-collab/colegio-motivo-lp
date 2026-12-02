@@ -70,7 +70,7 @@ export function PerspectiveGallery<T extends Item>({ items, label, renderDetail 
               aria-pressed={on}
               onClick={() => go(i)}
               style={{ height: w.on * 1.3 }}
-              className="relative shrink-0 overflow-hidden rounded-[22px] bg-ink-raised shadow-xl shadow-ink/25 outline-none focus-visible:ring-4 focus-visible:ring-brand"
+              className="relative shrink-0 overflow-hidden rounded-inner bg-ink-raised shadow-xl shadow-ink/25 outline-none focus-visible:ring-4 focus-visible:ring-brand"
               animate={{
                 width: on ? w.on : w.off,
                 rotateY: on ? 0 : d < 0 ? Math.min(38, 18 + abs * 6) : -Math.min(38, 18 + abs * 6),
@@ -89,7 +89,7 @@ export function PerspectiveGallery<T extends Item>({ items, label, renderDetail 
                 }}
               />
               {!on && <span className="absolute inset-0 bg-ink/30" />}
-              <span className="absolute top-3 left-3 font-mono text-[0.7rem] font-semibold text-white/90 tabular-nums">
+              <span className="absolute top-3 left-3 text-[0.7rem] font-semibold text-white/90 tabular-nums">
                 0{i + 1}
               </span>
               <span
@@ -128,7 +128,7 @@ export function PerspectiveGallery<T extends Item>({ items, label, renderDetail 
           >
             <ChevronLeft className="size-5" strokeWidth={2.25} />
           </button>
-          <span className="font-mono text-sm font-semibold text-ink tabular-nums">
+          <span className="text-sm font-semibold text-ink tabular-nums">
             0{active + 1} / 0{items.length}
           </span>
           <button

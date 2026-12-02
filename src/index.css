@@ -1,8 +1,12 @@
 @import 'tailwindcss';
 
 @theme {
-  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
-  --font-serif: 'Instrument Serif', ui-serif, Georgia, serif;
+  /* uma única família em todo o site; hierarquia só por peso e tamanho */
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+
+  /* raios padrão: card externo e conteúdo interno (interno = externo − padding 8px) */
+  --radius-card: 28px;
+  --radius-inner: 20px;
 
   /* Marca: laranja #EA721F + azul-marinho do logo rgb(40 55 135) */
   --color-brand: oklch(0.69 0.17 50);
@@ -34,7 +38,7 @@
   }
   h1, h2, h3 {
     @apply font-bold text-ink;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.03em;
     text-wrap: balance;
   }
   :focus-visible {
@@ -70,6 +74,15 @@
   .section-title {
     @apply text-[clamp(2rem,2.6vw+1rem,3.25rem)] leading-[1.06];
   }
+  /* títulos de destaque (hero e CTA final) */
+  .display-title {
+    @apply text-[clamp(2.25rem,4.4vw,3.75rem)] leading-[1.02] font-extrabold;
+    letter-spacing: -0.035em;
+  }
+  /* ritmo vertical único para todas as seções */
+  .section { @apply py-24 md:py-32; }
+  /* card de conteúdo claro padrão */
+  .card { @apply rounded-card bg-white p-6 shadow-xl shadow-ink/10 md:p-7; border: 1px solid rgb(0 0 0 / 8%); }
   .lead {
     @apply text-base leading-relaxed md:text-lg;
   }

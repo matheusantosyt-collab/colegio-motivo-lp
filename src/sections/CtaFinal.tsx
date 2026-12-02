@@ -7,9 +7,9 @@ import { content } from '../content'
 
 export function CtaFinal() {
   return (
-    <section className="bg-sand px-3 py-24 md:px-8 md:py-28">
+    <section className="section bg-sand px-3 md:px-8">
       <Reveal className="mx-auto max-w-6xl">
-        <div className="border-glow grain relative isolate flex min-h-[520px] flex-col items-center justify-center overflow-hidden rounded-[36px] px-6 py-20 text-center text-white md:min-h-[560px] md:px-16">
+        <div className="border-glow grain relative isolate flex min-h-[520px] flex-col items-center justify-center overflow-hidden rounded-card px-6 py-20 text-center text-white md:min-h-[560px] md:px-16">
           <div
             className="absolute inset-0 -z-30"
             style={{ background: 'radial-gradient(ellipse at 50% 60% in oklch, oklch(0.3 0.1 272), var(--color-ink) 70%)' }}
@@ -31,8 +31,8 @@ export function CtaFinal() {
 
           <p className="eyebrow text-brand">Programa de Bolsas 2027</p>
           <SplitText
-            className="mx-auto mt-4 max-w-3xl text-[clamp(2.1rem,5vw,3.8rem)] leading-[1.04] text-white [text-shadow:0_6px_40px_oklch(0.21_0.07_272)]"
-            parts={[['O próximo capítulo do seu filho '], ['começa aqui.', 'font-serif font-normal text-brand italic']]}
+            className="display-title mx-auto mt-4 max-w-3xl text-white [text-shadow:0_6px_40px_oklch(0.21_0.07_272)]"
+            parts={[['O próximo capítulo do seu filho '], ['começa aqui.', 'text-brand']]}
           />
           <p className="mx-auto mt-5 max-w-xl text-white/85 [text-shadow:0_2px_20px_oklch(0.21_0.07_272)]">
             Escolha a etapa, faça a pré-inscrição no Atlas e leia o edital com as regras do Programa de Bolsas.
