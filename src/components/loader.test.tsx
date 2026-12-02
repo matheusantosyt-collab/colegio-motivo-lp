@@ -7,11 +7,11 @@ function Probe() {
 }
 
 describe('Blend', () => {
-  it('faz um degradê vertical em oklch entre as duas cores', () => {
+  it('faz um degradê vertical em oklab (sem desvio de matiz) entre as duas cores', () => {
     const { container } = render(<Blend from="var(--color-cream)" to="var(--color-ink)" />)
     const el = container.firstElementChild as HTMLElement
     expect(el.getAttribute('aria-hidden')).toBe('true')
-    expect(el.style.background).toContain('in oklch')
+    expect(el.style.background).toContain('in oklab')
     expect(el.style.background).toContain('var(--color-cream)')
     expect(el.style.background).toContain('var(--color-ink)')
   })
