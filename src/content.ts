@@ -1,6 +1,6 @@
 import raw from '../public/dados/colegio.json'
 
-const abs = (p: string) => (p.startsWith('/') ? p : `/${p}`)
+const abs = (p: string) => p.replace(/^\/+/, '') // relativo: funciona na raiz ou em subpasta
 
 export type Inscricao = { rotulo: string; url: string }
 export type Etapa = { nome: string; curto: string; descricao: string; imagem: string; atlasUrl: string; unidade?: string }
@@ -19,20 +19,10 @@ const etapas: Etapa[] = raw.segmentos.map((s, i) => ({
   nome: s.nome,
   curto: curtos[i],
   descricao: s.descricao,
-  imagem: i === 4 ? '/assets/segmentos/turma-pre-ita-ime/pre-ita-card.webp' : abs(s.imagem),
+  imagem: abs(s.imagem),
   atlasUrl: url(atlasPorEtapa[i]),
   ...(i === 4 ? { unidade: 'Boa Viagem' } : {}),
 }))
-
-// Fotos reais no lugar dos banners com texto embutido
-const fotoPrograma: Record<string, string> = {
-  'Ensino Bilíngue': '/assets/programas/ensino-bilingue/bilingue-card.webp',
-  'Ensino Integral': '/assets/programas/ensino-integral/img-9606-8c2366f.jpg',
-  Escolinhas: '/assets/programas/escolinhas/futsal-610dd4e.webp',
-  'Laboratório Inteligência de Vida (LIV)': '/assets/institucional/liv-divulgacao-okok-2a76c09.jpg',
-  Eventos: '/assets/programas/eventos/noite-da-poesia-f5f02d9.webp',
-  'Projetos pedagógicos': '/assets/programas/projetos-pedagogicos/motivo-med-3af7c1e.webp',
-}
 
 export const content = {
   instituicao: raw.instituicao,
@@ -44,5 +34,5 @@ export const content = {
   edital: abs(raw.ingresso.campanha_2027.edital_local),
   etapas,
   unidades: raw.unidades.map((u) => ({ ...u, imagem: abs(u.imagem) })),
-  programas: raw.programas.map((p) => ({ nome: p.nome, descricao: p.descricao, imagem: fotoPrograma[p.nome] ?? abs(p.imagem) })) as Programa[],
+  programas: raw.programas.map((p) => ({ nome: p.nome, descricao: p.descricao, imagem: abs(p.imagem) })) as Programa[],
 }

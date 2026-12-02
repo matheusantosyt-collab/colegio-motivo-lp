@@ -4,12 +4,12 @@ import { ChevronLeft, ChevronRight } from 'lucide-react'
 import { Reveal } from '../components/Reveal'
 
 const fotos = [
-  { src: '/assets/programas/escolinhas/ballet-e560033.webp', legenda: 'Balé nas Escolinhas' },
-  { src: '/assets/programas/eventos/gremio-estudantil-aeafa85.webp', legenda: 'Grêmio estudantil' },
-  { src: '/assets/programas/eventos/projeto-100-livros-8307b11.webp', legenda: 'Projeto 100 Livros' },
-  { src: '/assets/programas/ensino-integral/img-9613-038b146.jpg', legenda: 'Ensino Integral' },
-  { src: '/assets/programas/projetos-pedagogicos/matematica-essencial-motivo-qq03zfmar85i05z2r2kiiovv9uno1mm262rfqetx9i-1ba1c72.webp', legenda: 'Matemática Essencial' },
-  { src: '/assets/segmentos/ensino-fundamental-anos-iniciais/santecreative-139-7637ae8.webp', legenda: 'Anos Iniciais' },
+  { src: 'assets/programas/escolinhas/ballet-e560033.webp', legenda: 'Balé nas Escolinhas' },
+  { src: 'assets/programas/eventos/gremio-estudantil-aeafa85.webp', legenda: 'Grêmio estudantil' },
+  { src: 'assets/programas/eventos/projeto-100-livros-8307b11.webp', legenda: 'Projeto 100 Livros' },
+  { src: 'assets/programas/ensino-integral/img-9613-038b146.jpg', legenda: 'Ensino Integral' },
+  { src: 'assets/programas/projetos-pedagogicos/matematica-essencial-motivo-qq03zfmar85i05z2r2kiiovv9uno1mm262rfqetx9i-1ba1c72.webp', legenda: 'Matemática Essencial' },
+  { src: 'assets/segmentos/educacao-infantil/santecreative-139-7637ae8.webp', legenda: 'Anos Iniciais' },
 ]
 
 /** Pilha de fotos: arraste para o lado ou use as setas. */

@@ -9,7 +9,7 @@ export function CtaFinal() {
       <Reveal className="mx-auto max-w-6xl">
         <div className="grain relative isolate overflow-hidden rounded-[36px] bg-ink px-6 py-16 text-center text-white md:px-16 md:py-20">
           <img
-            src="/assets/campanha-2027/bg-desktop-dc93611.jpg"
+            src="assets/campanha-2027/bg-desktop.webp"
             alt=""
             loading="lazy"
             className="absolute inset-0 -z-20 size-full object-cover opacity-45"

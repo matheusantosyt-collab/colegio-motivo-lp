@@ -3,10 +3,10 @@ import { Reveal } from '../components/Reveal'
 // TODO(revisar): substituir os textos por números confirmados (ano, fonte e autorização).
 // O pacote de assets traz as peças "feed-aprovados-ita-2022" e "ing-site-particulares-motivo".
 const itens = [
-  { icon: '/assets/icones/enem-incone-site-resultados-c9d6753.webp', titulo: 'ENEM', texto: 'Simulados no formato do Enem já a partir do 9º ano.' },
-  { icon: '/assets/icones/ssa-3-incone-site-resultados-35c539e.webp', titulo: 'SSA', texto: 'Simulados no formato do SSA já a partir do 9º ano.' },
-  { icon: '/assets/icones/medalha-incone-site-resultados-47e167b.webp', titulo: 'ITA e IME', texto: 'Turma Pré-ITA/IME dedicada na unidade Boa Viagem.' },
-  { icon: '/assets/icones/particular-incone-site-resultados-eaee5d0.webp', titulo: 'Vestibulares', texto: 'Acompanhamento pedagógico e preparação para vestibulares na rotina do Ensino Médio.' },
+  { icon: 'assets/icones/enem-incone-site-resultados-c9d6753.webp', titulo: 'ENEM', texto: 'Simulados no formato do Enem já a partir do 9º ano.' },
+  { icon: 'assets/icones/ssa-3-incone-site-resultados-35c539e.webp', titulo: 'SSA', texto: 'Simulados no formato do SSA já a partir do 9º ano.' },
+  { icon: 'assets/icones/medalha-incone-site-resultados-47e167b.webp', titulo: 'ITA e IME', texto: 'Turma Pré-ITA/IME dedicada na unidade Boa Viagem.' },
+  { icon: 'assets/icones/particular-incone-site-resultados-eaee5d0.webp', titulo: 'Vestibulares', texto: 'Acompanhamento pedagógico e preparação para vestibulares na rotina do Ensino Médio.' },
 ]
 
 export function Resultados() {

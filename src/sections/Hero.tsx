@@ -12,9 +12,9 @@ export function Hero() {
   return (
     <section id="topo" className="grain relative isolate flex min-h-dvh flex-col overflow-hidden bg-ink text-white">
       <motion.picture className="absolute inset-0 -z-20 block" style={{ scale: bgScale }}>
-        <source media="(max-width: 767px)" srcSet="/assets/campanha-2027/hero-mobile-c253aab.webp" />
+        <source media="(max-width: 767px)" srcSet="assets/campanha-2027/hero-mobile-c253aab.webp" />
         <img
-          src="/assets/campanha-2027/bg-desktop-dc93611.jpg"
+          src="assets/campanha-2027/bg-desktop.webp"
           alt=""
           className="size-full object-cover"
           fetchPriority="high"
@@ -77,7 +77,7 @@ export function Hero() {
           className="relative -mb-px self-end justify-self-center md:justify-self-end"
         >
           <img
-            src="/assets/campanha-2027/alunos-motivo-a827357.png"
+            src="assets/campanha-2027/alunos-motivo-a827357.png"
             alt="Dois estudantes do Colégio Motivo sorrindo, de uniforme"
             width={862}
             height={744}

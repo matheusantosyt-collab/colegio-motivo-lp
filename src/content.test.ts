@@ -13,7 +13,7 @@ describe('content', () => {
   })
 
   it('aponta o edital para o PDF local', () => {
-    expect(content.edital).toMatch(/^\/assets\/campanha-2027\/.+\.pdf$/)
+    expect(content.edital).toMatch(/^assets\/campanha-2027\/.+\.pdf$/)
   })
 
   it('tem 5 etapas e 4 unidades', () => {
@@ -29,8 +29,8 @@ describe('content', () => {
     expect(content.etapas[3].atlasUrl).toBe(content.inscricoes[3].url)
   })
 
-  it('usa caminhos absolutos para imagens', () => {
-    for (const e of content.etapas) expect(e.imagem.startsWith('/assets/')).toBe(true)
-    for (const u of content.unidades) expect(u.imagem.startsWith('/assets/')).toBe(true)
+  it('usa caminhos relativos para imagens (funciona em subpasta)', () => {
+    for (const e of content.etapas) expect(e.imagem.startsWith('assets/')).toBe(true)
+    for (const u of content.unidades) expect(u.imagem.startsWith('assets/')).toBe(true)
   })
 })

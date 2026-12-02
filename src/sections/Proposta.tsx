@@ -8,22 +8,22 @@ const pilares = [
   {
     titulo: 'Acolhimento',
     texto: 'Desde a Educação Infantil, brincadeiras, descobertas e experiências em grupo ajudam a criança a construir autonomia.',
-    img: '/assets/institucional/acolhimento-8ae90de.webp',
+    img: 'assets/institucional/acolhimento-8ae90de.webp',
   },
   {
     titulo: 'Proposta pedagógica',
     texto: 'Leitura, escrita e matemática ganham sentido em situações que convidam a investigar e resolver problemas, etapa por etapa.',
-    img: '/assets/institucional/nossa-missao-proposta-pedagogica-5f53a39.webp',
+    img: 'assets/institucional/nossa-missao-proposta-pedagogica-5f53a39.webp',
   },
   {
     titulo: 'Protagonismo',
     texto: 'Eventos como a Simulação ONU, a Noite da Poesia e o Motivo Cultural abrem espaço para o aluno se posicionar.',
-    img: '/assets/institucional/protagonismo-bec7374.webp',
+    img: 'assets/institucional/protagonismo-bec7374.webp',
   },
   {
     titulo: 'Ética e convivência',
     texto: 'O Laboratório Inteligência de Vida trabalha emoções e relações no dia a dia, junto com valores construídos em família.',
-    img: '/assets/institucional/etica-09987c1.webp',
+    img: 'assets/institucional/etica-09987c1.webp',
   },
 ]
 
