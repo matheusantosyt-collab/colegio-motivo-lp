@@ -1,0 +1,3511 @@
+[
+  {
+    "arquivo": "assets/campanha-2027/alunos-motivo-a827357.png",
+    "categoria": "campanha-2027",
+    "largura": 862,
+    "altura": 744,
+    "bytes": 206417,
+    "sha256": "abf739b39420e44778e2e85e4f1ab6a569d38599df738c1c74e31c6f7f803e05",
+    "url_original": "https://colegiomotivo.com.br/inscricoes2027/assets/images/alunos-motivo.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/inscricoes2027/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/campanha-2027/banner-site-motivo-matricula-1920x865px-9bf4f7f.png",
+    "categoria": "campanha-2027",
+    "largura": 1920,
+    "altura": 865,
+    "bytes": 635572,
+    "sha256": "22272742e11dd195bd03aea25828aad5e0ffb398253c20f6ecdd87aaef1938da",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2026/08/BANNER-Site-Motivo_Matricula_1920x865px.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/"
+    ],
+    "uso": [
+      "banner (min-width:768px)",
+      "banner (max-width:767px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/campanha-2027/bg-desktop-dc93611.jpg",
+    "categoria": "campanha-2027",
+    "largura": 1920,
+    "altura": 1084,
+    "bytes": 494470,
+    "sha256": "0f6a6b183021c0dc31d1d715c3d5690c1c1e66cfd61e98506eefedbcd79b4a0e",
+    "url_original": "https://colegiomotivo.com.br/inscricoes2027/assets/images/bg-desktop.jpg",
+    "paginas": [
+      "https://colegiomotivo.com.br/inscricoes2027/"
+    ],
+    "uso": [
+      "fundo CSS"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/campanha-2027/edital-do-programa-de-bolsas-do-motivo-2027-9214485.pdf",
+    "categoria": "campanha-2027",
+    "largura": null,
+    "altura": null,
+    "bytes": 1344916,
+    "sha256": "6eb04012b43677188c88957dc599857d531d61fcb0dc0b516ec888eda8c341b8",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2026/08/Edital_do_Programa_de_bolsas_do_Motivo_2027.pdf",
+    "paginas": [
+      "https://colegiomotivo.com.br/inscricoes2027/"
+    ],
+    "uso": [
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/campanha-2027/hero-mobile-c253aab.webp",
+    "categoria": "campanha-2027",
+    "largura": 767,
+    "altura": 1364,
+    "bytes": 73628,
+    "sha256": "b942fc82c3cc43a403bb6360bfcf2537a86bb5652541a1b99a9e83189df6069c",
+    "url_original": "https://colegiomotivo.com.br/inscricoes2027/assets/images/hero-mobile.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/inscricoes2027/"
+    ],
+    "uso": [
+      "fundo CSS"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/creditos/agencia-titanio-logo-1cefcf1.png",
+    "categoria": "creditos",
+    "largura": 125,
+    "altura": 49,
+    "bytes": 2027,
+    "sha256": "3e9a48f368f38e0f8282f69ea67a2778aa74e6c8d7ab505f25fcda484ca8f017",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/07/agencia-titanio-logo.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/contato/fale-conosco/",
+      "https://colegiomotivo.com.br/estude-no-motivo/",
+      "https://colegiomotivo.com.br/quem-somos/conheca-o-motivo/",
+      "https://colegiomotivo.com.br/quem-somos/nossa-historia/",
+      "https://colegiomotivo.com.br/quem-somos/nosso-time/",
+      "https://colegiomotivo.com.br/quem-somos/proposta/",
+      "https://colegiomotivo.com.br/quem-somos/unidades/",
+      "https://colegiomotivo.com.br/saiba-mais/ensino-bilingue/",
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/",
+      "https://colegiomotivo.com.br/saiba-mais/escolinhas/",
+      "https://colegiomotivo.com.br/saiba-mais/eventos/",
+      "https://colegiomotivo.com.br/saiba-mais/laboratorio-inteligencia-de-vida/",
+      "https://colegiomotivo.com.br/saiba-mais/projetos-pedagogicos/",
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/",
+      "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/",
+      "https://colegiomotivo.com.br/unidade/boa-viagem/",
+      "https://colegiomotivo.com.br/unidade/caruaru/",
+      "https://colegiomotivo.com.br/unidade/casa-forte/",
+      "https://colegiomotivo.com.br/unidade/petrolina/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/depoimentos/depoimentos-350x275px-01-qd367ld97p1f5881b7n3knh981iatpwa3e6w8nbz9a-9cf3dda.png",
+    "categoria": "depoimentos",
+    "largura": 350,
+    "altura": 275,
+    "bytes": 52402,
+    "sha256": "95ccd23fe7d5461108d627507b62d478d983ca4c2bc46fefd48c6dbeff97542c",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/elementor/thumbs/depoimentos_350x275px_01-qd367ld97p1f5881b7n3knh981iatpwa3e6w8nbz9a.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": [
+      "Sophie"
+    ]
+  },
+  {
+    "arquivo": "assets/depoimentos/depoimentos-350x275px-02-qd367yizvdjfnrox6dbvjk5pjfpfthcit7boyisgu6-9776d58.png",
+    "categoria": "depoimentos",
+    "largura": 350,
+    "altura": 275,
+    "bytes": 52487,
+    "sha256": "ae5174792615423026ef507fbf449fff1696d022a97d4f4134a5cdbae066a994",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/elementor/thumbs/depoimentos_350x275px_02-qd367yizvdjfnrox6dbvjk5pjfpfthcit7boyisgu6.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": [
+      "Maria"
+    ]
+  },
+  {
+    "arquivo": "assets/depoimentos/depoimentos-350x275px-03-qd368boqj21g6b5t1j0nigu5utwkt8srj0ghoe8yf2-0611a24.png",
+    "categoria": "depoimentos",
+    "largura": 350,
+    "altura": 275,
+    "bytes": 53054,
+    "sha256": "145cd7e92b424b8e25b2734b817cf4b21531e346cfed54c2dece991ce1fa7381",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/elementor/thumbs/depoimentos_350x275px_03-qd368boqj21g6b5t1j0nigu5utwkt8srj0ghoe8yf2.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": [
+      "Sophie"
+    ]
+  },
+  {
+    "arquivo": "assets/depoimentos/depoimentos-350x275px-04-qd368nwmzwi6d8o226aswvr5ku8clb59woxswzqu66-e05797c.png",
+    "categoria": "depoimentos",
+    "largura": 350,
+    "altura": 275,
+    "bytes": 45318,
+    "sha256": "fcfd4950b331dfdb4b40aab98c6d7b8117602a8d37ee805fb98af017c2e5fc4b",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/elementor/thumbs/depoimentos_350x275px_04-qd368nwmzwi6d8o226aswvr5ku8clb59woxswzqu66.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": [
+      "Maria"
+    ]
+  },
+  {
+    "arquivo": "assets/equipe/alexandre-mota-1-rt9ayn75m2g8fts4a15ovtosh8xx3k4hr7cl59spag-537384d.webp",
+    "categoria": "equipe",
+    "largura": 180,
+    "altura": 180,
+    "bytes": 8506,
+    "sha256": "e3018ee8274b081e2c2ee23e8967365cf47a9d703ffd068e41052948b5895955",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/elementor/thumbs/alexandre-mota-1-rt9ayn75m2g8fts4a15ovtosh8xx3k4hr7cl59spag.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/nosso-time/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": [
+      "alexandre-mota"
+    ]
+  },
+  {
+    "arquivo": "assets/equipe/andreia-borges-1-rt9azthw5m24ya2of1fwi10j7l5fpxsex0pfqq1zig-81a9996.webp",
+    "categoria": "equipe",
+    "largura": 180,
+    "altura": 180,
+    "bytes": 4684,
+    "sha256": "9ff275350d968546ab78a548ed3e2ddf205372febfadd9b8cc7cd9aba29b4130",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/elementor/thumbs/andreia-borges-1-rt9azthw5m24ya2of1fwi10j7l5fpxsex0pfqq1zig.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/nosso-time/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": [
+      "andreia-borges"
+    ]
+  },
+  {
+    "arquivo": "assets/equipe/banner-nosso-time-motivo-12478b6.webp",
+    "categoria": "equipe",
+    "largura": 1920,
+    "altura": 615,
+    "bytes": 24042,
+    "sha256": "bd289f3ce2b916ab9b4b9b0c0a4e1603212a85366937a78a3bd49f68adb414aa",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/banner-nosso-time-motivo.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/nosso-time/"
+    ],
+    "uso": [
+      "banner (min-width:768px)",
+      "banner (max-width:767px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/equipe/beto-sa-rt9afk34u6bmovi6qa5er52u8l0lstcpgqgnc03hmw-95f0d67.webp",
+    "categoria": "equipe",
+    "largura": 180,
+    "altura": 180,
+    "bytes": 6210,
+    "sha256": "80ade234f3b1b5d4a07e285ec557653038accaf7af9d975aefb6214dc69807ee",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/elementor/thumbs/beto-sa-rt9afk34u6bmovi6qa5er52u8l0lstcpgqgnc03hmw.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/nosso-time/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": [
+      "beto-sa"
+    ]
+  },
+  {
+    "arquivo": "assets/equipe/caike-andrade-1-rt9awx5t303b5ka8cacbb9cd9tfozja7ioajh0cop4-0a57a94.webp",
+    "categoria": "equipe",
+    "largura": 180,
+    "altura": 180,
+    "bytes": 5736,
+    "sha256": "17e5e387fa5bbf06c7c7b452b75ab9f647ede15db5be1963b57b70f4f3428649",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/elementor/thumbs/caike-andrade-1-rt9awx5t303b5ka8cacbb9cd9tfozja7ioajh0cop4.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/nosso-time/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": [
+      "caike-andrade"
+    ]
+  },
+  {
+    "arquivo": "assets/equipe/fabiana-reis-rt9ag5pf7d583wms81htuhmfwg21puqj7pgtdd7fns-c280f5c.webp",
+    "categoria": "equipe",
+    "largura": 180,
+    "altura": 180,
+    "bytes": 5814,
+    "sha256": "fbe2cdc54eab2679bf0d46b6f1be79fc1113b6e779a46594135e1659c7112b22",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/elementor/thumbs/fabiana-reis-rt9ag5pf7d583wms81htuhmfwg21puqj7pgtdd7fns.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/nosso-time/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": [
+      "fabiana-reis"
+    ]
+  },
+  {
+    "arquivo": "assets/equipe/galeria-293x331-01-063dd1a.png",
+    "categoria": "equipe",
+    "largura": 295,
+    "altura": 333,
+    "bytes": 40327,
+    "sha256": "23c7a01628d8728d4fd19c9f334e73f48b053ce6afd260707f22b0bd9c5e051d",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/galeria-293x331_01.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/nosso-time/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "galeria 293x331_01"
+    ]
+  },
+  {
+    "arquivo": "assets/equipe/galeria-293x331-02-8b15d96.png",
+    "categoria": "equipe",
+    "largura": 293,
+    "altura": 331,
+    "bytes": 45833,
+    "sha256": "8d0f88383b25caf07cabb5e18caa224aa701a1c31c5b743546701c62625e15cc",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/galeria-293x331_02.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/nosso-time/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "galeria 293x331_02"
+    ]
+  },
+  {
+    "arquivo": "assets/equipe/galeria-293x331-03-1b13602.png",
+    "categoria": "equipe",
+    "largura": 293,
+    "altura": 331,
+    "bytes": 50828,
+    "sha256": "1ac23862064f29b50ed821c35520b626abd684f32d4f941680575c813f1a1ed7",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/galeria-293x331_03.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/nosso-time/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "galeria 293x331_03"
+    ]
+  },
+  {
+    "arquivo": "assets/equipe/luan-ramalho-rt9agg1najjdnm7rjnyq3x0ifon32ivkx4n5nes3rc-0fa355c.webp",
+    "categoria": "equipe",
+    "largura": 180,
+    "altura": 180,
+    "bytes": 3128,
+    "sha256": "b72dde416b1481014f62f5e396428426901ad335449e0643c5337b41d9f0013c",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/elementor/thumbs/luan-ramalho-rt9agg1najjdnm7rjnyq3x0ifon32ivkx4n5nes3rc.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/nosso-time/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": [
+      "luan-ramalho"
+    ]
+  },
+  {
+    "arquivo": "assets/icones/aspa-left-b8592c2.png",
+    "categoria": "icones",
+    "largura": 36,
+    "altura": 27,
+    "bytes": 619,
+    "sha256": "2855b70c6e5e1f7c3ab472e3d077df234ffe07ad4a5767620a49ebaa88b37f1a",
+    "url_original": "https://colegiomotivo.com.br/wp-content/themes/hello-elementor-child/assets/img/aspa-left.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/contato/fale-conosco/",
+      "https://colegiomotivo.com.br/estude-no-motivo/",
+      "https://colegiomotivo.com.br/quem-somos/conheca-o-motivo/",
+      "https://colegiomotivo.com.br/quem-somos/nossa-historia/",
+      "https://colegiomotivo.com.br/quem-somos/nosso-time/",
+      "https://colegiomotivo.com.br/quem-somos/proposta/",
+      "https://colegiomotivo.com.br/quem-somos/unidades/",
+      "https://colegiomotivo.com.br/saiba-mais/ensino-bilingue/",
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/",
+      "https://colegiomotivo.com.br/saiba-mais/escolinhas/",
+      "https://colegiomotivo.com.br/saiba-mais/eventos/",
+      "https://colegiomotivo.com.br/saiba-mais/laboratorio-inteligencia-de-vida/",
+      "https://colegiomotivo.com.br/saiba-mais/projetos-pedagogicos/",
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/",
+      "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/",
+      "https://colegiomotivo.com.br/unidade/boa-viagem/",
+      "https://colegiomotivo.com.br/unidade/caruaru/",
+      "https://colegiomotivo.com.br/unidade/casa-forte/",
+      "https://colegiomotivo.com.br/unidade/petrolina/"
+    ],
+    "uso": [
+      "fundo CSS"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/icones/aspa-right-154f97f.png",
+    "categoria": "icones",
+    "largura": 33,
+    "altura": 27,
+    "bytes": 643,
+    "sha256": "8f059ebb014596a0336d377ad88a1f76e4a39d8d35707d36cd2edbd7e5214cb6",
+    "url_original": "https://colegiomotivo.com.br/wp-content/themes/hello-elementor-child/assets/img/aspa-right.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/contato/fale-conosco/",
+      "https://colegiomotivo.com.br/estude-no-motivo/",
+      "https://colegiomotivo.com.br/quem-somos/conheca-o-motivo/",
+      "https://colegiomotivo.com.br/quem-somos/nossa-historia/",
+      "https://colegiomotivo.com.br/quem-somos/nosso-time/",
+      "https://colegiomotivo.com.br/quem-somos/proposta/",
+      "https://colegiomotivo.com.br/quem-somos/unidades/",
+      "https://colegiomotivo.com.br/saiba-mais/ensino-bilingue/",
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/",
+      "https://colegiomotivo.com.br/saiba-mais/escolinhas/",
+      "https://colegiomotivo.com.br/saiba-mais/eventos/",
+      "https://colegiomotivo.com.br/saiba-mais/laboratorio-inteligencia-de-vida/",
+      "https://colegiomotivo.com.br/saiba-mais/projetos-pedagogicos/",
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/",
+      "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/",
+      "https://colegiomotivo.com.br/unidade/boa-viagem/",
+      "https://colegiomotivo.com.br/unidade/caruaru/",
+      "https://colegiomotivo.com.br/unidade/casa-forte/",
+      "https://colegiomotivo.com.br/unidade/petrolina/"
+    ],
+    "uso": [
+      "fundo CSS"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/icones/enem-incone-site-resultados-c9d6753.webp",
+    "categoria": "icones",
+    "largura": 250,
+    "altura": 229,
+    "bytes": 5308,
+    "sha256": "1ccc16a18e5143dea88f8fa286b28c42b67e412d1de4ffb52726004665d92b42",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/ENEM-Incone-Site-Resultados.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/icones/medalha-incone-site-resultados-47e167b.webp",
+    "categoria": "icones",
+    "largura": 250,
+    "altura": 229,
+    "bytes": 8826,
+    "sha256": "8f4396872ae21cc0c7cf3726f27da84757c7bae72a7d2ea987f79feab45a4b1d",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/MEDALHA-Incone-Site-Resultados.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/icones/particular-incone-site-resultados-eaee5d0.webp",
+    "categoria": "icones",
+    "largura": 250,
+    "altura": 229,
+    "bytes": 6536,
+    "sha256": "bdc4df1a8502d2914b3ddfcbbbc63bc2896191bca8565cfcd2a42b1e6e4965d1",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/PARTICULAR-Incone-Site-Resultados.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/icones/search-close-6dae71b.svg",
+    "categoria": "icones",
+    "largura": null,
+    "altura": null,
+    "bytes": 712,
+    "sha256": "60238e7e1a812ee71bdf40578f9d1b201872c8d7a0f4ed676564aa0e4b738863",
+    "url_original": "https://colegiomotivo.com.br/wp-content/themes/hello-elementor-child/assets/img/search-close.svg",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/contato/fale-conosco/",
+      "https://colegiomotivo.com.br/estude-no-motivo/",
+      "https://colegiomotivo.com.br/quem-somos/conheca-o-motivo/",
+      "https://colegiomotivo.com.br/quem-somos/nossa-historia/",
+      "https://colegiomotivo.com.br/quem-somos/nosso-time/",
+      "https://colegiomotivo.com.br/quem-somos/proposta/",
+      "https://colegiomotivo.com.br/quem-somos/unidades/",
+      "https://colegiomotivo.com.br/saiba-mais/ensino-bilingue/",
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/",
+      "https://colegiomotivo.com.br/saiba-mais/escolinhas/",
+      "https://colegiomotivo.com.br/saiba-mais/eventos/",
+      "https://colegiomotivo.com.br/saiba-mais/laboratorio-inteligencia-de-vida/",
+      "https://colegiomotivo.com.br/saiba-mais/projetos-pedagogicos/",
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/",
+      "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/",
+      "https://colegiomotivo.com.br/unidade/boa-viagem/",
+      "https://colegiomotivo.com.br/unidade/caruaru/",
+      "https://colegiomotivo.com.br/unidade/casa-forte/",
+      "https://colegiomotivo.com.br/unidade/petrolina/"
+    ],
+    "uso": [
+      "fundo CSS"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/icones/search-ea6e82a.svg",
+    "categoria": "icones",
+    "largura": null,
+    "altura": null,
+    "bytes": 630,
+    "sha256": "ca7483f0e7053cf3903dc62a379c6cfe86a72151eca4c60c06d066080cf2e5cb",
+    "url_original": "https://colegiomotivo.com.br/wp-content/themes/hello-elementor-child/assets/img/search.svg",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/contato/fale-conosco/",
+      "https://colegiomotivo.com.br/estude-no-motivo/",
+      "https://colegiomotivo.com.br/quem-somos/conheca-o-motivo/",
+      "https://colegiomotivo.com.br/quem-somos/nossa-historia/",
+      "https://colegiomotivo.com.br/quem-somos/nosso-time/",
+      "https://colegiomotivo.com.br/quem-somos/proposta/",
+      "https://colegiomotivo.com.br/quem-somos/unidades/",
+      "https://colegiomotivo.com.br/saiba-mais/ensino-bilingue/",
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/",
+      "https://colegiomotivo.com.br/saiba-mais/escolinhas/",
+      "https://colegiomotivo.com.br/saiba-mais/eventos/",
+      "https://colegiomotivo.com.br/saiba-mais/laboratorio-inteligencia-de-vida/",
+      "https://colegiomotivo.com.br/saiba-mais/projetos-pedagogicos/",
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/",
+      "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/",
+      "https://colegiomotivo.com.br/unidade/boa-viagem/",
+      "https://colegiomotivo.com.br/unidade/caruaru/",
+      "https://colegiomotivo.com.br/unidade/casa-forte/",
+      "https://colegiomotivo.com.br/unidade/petrolina/"
+    ],
+    "uso": [
+      "fundo CSS"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/icones/ssa-3-incone-site-resultados-35c539e.webp",
+    "categoria": "icones",
+    "largura": 250,
+    "altura": 229,
+    "bytes": 9892,
+    "sha256": "ce9d63e147b01bbfa594370bd1a4bc1495aa41cf0f5070a8032cd4a6b6df2ed7",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/SSA-3-Incone-Site-Resultados.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/acolhimento-8ae90de.webp",
+    "categoria": "institucional",
+    "largura": 800,
+    "altura": 533,
+    "bytes": 38870,
+    "sha256": "3cef9841534c047718bbc447c4b9e81dc7c9359cac70bae01290b4a09b664918",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/acolhimento.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/proposta/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/banner-abaixo-video-981x292px-1ca74e2.png",
+    "categoria": "institucional",
+    "largura": 981,
+    "altura": 292,
+    "bytes": 141147,
+    "sha256": "eb2cb40d53002dd9aaabda3a8ef6c8b93717e7c4c0e498dbc6027f22b5b79fa3",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/banner_abaixo_video_981x292px.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/"
+    ],
+    "uso": [
+      "fundo"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/banner-conheca-o-motivo-30d9bc9.webp",
+    "categoria": "institucional",
+    "largura": 1920,
+    "altura": 615,
+    "bytes": 25566,
+    "sha256": "de6bf81912f20326559d323853923d211c35828b289d03dd121596c2a1a6c4eb",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/banner-conheca-o-motivo.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/conheca-o-motivo/"
+    ],
+    "uso": [
+      "banner (min-width:768px)",
+      "banner (max-width:767px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/banner-estude-no-motivo-desktop-cb7cf4d.webp",
+    "categoria": "institucional",
+    "largura": 1920,
+    "altura": 615,
+    "bytes": 58608,
+    "sha256": "178fa152681488bc0f9261db1778d1b1ea0f2cfbf762faedb523f9379f3babd7",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-estude-no-motivo-desktop.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/estude-no-motivo/"
+    ],
+    "uso": [
+      "banner (min-width:768px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/banner-estude-no-motivo-mobile-f5dc0a3.webp",
+    "categoria": "institucional",
+    "largura": 768,
+    "altura": 768,
+    "bytes": 32022,
+    "sha256": "8b516dd0438477a63911d22ca042ab53f533744f9986c97694f397b2e82c3c24",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-estude-no-motivo-mobile.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/estude-no-motivo/"
+    ],
+    "uso": [
+      "banner (max-width:767px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/banner-nossa-historia-motivo-desktop-0134ba6.webp",
+    "categoria": "institucional",
+    "largura": 1920,
+    "altura": 615,
+    "bytes": 31262,
+    "sha256": "b9dd94d077bfdafe98075691c25c299b11e53ae02a07d935792cd46215354df9",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-nossa-historia-motivo-desktop.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/nossa-historia/"
+    ],
+    "uso": [
+      "banner (min-width:768px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/banner-nossa-historia-motivo-mobile-c374b6f.webp",
+    "categoria": "institucional",
+    "largura": 768,
+    "altura": 768,
+    "bytes": 19324,
+    "sha256": "0cecdeb1e609689a0ebd458713f8deba8d91e608d33323365c1a1e78aef5989b",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-nossa-historia-motivo-mobile.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/nossa-historia/"
+    ],
+    "uso": [
+      "banner (max-width:767px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/banner-proposta-pedagogica-motivo-desktop-487fe02.webp",
+    "categoria": "institucional",
+    "largura": 1920,
+    "altura": 615,
+    "bytes": 25706,
+    "sha256": "5dd4672fd8fa0586c811010ae566a33b43f48cf3e74b984372768fd74479cdd4",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-proposta-pedagogica-motivo-desktop.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/proposta/"
+    ],
+    "uso": [
+      "banner (min-width:768px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/banner-proposta-pedagogica-motivo-mobile-ab2d463.webp",
+    "categoria": "institucional",
+    "largura": 768,
+    "altura": 768,
+    "bytes": 18642,
+    "sha256": "b2f3081bfa3786f13f98edb2f5a43d5454305e5af2df867a239b85bce83a1e85",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-proposta-pedagogica-motivo-mobile.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/proposta/"
+    ],
+    "uso": [
+      "banner (max-width:767px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/banner-resultados-motivo-mobile-54003fa.webp",
+    "categoria": "institucional",
+    "largura": 768,
+    "altura": 768,
+    "bytes": 30554,
+    "sha256": "63b0ffe92e556f3cb2d3159b89cc016cc2d3c99b3005c6afdf0a834883797953",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-resultados-motivo-mobile.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/banner-site-motivo-2024-desktop-1920x615-px-ecba53f.png",
+    "categoria": "institucional",
+    "largura": 1920,
+    "altura": 615,
+    "bytes": 69276,
+    "sha256": "f8365d2c943332c64e0e3a6fd6660a53d3efd94441794536dc0dc454e97fad53",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/Banner-Site-MOTIVO-2024-Desktop-1920x615-px.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/contato/fale-conosco/"
+    ],
+    "uso": [
+      "banner (min-width:768px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/banner-site-motivo-2024-mobile-430x430-px-cfb5de9.png",
+    "categoria": "institucional",
+    "largura": 768,
+    "altura": 768,
+    "bytes": 45477,
+    "sha256": "1086443f6b4aaa266a9ebb1bb775d0d9bffad652f1a92b997c67534b546434c9",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/Banner-Site-MOTIVO-2024-Mobile-430x430-px.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/contato/fale-conosco/"
+    ],
+    "uso": [
+      "banner (max-width:767px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/carrossel-580x445px-01-7747fcf.png",
+    "categoria": "institucional",
+    "largura": 580,
+    "altura": 445,
+    "bytes": 64821,
+    "sha256": "5689b5045e6439b2743926b287b73e4364a2fbb5b4a8e2d06d07458cff50f8b9",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/carrossel_580x445px_01.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/proposta/"
+    ],
+    "uso": [
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/carrossel-580x445px-03-e889c5a.png",
+    "categoria": "institucional",
+    "largura": 580,
+    "altura": 445,
+    "bytes": 86040,
+    "sha256": "9f7655f7af6052b98558af9106b47832d4f4a590c62720387408696593489499",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/carrossel_580x445px_03.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/proposta/"
+    ],
+    "uso": [
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/carrossel-580x445px-04-f68cc80.png",
+    "categoria": "institucional",
+    "largura": 580,
+    "altura": 445,
+    "bytes": 97741,
+    "sha256": "f2f0f5a25bd6f08d0c71a55605ab9b00b4ff439e8e5438fc01903618c7a9db2f",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/carrossel_580x445px_04.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/proposta/"
+    ],
+    "uso": [
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/compartilhados/banner-480x320px-8-4e667fa.png",
+    "categoria": "institucional/compartilhados",
+    "largura": 480,
+    "altura": 320,
+    "bytes": 50103,
+    "sha256": "12dac48efea796adde2cb29309254e2f68b8e11c6f0e8774b039c127fce16a58",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/banner-480x320px-8.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/"
+    ],
+    "uso": [
+      "fundo",
+      "mídia configurada"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/compartilhados/carrossel-580x445-01-6346773.png",
+    "categoria": "institucional/compartilhados",
+    "largura": 580,
+    "altura": 445,
+    "bytes": 91500,
+    "sha256": "5df2be644396ea802e2ea6440327545970e24fddda3409790f4408fe43c682b6",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/carrossel_580x445_01.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/conheca-o-motivo/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/"
+    ],
+    "uso": [
+      "arquivo vinculado",
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/compartilhados/carrossel-580x445-02-f48c575.png",
+    "categoria": "institucional/compartilhados",
+    "largura": 580,
+    "altura": 445,
+    "bytes": 102627,
+    "sha256": "e5e2b397ed869d2fc72ae7a3f99ff3ee4a174455a8886ed12fe5db66cdcc30c1",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/carrossel_580x445_02.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/conheca-o-motivo/",
+      "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/"
+    ],
+    "uso": [
+      "arquivo vinculado",
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/compartilhados/carrossel-580x445-03-436c624.png",
+    "categoria": "institucional/compartilhados",
+    "largura": 580,
+    "altura": 445,
+    "bytes": 97454,
+    "sha256": "3d975c7cb79d66ec12afb7728a40b1b16e967ac0179dbe12ac38315b2a29de29",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/carrossel_580x445_03.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/conheca-o-motivo/",
+      "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/"
+    ],
+    "uso": [
+      "arquivo vinculado",
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/compartilhados/carrossel-580x445-03-a50f5b9.png",
+    "categoria": "institucional/compartilhados",
+    "largura": 580,
+    "altura": 445,
+    "bytes": 102080,
+    "sha256": "0177113ea84996504060d5d86fe4bf74add7d927e13a47f32fee254767590a00",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/carrossel-580x445_03.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-bilingue/",
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/compartilhados/carrossel-580x445-04-e2fefdf.png",
+    "categoria": "institucional/compartilhados",
+    "largura": 580,
+    "altura": 445,
+    "bytes": 122282,
+    "sha256": "2e2c57f65827c8431d9e4630285c5a20c9ddd89d60a55072ca93212d690268f5",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/carrossel_580x445_04.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/conheca-o-motivo/",
+      "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/"
+    ],
+    "uso": [
+      "arquivo vinculado",
+      "fundo",
+      "mídia configurada"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/compartilhados/carrossel-580x445-04-f843e73.png",
+    "categoria": "institucional/compartilhados",
+    "largura": 580,
+    "altura": 445,
+    "bytes": 91363,
+    "sha256": "0813281256c24b62d591c2aadeea654452904db2414d4f65062368366dcb60ec",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/carrossel-580x445_04.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-bilingue/",
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/",
+      "https://colegiomotivo.com.br/saiba-mais/laboratorio-inteligencia-de-vida/",
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/compartilhados/carrossel-580x445px-05-03069c8.png",
+    "categoria": "institucional/compartilhados",
+    "largura": 580,
+    "altura": 445,
+    "bytes": 95477,
+    "sha256": "dcffa18965106eb94c86de5078865faf5b40b1394d74a8a7ea600b50f824ee95",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/carrossel_580x445px_05.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/proposta/",
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "imagem",
+      "fundo",
+      "mídia configurada"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/compartilhados/video-projetos-580x400px-c34fd58.png",
+    "categoria": "institucional/compartilhados",
+    "largura": 580,
+    "altura": 400,
+    "bytes": 77017,
+    "sha256": "83bf1ecb3e3d01c0d49bf695ec8be95f184b08385716a66446821e55c9c519ef",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/video-projetos-580x400px.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-bilingue/",
+      "https://colegiomotivo.com.br/saiba-mais/escolinhas/",
+      "https://colegiomotivo.com.br/saiba-mais/laboratorio-inteligencia-de-vida/",
+      "https://colegiomotivo.com.br/saiba-mais/projetos-pedagogicos/"
+    ],
+    "uso": [
+      "fundo",
+      "mídia configurada"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/etica-09987c1.webp",
+    "categoria": "institucional",
+    "largura": 800,
+    "altura": 533,
+    "bytes": 27642,
+    "sha256": "7cc3d91ad498a5f565536faa131ca6e83711270e848529ee71b70f903922d584",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/etica.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/proposta/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/feed-aprovados-ita-2022-4ceca52.png",
+    "categoria": "institucional",
+    "largura": 1080,
+    "altura": 1080,
+    "bytes": 300123,
+    "sha256": "067abc908ec6a58c5f1e2b861293dac8c74d1fbd082f26a8b1167d3bba6b9a8c",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2021/12/Feed-Aprovados_ITA-2022.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/imagem-proposta-pedagogica-6279884.webp",
+    "categoria": "institucional",
+    "largura": 768,
+    "altura": 1152,
+    "bytes": 46792,
+    "sha256": "42b8e1840a5d2c8ccf9d26fa13badaa0be8680b40886f5a56f4ba1eb6ad90a75",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/imagem-proposta-pedagogica.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/proposta/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/ing-site-particulares-motivo-30ed794.jpg",
+    "categoria": "institucional",
+    "largura": 1080,
+    "altura": 1080,
+    "bytes": 386633,
+    "sha256": "d3593285ccfef007f206a9cc40532ade805ed8dd3501dfd1df73c4a6e142dbe7",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2021/12/Ing-Site_Particulares_Motivo.jpg",
+    "paginas": [
+      "https://colegiomotivo.com.br/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/liv-divulgacao-okok-2a76c09.jpg",
+    "categoria": "institucional",
+    "largura": 1280,
+    "altura": 1280,
+    "bytes": 181370,
+    "sha256": "6d11d324b3f793d955a2186f709583779d166826d1fb213824f27e076e77a257",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2022/01/LIV-Divulgacao-OKOK.jpg",
+    "paginas": [
+      "https://colegiomotivo.com.br/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/nossa-missao-proposta-pedagogica-5f53a39.webp",
+    "categoria": "institucional",
+    "largura": 800,
+    "altura": 533,
+    "bytes": 45542,
+    "sha256": "60f2ecd77e6fa749d53c7d0a039ed32e2c148aa2902d016568119f492567abc0",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/nossa-missao-proposta-pedagogica.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/proposta/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/protagonismo-bec7374.webp",
+    "categoria": "institucional",
+    "largura": 800,
+    "altura": 533,
+    "bytes": 46466,
+    "sha256": "52c80e5eb370ea83aec241c925706254b302d777aad0a3af124f681212a1739e",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/protagonismo.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/proposta/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/quem-somos-580-x-445px-01-6d2fa38.png",
+    "categoria": "institucional",
+    "largura": 580,
+    "altura": 445,
+    "bytes": 79158,
+    "sha256": "2ace68b4c2484af66cff46dfc4bf6a2db544059a50e1544bd27cb0e41876dab4",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/quem_somos-580-x-445px_01.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/"
+    ],
+    "uso": [
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/quem-somos-580-x-445px-04-d176e65.png",
+    "categoria": "institucional",
+    "largura": 580,
+    "altura": 445,
+    "bytes": 104030,
+    "sha256": "13b42dc5bda8bcb9d2a6f3e923e553c8e877489c7a34eb33e338338e277df78a",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/quem_somos-580-x-445px_04.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/"
+    ],
+    "uso": [
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/venha-estudar-conosco-600x400px-0b3d3de.png",
+    "categoria": "institucional",
+    "largura": 600,
+    "altura": 400,
+    "bytes": 98847,
+    "sha256": "12ba9e43fed91a03c963e300a22055fa1e9a56868b3836283213d09953136e56",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/venha_estudar_conosco_600x400px.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/institucional/video-600x400px-1-68fe2a2.png",
+    "categoria": "institucional",
+    "largura": 623,
+    "altura": 400,
+    "bytes": 93783,
+    "sha256": "86d9e630b98c1273cccdcb769422c6ab27a2b6be2d2a500d41bd4df91a772e51",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/video_600x400px-1.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/"
+    ],
+    "uso": [
+      "fundo",
+      "mídia configurada"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/marca/favicon-192-150x150-cee27c3.png",
+    "categoria": "marca",
+    "largura": 150,
+    "altura": 150,
+    "bytes": 7026,
+    "sha256": "a04bce37ee11b188fd9bb014e336864bbfdba6d1cd982b6c262e46648f5bc29a",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/favicon-192-150x150.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/contato/fale-conosco/",
+      "https://colegiomotivo.com.br/estude-no-motivo/",
+      "https://colegiomotivo.com.br/quem-somos/conheca-o-motivo/",
+      "https://colegiomotivo.com.br/quem-somos/nossa-historia/",
+      "https://colegiomotivo.com.br/quem-somos/nosso-time/",
+      "https://colegiomotivo.com.br/quem-somos/proposta/",
+      "https://colegiomotivo.com.br/quem-somos/unidades/",
+      "https://colegiomotivo.com.br/saiba-mais/ensino-bilingue/",
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/",
+      "https://colegiomotivo.com.br/saiba-mais/escolinhas/",
+      "https://colegiomotivo.com.br/saiba-mais/eventos/",
+      "https://colegiomotivo.com.br/saiba-mais/laboratorio-inteligencia-de-vida/",
+      "https://colegiomotivo.com.br/saiba-mais/projetos-pedagogicos/",
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/",
+      "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/",
+      "https://colegiomotivo.com.br/unidade/boa-viagem/",
+      "https://colegiomotivo.com.br/unidade/caruaru/",
+      "https://colegiomotivo.com.br/unidade/casa-forte/",
+      "https://colegiomotivo.com.br/unidade/petrolina/"
+    ],
+    "uso": [
+      "ícone do site"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/marca/favicon-192-2b20f3a.png",
+    "categoria": "marca",
+    "largura": 192,
+    "altura": 191,
+    "bytes": 9953,
+    "sha256": "472b49c69dfc1ed94a85d669a87ae8473c2766d3f500bb9f7d20989ea61645c3",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/favicon-192.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/contato/fale-conosco/",
+      "https://colegiomotivo.com.br/estude-no-motivo/",
+      "https://colegiomotivo.com.br/quem-somos/conheca-o-motivo/",
+      "https://colegiomotivo.com.br/quem-somos/nossa-historia/",
+      "https://colegiomotivo.com.br/quem-somos/nosso-time/",
+      "https://colegiomotivo.com.br/quem-somos/proposta/",
+      "https://colegiomotivo.com.br/quem-somos/unidades/",
+      "https://colegiomotivo.com.br/saiba-mais/ensino-bilingue/",
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/",
+      "https://colegiomotivo.com.br/saiba-mais/escolinhas/",
+      "https://colegiomotivo.com.br/saiba-mais/eventos/",
+      "https://colegiomotivo.com.br/saiba-mais/laboratorio-inteligencia-de-vida/",
+      "https://colegiomotivo.com.br/saiba-mais/projetos-pedagogicos/",
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/",
+      "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/",
+      "https://colegiomotivo.com.br/unidade/boa-viagem/",
+      "https://colegiomotivo.com.br/unidade/caruaru/",
+      "https://colegiomotivo.com.br/unidade/casa-forte/",
+      "https://colegiomotivo.com.br/unidade/petrolina/"
+    ],
+    "uso": [
+      "ícone do site"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/marca/favicon-4392562.png",
+    "categoria": "marca",
+    "largura": 32,
+    "altura": 32,
+    "bytes": 377,
+    "sha256": "6fac6cf3e75bacad24de4f1424272d4f71662795a4354fc36f72eac7f303c637",
+    "url_original": "https://colegiomotivo.com.br/inscricoes2027/assets/images/favicon.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/inscricoes2027/"
+    ],
+    "uso": [
+      "ícone do site"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/marca/logo-motivo-colored-c2ad32d.png",
+    "categoria": "marca",
+    "largura": 219,
+    "altura": 156,
+    "bytes": 11645,
+    "sha256": "87260594f3f731e5f874ea25d6a6a3202338dde649e519de6f0d33b831685e62",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/logo-motivo-colored.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/contato/fale-conosco/",
+      "https://colegiomotivo.com.br/estude-no-motivo/",
+      "https://colegiomotivo.com.br/quem-somos/conheca-o-motivo/",
+      "https://colegiomotivo.com.br/quem-somos/nossa-historia/",
+      "https://colegiomotivo.com.br/quem-somos/nosso-time/",
+      "https://colegiomotivo.com.br/quem-somos/proposta/",
+      "https://colegiomotivo.com.br/quem-somos/unidades/",
+      "https://colegiomotivo.com.br/saiba-mais/ensino-bilingue/",
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/",
+      "https://colegiomotivo.com.br/saiba-mais/escolinhas/",
+      "https://colegiomotivo.com.br/saiba-mais/eventos/",
+      "https://colegiomotivo.com.br/saiba-mais/laboratorio-inteligencia-de-vida/",
+      "https://colegiomotivo.com.br/saiba-mais/projetos-pedagogicos/",
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/",
+      "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/",
+      "https://colegiomotivo.com.br/unidade/boa-viagem/",
+      "https://colegiomotivo.com.br/unidade/caruaru/",
+      "https://colegiomotivo.com.br/unidade/casa-forte/",
+      "https://colegiomotivo.com.br/unidade/petrolina/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/marca/logo-motivo-e8db963.webp",
+    "categoria": "marca",
+    "largura": 269,
+    "altura": 178,
+    "bytes": 5580,
+    "sha256": "b5fba49d085feed6c14caa6c0f278913d2c04ee7b79e941dedaadc858a17cfba",
+    "url_original": "https://colegiomotivo.com.br/inscricoes2027/assets/images/logo-motivo.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/inscricoes2027/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": [
+      "25 anos Motivo — Participe do nosso evento de Portas Abertas."
+    ]
+  },
+  {
+    "arquivo": "assets/programas/ensino-bilingue/019fa657-1c61-4107-9960-ad2c576cca77-scaled-d304e42.jpg",
+    "categoria": "programas/ensino-bilingue",
+    "largura": 1920,
+    "altura": 2560,
+    "bytes": 602749,
+    "sha256": "f62fdab40f3d07bd4914cd58cf42e299771fc6c1976781896997e5103b445090",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/019fa657-1c61-4107-9960-ad2c576cca77-scaled.jpg",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-bilingue/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "019fa657-1c61-4107-9960-ad2c576cca77"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/ensino-bilingue/558ed49c-c83a-4ade-aa5a-32ef2c3cce7f-scaled-dd4d51d.jpg",
+    "categoria": "programas/ensino-bilingue",
+    "largura": 1920,
+    "altura": 2560,
+    "bytes": 416247,
+    "sha256": "a4073bc68360cd478c46976c808eb48c5225ae8809347e0d8509e90906b0bf32",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/558ed49c-c83a-4ade-aa5a-32ef2c3cce7f-scaled.jpg",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-bilingue/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "558ed49c-c83a-4ade-aa5a-32ef2c3cce7f"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/ensino-bilingue/7cdca935-8fce-4c9c-9fc3-6761bd0c6907-scaled-bc5ee55.jpg",
+    "categoria": "programas/ensino-bilingue",
+    "largura": 1920,
+    "altura": 2560,
+    "bytes": 456770,
+    "sha256": "ea39cbb29d46c32dad66a99509498e08544480bc70251ffb145289f562006755",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/7cdca935-8fce-4c9c-9fc3-6761bd0c6907-scaled.jpg",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-bilingue/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "7cdca935-8fce-4c9c-9fc3-6761bd0c6907"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/ensino-bilingue/banner-bilingue-desktop-e9cfebe.webp",
+    "categoria": "programas/ensino-bilingue",
+    "largura": 1920,
+    "altura": 615,
+    "bytes": 911338,
+    "sha256": "6d731c0ddac20cd7bc9beddef8e89859d9c0e372d13e6dd384bc67dff0130858",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-bilingue-desktop.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-bilingue/"
+    ],
+    "uso": [
+      "banner (min-width:768px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/ensino-bilingue/banner-bilingue-mobile-74211b5.webp",
+    "categoria": "programas/ensino-bilingue",
+    "largura": 768,
+    "altura": 768,
+    "bytes": 494608,
+    "sha256": "4f4c255ef07afab620018dd17e85633c803c9842b6997785defb35c370274ed6",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-bilingue-mobile.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/saiba-mais/ensino-bilingue/",
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/",
+      "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/"
+    ],
+    "uso": [
+      "imagem",
+      "banner (max-width:767px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/ensino-bilingue/d1d2fa21-f424-4c24-95a2-6d050a74e6c9-scaled-38bb320.jpg",
+    "categoria": "programas/ensino-bilingue",
+    "largura": 1920,
+    "altura": 2560,
+    "bytes": 423954,
+    "sha256": "9053edacd110b0551e60790b7838c38a8616ecb9f75ad6f72095a69779d6e73d",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/d1d2fa21-f424-4c24-95a2-6d050a74e6c9-scaled.jpg",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-bilingue/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "d1d2fa21-f424-4c24-95a2-6d050a74e6c9"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/ensino-integral/5cbe1d3b-c17b-4e86-90f6-27feddd26a72-bab150d.jpg",
+    "categoria": "programas/ensino-integral",
+    "largura": 375,
+    "altura": 667,
+    "bytes": 71663,
+    "sha256": "cac8629838158af16f7a850220d14c3ed264d818e181f2d491383c83e06e80a1",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/5cbe1d3b-c17b-4e86-90f6-27feddd26a72.jpg",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "5cbe1d3b-c17b-4e86-90f6-27feddd26a72"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/ensino-integral/7ed135e7-bdfe-4ce4-9693-a045147f19a2-0d91bdd.jpg",
+    "categoria": "programas/ensino-integral",
+    "largura": 1186,
+    "altura": 667,
+    "bytes": 209499,
+    "sha256": "2f975f0afdbf2743c7b8fc5ad254b169f9b48c8f8adde11d9ab0eebd0b7d32bb",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/7ed135e7-bdfe-4ce4-9693-a045147f19a2.jpg",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "7ed135e7-bdfe-4ce4-9693-a045147f19a2"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/ensino-integral/9691f47d-c9d1-4ce0-ab67-913130e3fd28-2226693.jpg",
+    "categoria": "programas/ensino-integral",
+    "largura": 875,
+    "altura": 667,
+    "bytes": 141163,
+    "sha256": "353013c78d979e1d213749fedcbaedf0e927c9d5892b07681fb41bc344d5d13e",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/9691f47d-c9d1-4ce0-ab67-913130e3fd28.jpg",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "9691f47d-c9d1-4ce0-ab67-913130e3fd28"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/ensino-integral/banner-ens-integral-motivo-desktop-c3ade72.webp",
+    "categoria": "programas/ensino-integral",
+    "largura": 1920,
+    "altura": 615,
+    "bytes": 72044,
+    "sha256": "4fd96f080cb0d9852039b1219d227505598b75c8f3eeeb5211cc448fca7efcd5",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-ens-integral-motivo-desktop.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/",
+      "https://colegiomotivo.com.br/saiba-mais/laboratorio-inteligencia-de-vida/"
+    ],
+    "uso": [
+      "banner (min-width:768px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/ensino-integral/banner-ens-integral-motivo-mobile-2f67760.webp",
+    "categoria": "programas/ensino-integral",
+    "largura": 768,
+    "altura": 768,
+    "bytes": 46990,
+    "sha256": "a2ac9f6500a0e27250868bd8c8ada8a5f56b7283c26a465a766062528df26fc6",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-ens-integral-motivo-mobile.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/",
+      "https://colegiomotivo.com.br/saiba-mais/laboratorio-inteligencia-de-vida/",
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/",
+      "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/"
+    ],
+    "uso": [
+      "imagem",
+      "banner (max-width:767px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/ensino-integral/e781f785-dd9a-4c01-8864-e5909a3a291b-bb34474.jpg",
+    "categoria": "programas/ensino-integral",
+    "largura": 823,
+    "altura": 667,
+    "bytes": 136800,
+    "sha256": "2660adcdf83398907ec6ab16ba02b8b10f1894ee5e0da6cf03324ee13b189688",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/e781f785-dd9a-4c01-8864-e5909a3a291b.jpg",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "e781f785-dd9a-4c01-8864-e5909a3a291b"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/ensino-integral/img-3125-9c928bf.jpeg",
+    "categoria": "programas/ensino-integral",
+    "largura": 500,
+    "altura": 667,
+    "bytes": 30693,
+    "sha256": "2e9c985d887713494d57a8b57bdf35931414f2c4af772b1ba4bce73523da3c23",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/IMG_3125.jpeg",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "IMG_3125"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/ensino-integral/img-3129-8565d12.jpeg",
+    "categoria": "programas/ensino-integral",
+    "largura": 375,
+    "altura": 667,
+    "bytes": 36765,
+    "sha256": "70b0f1b50ea70c3f9e4ada826ea56ffd3340837b65c9f4ba7da09668802d272b",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/IMG_3129.jpeg",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "IMG_3129"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/ensino-integral/img-3130-d0f29ef.jpeg",
+    "categoria": "programas/ensino-integral",
+    "largura": 1186,
+    "altura": 667,
+    "bytes": 111089,
+    "sha256": "05ac988bfeff303b6237784f49e3abdab41d81fec739884b31f30f8f0a9f3488",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/IMG_3130.jpeg",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "IMG_3130"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/ensino-integral/img-3138-d3be48b.jpeg",
+    "categoria": "programas/ensino-integral",
+    "largura": 500,
+    "altura": 667,
+    "bytes": 67469,
+    "sha256": "5bb23a678dc61b0b20b88e6361bc2ffd1aff8f845760e288a0bcce5de43525bc",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/IMG_3138.jpeg",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "IMG_3138"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/ensino-integral/img-3141-9aa2d42.jpeg",
+    "categoria": "programas/ensino-integral",
+    "largura": 375,
+    "altura": 667,
+    "bytes": 32190,
+    "sha256": "e6e1af026d891031fc57edebc2cb3f7b58adf6488ece4e9e8ee128c0df08b77a",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/IMG_3141.jpeg",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "IMG_3141"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/ensino-integral/img-3142-70a8363.jpeg",
+    "categoria": "programas/ensino-integral",
+    "largura": 500,
+    "altura": 667,
+    "bytes": 66368,
+    "sha256": "978961c9ed5db575e805a3427b792dde99351ddca5ddcd75ddb4a0d51b58ed12",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/IMG_3142.jpeg",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "IMG_3142"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/ensino-integral/img-9606-8c2366f.jpg",
+    "categoria": "programas/ensino-integral",
+    "largura": 1000,
+    "altura": 667,
+    "bytes": 98864,
+    "sha256": "3120f51e4252f2a3163913850f28c2bc6433260fbebbd5523a3c7aaca3acc27b",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/IMG_9606.jpg",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "IMG_9606"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/ensino-integral/img-9607-7dd929e.jpg",
+    "categoria": "programas/ensino-integral",
+    "largura": 1001,
+    "altura": 667,
+    "bytes": 98998,
+    "sha256": "6eb0926f19161ffaf35e20bde83d333546fc8a179ba649957f758eb24cf3804e",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/IMG_9607.jpg",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "IMG_9607"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/ensino-integral/img-9609-e6ddeda.jpg",
+    "categoria": "programas/ensino-integral",
+    "largura": 1001,
+    "altura": 667,
+    "bytes": 122706,
+    "sha256": "05df6b9b9601ae413edf1d6a5ee735f085b2b174a104b6cffd8d08f0e9033582",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/IMG_9609.jpg",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "IMG_9609"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/ensino-integral/img-9613-038b146.jpg",
+    "categoria": "programas/ensino-integral",
+    "largura": 1001,
+    "altura": 667,
+    "bytes": 102540,
+    "sha256": "cf7414e02dba5802570bfd72e81b2281a448fe5b6274092111ff8c433d46ee7f",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/IMG_9613.jpg",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "IMG_9613"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/ensino-integral/img-9617-a944362.jpg",
+    "categoria": "programas/ensino-integral",
+    "largura": 1000,
+    "altura": 667,
+    "bytes": 129324,
+    "sha256": "1b4786af6f1561f0b79f2cd4b983d9543361e769f568c503b8486082044d925e",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/IMG_9617.jpg",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "IMG_9617"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/ensino-integral/video-atividades-580x400px-5483b49.png",
+    "categoria": "programas/ensino-integral",
+    "largura": 597,
+    "altura": 400,
+    "bytes": 94784,
+    "sha256": "2cf8049dd3dface159ac772e02146ff6716dbb8f32019608cbac68c677f4652d",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/video-atividades-580x400px.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/ensino-integral/"
+    ],
+    "uso": [
+      "fundo",
+      "mídia configurada"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/escolinhas/ballet-e560033.webp",
+    "categoria": "programas/escolinhas",
+    "largura": 768,
+    "altura": 512,
+    "bytes": 43668,
+    "sha256": "f3e357078a48cbbc30c3d6210354db534fa35ab5fb1be604a207f0776cc57a66",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/ballet.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/escolinhas/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/escolinhas/banner-escolinhas-motivo-desktop-97c10d3.webp",
+    "categoria": "programas/escolinhas",
+    "largura": 1919,
+    "altura": 615,
+    "bytes": 34786,
+    "sha256": "8dfd3a2384fbd378f2b8d1ce38b31413f596b915b4d3ee0159e4217b25aaa718",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-escolinhas-motivo-desktop.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/escolinhas/"
+    ],
+    "uso": [
+      "banner (min-width:768px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/escolinhas/banner-escolinhas-motivo-mobile-61061ce.webp",
+    "categoria": "programas/escolinhas",
+    "largura": 768,
+    "altura": 768,
+    "bytes": 27438,
+    "sha256": "531c348f969192322541a52f864435fa26d1645fcd2fdb3908729d94f23b7430",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-escolinhas-motivo-mobile.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/saiba-mais/escolinhas/",
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/",
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/",
+      "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/"
+    ],
+    "uso": [
+      "imagem",
+      "banner (max-width:767px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/escolinhas/basquete-37bae58.webp",
+    "categoria": "programas/escolinhas",
+    "largura": 768,
+    "altura": 1152,
+    "bytes": 86822,
+    "sha256": "b479587ed4649debbc5e0a3e75f2c5bbe863ca9ae40a2ac9b8551c4c9da2deeb",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/basquete.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/escolinhas/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/escolinhas/futsal-610dd4e.webp",
+    "categoria": "programas/escolinhas",
+    "largura": 768,
+    "altura": 738,
+    "bytes": 93482,
+    "sha256": "75a36ec22e2e95a8bba5a0624b8827871dc55e7e7b96975dcb0046064fd08cd8",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/futsal.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/escolinhas/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/escolinhas/ginastica-ritmica-9760d5d.webp",
+    "categoria": "programas/escolinhas",
+    "largura": 768,
+    "altura": 512,
+    "bytes": 26434,
+    "sha256": "c9a0998e5114658f8860a9db45975ca229453bc2ccd14c2838af1c38bd288cb6",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/ginastica-ritmica.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/escolinhas/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/escolinhas/jazz-e603b1a.webp",
+    "categoria": "programas/escolinhas",
+    "largura": 768,
+    "altura": 549,
+    "bytes": 16238,
+    "sha256": "d670fc5149762a44b87e392c936d1165e9c5c4b1911c59c0f73e1b2163b8be89",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/jazz.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/escolinhas/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/escolinhas/judo-04e63f8.webp",
+    "categoria": "programas/escolinhas",
+    "largura": 768,
+    "altura": 1021,
+    "bytes": 48014,
+    "sha256": "bf60f564f68a69f21bf31dd3c3e56419c5540e6bf957027dc86541d8a4f70244",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/judo.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/escolinhas/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/escolinhas/sapateado-3f800f7.webp",
+    "categoria": "programas/escolinhas",
+    "largura": 768,
+    "altura": 512,
+    "bytes": 50116,
+    "sha256": "397a0ea171343560b10809307b8ef1421f53099b37cce9e01931c7808da222f9",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/sapateado.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/escolinhas/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/escolinhas/volei-b7474c6.webp",
+    "categoria": "programas/escolinhas",
+    "largura": 768,
+    "altura": 1020,
+    "bytes": 59152,
+    "sha256": "81f0b83086f1f0016ae1a36445ee5d27546c2cc398af5766af1397fee928e968",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/volei.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/escolinhas/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/escolinhas/xadrez-60fc769.webp",
+    "categoria": "programas/escolinhas",
+    "largura": 768,
+    "altura": 1152,
+    "bytes": 30716,
+    "sha256": "b0425a59efdf1148a4ccc10c3b36cff3f38aa200d77e5003c061f22a6111a8cc",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/xadrez.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/escolinhas/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/eventos/401a3c28-9eed-4e9b-9ee3-5dba0243cfd9-f80abcd.webp",
+    "categoria": "programas/eventos",
+    "largura": 1024,
+    "altura": 683,
+    "bytes": 69844,
+    "sha256": "64c13d00af7e1a730324da404d8299d819b3f660bb5a1f74b00e8aa4016c6f9d",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/401a3c28-9eed-4e9b-9ee3-5dba0243cfd9.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/eventos/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/eventos/64342c4d-6a17-4c7f-a0ba-9ba50a00c8ac-4b63672.webp",
+    "categoria": "programas/eventos",
+    "largura": 1000,
+    "altura": 750,
+    "bytes": 81722,
+    "sha256": "6eeb4df4b68bc440b687a4e8fa4687d24deb6310e75ebc925515f68f8d03e68b",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/64342c4d-6a17-4c7f-a0ba-9ba50a00c8ac.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/eventos/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/eventos/80f613a5-afc3-46db-b7e1-51d7d54a4f08-a067ee8.webp",
+    "categoria": "programas/eventos",
+    "largura": 768,
+    "altura": 576,
+    "bytes": 61862,
+    "sha256": "9dc8906ae6aecb721d88cd55dd46c0d4e028d48d3402e97ee422bd698e9604ca",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/80f613a5-afc3-46db-b7e1-51d7d54a4f08.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/eventos/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/eventos/banner-eventos-motivo-desktop-b21fb2e.webp",
+    "categoria": "programas/eventos",
+    "largura": 1920,
+    "altura": 615,
+    "bytes": 434646,
+    "sha256": "26dd8b5220be646c55b44f17958516090c39e0914352c2e827639c5ee6d1aa68",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-eventos-motivo-desktop.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/eventos/"
+    ],
+    "uso": [
+      "banner (min-width:768px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/eventos/banner-eventos-motivo-mobile-4baa28d.webp",
+    "categoria": "programas/eventos",
+    "largura": 768,
+    "altura": 768,
+    "bytes": 199022,
+    "sha256": "f4e3830fb8ff212f4db3bc50eaa11e581951e48270db3a2aae3fa8ac1775ff7d",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-eventos-motivo-mobile.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/saiba-mais/eventos/"
+    ],
+    "uso": [
+      "imagem",
+      "banner (max-width:767px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/eventos/gremio-estudantil-aeafa85.webp",
+    "categoria": "programas/eventos",
+    "largura": 800,
+    "altura": 587,
+    "bytes": 103770,
+    "sha256": "88746b22c1b524f56f3952791bd11ee55453aadffeb5236dffff9268d4110b1f",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/Gremio-Estudantil.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/eventos/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/eventos/noite-da-poesia-f5f02d9.webp",
+    "categoria": "programas/eventos",
+    "largura": 768,
+    "altura": 576,
+    "bytes": 121312,
+    "sha256": "67e1e8f271d3a704258cd37828a9b2668cb1155113c2a692b59a2638651b6fc5",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/Noite-da-Poesia.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/eventos/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/eventos/projeto-100-livros-8307b11.webp",
+    "categoria": "programas/eventos",
+    "largura": 700,
+    "altura": 933,
+    "bytes": 121888,
+    "sha256": "d9a0cbfb956bee5c1565a6365bad7dd27f5c78ad48a51a06ff9703d15811b331",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/Projeto-100-Livros.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/eventos/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/laboratorio-inteligencia-de-vida/021ec3d3-d24b-4e7b-b164-b4cd79a17dc1-69cf74c.webp",
+    "categoria": "programas/laboratorio-inteligencia-de-vida",
+    "largura": 768,
+    "altura": 576,
+    "bytes": 59108,
+    "sha256": "b394a6f7d3252c27f6e68758c6f0c4176d9c501cbc5a9c1aa429f3c284223131",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/021ec3d3-d24b-4e7b-b164-b4cd79a17dc1.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/laboratorio-inteligencia-de-vida/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "021ec3d3-d24b-4e7b-b164-b4cd79a17dc1"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/laboratorio-inteligencia-de-vida/30fa2063-f432-4a79-b4f0-18a33fff43a3-dc2cee2.webp",
+    "categoria": "programas/laboratorio-inteligencia-de-vida",
+    "largura": 768,
+    "altura": 1024,
+    "bytes": 121534,
+    "sha256": "3983f5e03be20301df41d6643a9fe7805e2054b56e232db59917e698b3dd0720",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/30fa2063-f432-4a79-b4f0-18a33fff43a3.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/laboratorio-inteligencia-de-vida/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "30fa2063-f432-4a79-b4f0-18a33fff43a3"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/laboratorio-inteligencia-de-vida/ab6a9849-1f2c-4bd3-a87a-8cbef7bf78c9-251c114.webp",
+    "categoria": "programas/laboratorio-inteligencia-de-vida",
+    "largura": 768,
+    "altura": 1024,
+    "bytes": 136706,
+    "sha256": "e92867fcb136eda63ffc726212add3c2be4469b4166a9222874994505a233cb1",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/ab6a9849-1f2c-4bd3-a87a-8cbef7bf78c9.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/laboratorio-inteligencia-de-vida/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "ab6a9849-1f2c-4bd3-a87a-8cbef7bf78c9"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/laboratorio-inteligencia-de-vida/c499a0e0-e0d2-430d-ba0c-5ad54008040b-17fc5fa.webp",
+    "categoria": "programas/laboratorio-inteligencia-de-vida",
+    "largura": 768,
+    "altura": 576,
+    "bytes": 67462,
+    "sha256": "115770949d517c1a142e7dec469970541812757b691437c82af83793776473f7",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/c499a0e0-e0d2-430d-ba0c-5ad54008040b.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/laboratorio-inteligencia-de-vida/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "c499a0e0-e0d2-430d-ba0c-5ad54008040b"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/laboratorio-inteligencia-de-vida/fa8ad382-badb-43aa-b077-c0686f2eee0e-949a27d.webp",
+    "categoria": "programas/laboratorio-inteligencia-de-vida",
+    "largura": 768,
+    "altura": 576,
+    "bytes": 66338,
+    "sha256": "4742c99ca21aea705338599a4e89f487dd0a556d7892ad6b4bff2bd571647a64",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/fa8ad382-badb-43aa-b077-c0686f2eee0e.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/laboratorio-inteligencia-de-vida/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "fa8ad382-badb-43aa-b077-c0686f2eee0e"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/projetos-pedagogicos/banner-projetos-pedagogicos-motivo-desktop-e701198.webp",
+    "categoria": "programas/projetos-pedagogicos",
+    "largura": 1920,
+    "altura": 615,
+    "bytes": 61904,
+    "sha256": "1482692708b1da2092192417fe1c13127ca8204b79c7d9eb84a348588e7537e8",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-projetos-pedagogicos-motivo-desktop.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/projetos-pedagogicos/"
+    ],
+    "uso": [
+      "banner (min-width:768px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/projetos-pedagogicos/banner-projetos-pedagogicos-motivo-mobile-7c6361e.webp",
+    "categoria": "programas/projetos-pedagogicos",
+    "largura": 768,
+    "altura": 768,
+    "bytes": 40666,
+    "sha256": "9cea5a8f4cd118fed1104ff650e9738809e2a1d0ba456f56e86d2d3d62a212c4",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-projetos-pedagogicos-motivo-mobile.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/saiba-mais/projetos-pedagogicos/"
+    ],
+    "uso": [
+      "imagem",
+      "banner (max-width:767px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/programas/projetos-pedagogicos/matematica-essencial-motivo-qq03zfmar85i05z2r2kiiovv9uno1mm262rfqetx9i-1ba1c72.webp",
+    "categoria": "programas/projetos-pedagogicos",
+    "largura": 500,
+    "altura": 375,
+    "bytes": 32832,
+    "sha256": "8af6e452f85c7f921995a0e5229bf4d887a4682230675886b99f1c8c5fb906dc",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/elementor/thumbs/matematica-essencial-motivo-qq03zfmar85i05z2r2kiiovv9uno1mm262rfqetx9i.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/projetos-pedagogicos/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": [
+      "matematica-essencial-motivo"
+    ]
+  },
+  {
+    "arquivo": "assets/programas/projetos-pedagogicos/motivo-med-3af7c1e.webp",
+    "categoria": "programas/projetos-pedagogicos",
+    "largura": 768,
+    "altura": 1152,
+    "bytes": 47174,
+    "sha256": "399b06714ce9c85b41adac5ab5926529399aa82fae32107baa5fa3af5505fef8",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/06/motivo-med.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/saiba-mais/projetos-pedagogicos/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/segmentos/educacao-infantil/banner-ens-infatil-motivo-desktop-5af1d7f.webp",
+    "categoria": "segmentos/educacao-infantil",
+    "largura": 1920,
+    "altura": 615,
+    "bytes": 32568,
+    "sha256": "342c023c453817184f08162ae61330415aa9003ec4bfd3ebbfb25b37ccb1f8e1",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-ens-infatil-motivo-desktop.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "banner (min-width:768px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/segmentos/educacao-infantil/banner-ens-infatil-motivo-mobile-cfd9bff.webp",
+    "categoria": "segmentos/educacao-infantil",
+    "largura": 768,
+    "altura": 768,
+    "bytes": 25608,
+    "sha256": "979a2a8ddb57ea2efd808ed0ef3e0b1c26fd5babcb1ba4279c2b50bc658c12bc",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-ens-infatil-motivo-mobile.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "banner (max-width:767px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/segmentos/educacao-infantil/mg-8545-894e45f.webp",
+    "categoria": "segmentos/educacao-infantil",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 112852,
+    "sha256": "7cbcbec8acaaa790a5584b0830abc1e7a56991324168d9ce01f145f8ea2da0ba",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/MG_8545.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "_MG_8545"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/educacao-infantil/santecreative-011-d793935.webp",
+    "categoria": "segmentos/educacao-infantil",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 62184,
+    "sha256": "0229fe25fc0160de9d914e646b24cdc673bcf1cbd9a26ae7d9f6fe413f523cfc",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-011.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-011"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/educacao-infantil/santecreative-016-1-5245f5a.webp",
+    "categoria": "segmentos/educacao-infantil",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 77358,
+    "sha256": "ac3083c6371370ecb6d3970ec7c7e505548ee7104738789eb4a0a39490264cc8",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-016-1.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-016"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/educacao-infantil/santecreative-028-b5e8657.webp",
+    "categoria": "segmentos/educacao-infantil",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 76354,
+    "sha256": "89161a0bf9393cf0b1f383ec5bc6a722c0e2b02049ae06c28390d81d68655a54",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-028.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-028"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/educacao-infantil/santecreative-082-d6a4703.webp",
+    "categoria": "segmentos/educacao-infantil",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 66910,
+    "sha256": "74d9212304978cfb8a5cf373de42593841d59e2b36ec54d5de30b30d286f36be",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-082.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-082"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/educacao-infantil/santecreative-103-db762b5.webp",
+    "categoria": "segmentos/educacao-infantil",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 83818,
+    "sha256": "02abf85e332e33bd4a91623e76c17eef52fcc803df8305965931722fbe674cda",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-103.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-103"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/educacao-infantil/santecreative-105-c48b8e0.webp",
+    "categoria": "segmentos/educacao-infantil",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 78574,
+    "sha256": "f3acd4a08322633126650cc2c94543ecc6a3c1081c756e8f79c353544a817cfd",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-105.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-105"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/educacao-infantil/santecreative-114-849fd8c.webp",
+    "categoria": "segmentos/educacao-infantil",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 91848,
+    "sha256": "67cf9122e39a62f7d0909e801b41440569435154cfce1cb19e8b3427716b0ea9",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-114.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-114"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/educacao-infantil/santecreative-115-c357b0c.webp",
+    "categoria": "segmentos/educacao-infantil",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 54414,
+    "sha256": "c93a18a5a524818008a39ffe60c231518a56186b280463ceca22097d6e6e7e20",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-115.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-115"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/educacao-infantil/santecreative-126-e20c16f.webp",
+    "categoria": "segmentos/educacao-infantil",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 56586,
+    "sha256": "1ee8a5e4448cb30d982be1c1510f120389aa82ee8237d94339b0054dead37b9e",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-126.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-126"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/educacao-infantil/santecreative-139-7637ae8.webp",
+    "categoria": "segmentos/educacao-infantil",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 128988,
+    "sha256": "5f6fd06dac0399ba650e04305cba7ae7519c76cc9cde7a79e00adaa813991368",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-139.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-139"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/educacao-infantil/santecreative-140-3fc5fd6.webp",
+    "categoria": "segmentos/educacao-infantil",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 113804,
+    "sha256": "0c0a9db1a78104781c36ec6fc0aaab5c503b862e15678c0d3db6631d2264aeab",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-140.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-140"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/educacao-infantil/santecreative-143-0359dde.webp",
+    "categoria": "segmentos/educacao-infantil",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 102498,
+    "sha256": "eead91c58c96237296f75797f8f73f5ac87b9c61f4b8debe257b3ef1650ae2e5",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-143.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-143"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/educacao-infantil/santecreative-28-b316071.webp",
+    "categoria": "segmentos/educacao-infantil",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 88730,
+    "sha256": "a3cd377a5083d62803738afe4c5e4b5db1d7b36480abde5daf7b9c7f448cae31",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-28.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-28"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/educacao-infantil/santecreative-32-cb26ea3.webp",
+    "categoria": "segmentos/educacao-infantil",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 81336,
+    "sha256": "7f64c682d3f59e07105841ce183eed40089431981d4220bfcc7ceb9985ec216e",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-32.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-32"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/educacao-infantil/santecreative-43-5f18828.webp",
+    "categoria": "segmentos/educacao-infantil",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 86906,
+    "sha256": "5907224d625bb70560f865c9d130d45a583cefb4b34568fb674f0e193f7c0aa7",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-43.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-43"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/educacao-infantil/secoes-abas-de-segmentos-580-x-445px-01-94db3c0.png",
+    "categoria": "segmentos/educacao-infantil",
+    "largura": 580,
+    "altura": 445,
+    "bytes": 91133,
+    "sha256": "a2078647b053957d337e8f4ff449af486c379f974c2e8664f9f9dfc07b35eac9",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/Secoes_abas-de-Segmentos-580-x-445px_01.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-finais/banner-anos-finais-motivo-desktop-61a2563.webp",
+    "categoria": "segmentos/ensino-fundamental-anos-finais",
+    "largura": 1920,
+    "altura": 615,
+    "bytes": 40492,
+    "sha256": "e6f372645684faf7f81377a55d9157f9c8a0c67efff942831a658314d2a66634",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-anos-finais-motivo-desktop.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/"
+    ],
+    "uso": [
+      "banner (min-width:768px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-finais/banner-anos-finais-motivo-mobile-de01e0e.webp",
+    "categoria": "segmentos/ensino-fundamental-anos-finais",
+    "largura": 768,
+    "altura": 768,
+    "bytes": 29130,
+    "sha256": "51d9b7a98de30a214b9b43da196caedde0b0a8b07e736d5c8fa2d2868adaff3d",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-anos-finais-motivo-mobile.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/"
+    ],
+    "uso": [
+      "banner (max-width:767px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-finais/santecreative-046-bf4315f.webp",
+    "categoria": "segmentos/ensino-fundamental-anos-finais",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 46138,
+    "sha256": "8f6d26e9ee0def5df26395bd19c9d500a9b4b74924591617aadbc0dac55a66cb",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-046.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-046"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-finais/santecreative-049-9bde71c.webp",
+    "categoria": "segmentos/ensino-fundamental-anos-finais",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 36992,
+    "sha256": "701ac42577763bbe8fe6f897e0a9f38a6f748efe28a4fb89df4ba9da2421bc61",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-049.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-049"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-finais/santecreative-055-1-9b031e0.webp",
+    "categoria": "segmentos/ensino-fundamental-anos-finais",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 43518,
+    "sha256": "dfe79c668bf3f3e96dda0a8261d62d3932743f747ff38605bfdaba7490930a76",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-055-1.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-055 (1)"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-finais/santecreative-69-copia-fd78733.webp",
+    "categoria": "segmentos/ensino-fundamental-anos-finais",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 64034,
+    "sha256": "fc03fd2cc88eb9b9e12f9bef7290696d15f800356c25e3887c4a7c253e924f1f",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-69-copia.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-69 - cópia"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-finais/video-600x400px-a791236.png",
+    "categoria": "segmentos/ensino-fundamental-anos-finais",
+    "largura": 600,
+    "altura": 400,
+    "bytes": 82853,
+    "sha256": "6c0dfebc6410e7f06a21be2427e800e2f1853f9b4e8246f8bf550b26421dd9f1",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/video_600x400px.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-iniciais/1-07d43f0.webp",
+    "categoria": "segmentos/ensino-fundamental-anos-iniciais",
+    "largura": 1920,
+    "altura": 1080,
+    "bytes": 166002,
+    "sha256": "a7574fbc2b35d7dd3fd8f0a1867906d8de2e033b461db3f7c9c9f01943a0dd7b",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/1.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "1"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-iniciais/10-08c830f.webp",
+    "categoria": "segmentos/ensino-fundamental-anos-iniciais",
+    "largura": 1920,
+    "altura": 1080,
+    "bytes": 152696,
+    "sha256": "f5adc7657e411b815b283660a1da444a5204fa76dda57b0b78808a008543be94",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/10.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "10"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-iniciais/11-79584b8.webp",
+    "categoria": "segmentos/ensino-fundamental-anos-iniciais",
+    "largura": 1920,
+    "altura": 1080,
+    "bytes": 237404,
+    "sha256": "89be7c67f35ed24035452388fbe2f02361b0e5007f70dce2bd46b96495e5566c",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/11.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "11"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-iniciais/12-2f0535d.webp",
+    "categoria": "segmentos/ensino-fundamental-anos-iniciais",
+    "largura": 1920,
+    "altura": 1080,
+    "bytes": 160520,
+    "sha256": "4434bafb0750c3318da8ee56fb547b297f71ee988e0c8a279c840c9813ea10e4",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/12.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "12"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-iniciais/2-08cc3cd.webp",
+    "categoria": "segmentos/ensino-fundamental-anos-iniciais",
+    "largura": 1920,
+    "altura": 1080,
+    "bytes": 68042,
+    "sha256": "c9a3a8716b66a4064f86831637d56ccfea335c84e2a737a5374b5add52b34f8a",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/2.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "2"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-iniciais/3-3d34f95.webp",
+    "categoria": "segmentos/ensino-fundamental-anos-iniciais",
+    "largura": 1920,
+    "altura": 1080,
+    "bytes": 78690,
+    "sha256": "edb861a9867049bf3255973bb512b7c79fb9c3eaf75391f5403da5bbf1e23b84",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/3.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "3"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-iniciais/4-ca05df9.webp",
+    "categoria": "segmentos/ensino-fundamental-anos-iniciais",
+    "largura": 1920,
+    "altura": 1080,
+    "bytes": 81638,
+    "sha256": "81fba0756c69f0fc9f8a6ea7383ecfefdecd3b643c9ed066e44dc2e65e1bcd0d",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/4.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "4"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-iniciais/5-3c49d57.webp",
+    "categoria": "segmentos/ensino-fundamental-anos-iniciais",
+    "largura": 1920,
+    "altura": 1080,
+    "bytes": 68476,
+    "sha256": "da46399e989e19dc86efedd2769f2321a6fde99bd943606521f7e346cf02d4d6",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/5.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "5"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-iniciais/6-2e18645.webp",
+    "categoria": "segmentos/ensino-fundamental-anos-iniciais",
+    "largura": 1920,
+    "altura": 1080,
+    "bytes": 68226,
+    "sha256": "b293142022951737617e3221f8cc251bf02105cb014b09e7ca2f90b4ba3bf640",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/6.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "6"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-iniciais/7-811a6f9.webp",
+    "categoria": "segmentos/ensino-fundamental-anos-iniciais",
+    "largura": 1920,
+    "altura": 1080,
+    "bytes": 72390,
+    "sha256": "0144c48ef33c4dad0a728e784375429dcebbb34a4308616b267606cde0354b87",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/7.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "7"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-iniciais/8-fd408a8.webp",
+    "categoria": "segmentos/ensino-fundamental-anos-iniciais",
+    "largura": 1920,
+    "altura": 1080,
+    "bytes": 133132,
+    "sha256": "c6bfcb69b18027c5275f0e2eb4aa03fd70ca27facfe2bb72910112a8879929ec",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/8.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "8"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-iniciais/9-5130fc0.webp",
+    "categoria": "segmentos/ensino-fundamental-anos-iniciais",
+    "largura": 1920,
+    "altura": 1080,
+    "bytes": 121650,
+    "sha256": "22751fae5c9671e117552fd2e7a30ebbebed83ebca8b3685b6e703317a7939b6",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/9.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "9"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-iniciais/banner-480x320px-16-0430a32.png",
+    "categoria": "segmentos/ensino-fundamental-anos-iniciais",
+    "largura": 480,
+    "altura": 320,
+    "bytes": 62956,
+    "sha256": "7ba8b18267f6e7057c6f088ae91825f0ae907b801d47e2bfd61f7f8b8c7f05b5",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/banner-480x320px-16.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-iniciais/banner-ens-iniciais-motivo-desktop-50a11e5.webp",
+    "categoria": "segmentos/ensino-fundamental-anos-iniciais",
+    "largura": 1920,
+    "altura": 615,
+    "bytes": 61326,
+    "sha256": "4818ebc4bdfdd9a3544883ba10878ad8ce5aeb084f341e135019e282be07b593",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-ens-iniciais-motivo-desktop.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/"
+    ],
+    "uso": [
+      "banner (min-width:768px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-iniciais/banner-ens-iniciais-motivo-mobile-6963d11.webp",
+    "categoria": "segmentos/ensino-fundamental-anos-iniciais",
+    "largura": 768,
+    "altura": 768,
+    "bytes": 49128,
+    "sha256": "f19e49f7ca10729da684eefdfa137d5a063b4772007d4b1884bfedec44eb4e70",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-ens-iniciais-motivo-mobile.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/"
+    ],
+    "uso": [
+      "banner (max-width:767px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-iniciais/carrossel-580x445-02-ada4902.png",
+    "categoria": "segmentos/ensino-fundamental-anos-iniciais",
+    "largura": 580,
+    "altura": 445,
+    "bytes": 90310,
+    "sha256": "af4787367e34f6ff55dadedbf25174fb64c20ee04ccffbed4b4a1c40a1b160cf",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/carrossel-580x445_02.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/"
+    ],
+    "uso": [
+      "fundo",
+      "mídia configurada"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-fundamental-anos-iniciais/missao-580x445px-1f159b0.png",
+    "categoria": "segmentos/ensino-fundamental-anos-iniciais",
+    "largura": 580,
+    "altura": 445,
+    "bytes": 103120,
+    "sha256": "5f2b1fd3668b520ba00cb43fc5b009fc421a5b4dc2e743906573beb220008d9d",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/missao_580x445px.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-medio/banner-480x320px-6-cd6883d.png",
+    "categoria": "segmentos/ensino-medio",
+    "largura": 480,
+    "altura": 320,
+    "bytes": 62104,
+    "sha256": "d3fb790ab1face705d4972a27f847f59347efe4777d46e2d2f660e6912ea365e",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/banner-480x320px-6.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-medio/banner-480x320px-e4dba1b.png",
+    "categoria": "segmentos/ensino-medio",
+    "largura": 480,
+    "altura": 320,
+    "bytes": 64833,
+    "sha256": "f3016e2ca1725acccf16d51c77cead511237d36b62d9c202ea38995619674748",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/banner-480x320px.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-medio/banner-ens-medio-motivo-desktop-9b3d3d4.webp",
+    "categoria": "segmentos/ensino-medio",
+    "largura": 1920,
+    "altura": 615,
+    "bytes": 35980,
+    "sha256": "f11b2a614d614057f51c70cdb867c8eed20cdccb5fd4c29d17c76380278b6463",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-ens-medio-motivo-desktop.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/"
+    ],
+    "uso": [
+      "banner (min-width:768px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-medio/banner-ens-medio-motivo-mobile-78e0839.webp",
+    "categoria": "segmentos/ensino-medio",
+    "largura": 768,
+    "altura": 768,
+    "bytes": 25632,
+    "sha256": "7b50d570f1abef6b5ca988691076a552183cd4d1d7e1d0ce0923672d84bd022e",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/banner-ens-medio-motivo-mobile.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/"
+    ],
+    "uso": [
+      "banner (max-width:767px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-medio/santecreative-006-d624506.webp",
+    "categoria": "segmentos/ensino-medio",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 44356,
+    "sha256": "7834ec52042e19c5918c34f6685f7f6fcc9abc4a0be8a0b7dd21f67c1822e2ef",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-006.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-006"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-medio/santecreative-016-bce3060.webp",
+    "categoria": "segmentos/ensino-medio",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 49474,
+    "sha256": "2fb8180013a0561b759d9a5cc0a285af08af35af391e9d09f284c8c2f350245b",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-016.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-medio/santecreative-065-ad41fba.webp",
+    "categoria": "segmentos/ensino-medio",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 40336,
+    "sha256": "5d16902e069d0df4c6dc670276d955bf6e4fa7d4a1198210e9a8e35293cb21ff",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-065.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-065"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-medio/santecreative-069-3e55a15.webp",
+    "categoria": "segmentos/ensino-medio",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 37416,
+    "sha256": "0545fbf4920983bc5286147b2b21a34dbe73ce1f5d8dabaad844de9d62946672",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-069.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-069"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-medio/santecreative-077-d474f88.webp",
+    "categoria": "segmentos/ensino-medio",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 43044,
+    "sha256": "4f0dc5db6ad73bf5cb5398a15eba6624a08b6146c7dc012ebde6f77ae61b6ff1",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-077.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-077"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-medio/santecreative-080-2f852f9.webp",
+    "categoria": "segmentos/ensino-medio",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 44308,
+    "sha256": "3063ea411c02640edc3b9244bbe8e4aaed6a70e91ea35edddfcec5fd43f9728b",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-080.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-080"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-medio/santecreative-081-c04bc0d.webp",
+    "categoria": "segmentos/ensino-medio",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 43360,
+    "sha256": "0a06872004cf123c5cc028248800002640a6e4c9547c85f493bdfd907e9585fa",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-081.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-081"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-medio/santecreative-085-8eb173d.webp",
+    "categoria": "segmentos/ensino-medio",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 41166,
+    "sha256": "e88fa02ff726f699399f93cfd090f6e9388d0f66a4ecd0fe17a99edb70e85bc0",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-085.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-085"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-medio/santecreative-089-69aaf69.webp",
+    "categoria": "segmentos/ensino-medio",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 53732,
+    "sha256": "65e9d368d019025b5a22a0d6cc638a20c0a1ed14ca0ecdd02b4cdf1c75787bf3",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-089.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-089"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/ensino-medio/santecreative-60-b82c9a6.webp",
+    "categoria": "segmentos/ensino-medio",
+    "largura": 1280,
+    "altura": 853,
+    "bytes": 81688,
+    "sha256": "e5b4b6d02531bf0f66d4b57bf1df4c606b1031277125640b4fe2f813c5d759bb",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/santecreative-60.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/ensino-medio/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "santecreative-60"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/turma-pre-ita-ime/img-motivo-gabriel-final-22-08-23-1-46ae387.png",
+    "categoria": "segmentos/turma-pre-ita-ime",
+    "largura": 1920,
+    "altura": 683,
+    "bytes": 495136,
+    "sha256": "920eab10f9771c30521d4bde483b1123989de80f2b05575c9fdb7e9c4c06dd14",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/IMG_MOTIVO_GABRIEL_FINAL_22_08_23-1.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/"
+    ],
+    "uso": [
+      "banner (min-width:768px)",
+      "banner (max-width:767px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/segmentos/turma-pre-ita-ime/img-motivo-gabriel-final-22-08-23-5397802.png",
+    "categoria": "segmentos/turma-pre-ita-ime",
+    "largura": 919,
+    "altura": 719,
+    "bytes": 2596553,
+    "sha256": "a2608550e7119c44c9c933522a4990a1c9fe2dc9ea7f0c6ce24f1d972931a6f8",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/07/IMG_MOTIVO_GABRIEL_FINAL_22_08_23.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/segmentos/turma-pre-ita-ime/secoes-abas-de-segmentos-580-x-445px-06-db60625.png",
+    "categoria": "segmentos/turma-pre-ita-ime",
+    "largura": 580,
+    "altura": 445,
+    "bytes": 101098,
+    "sha256": "123a4c4abf3f450620083b0c59455c82bbcfc2d41a147487468197fb03f25208",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/09/Secoes_abas-de-Segmentos-580-x-445px_06.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/segmentos/turma-pre-ita-ime/teste-imagem-2-d85b529.png",
+    "categoria": "segmentos/turma-pre-ita-ime",
+    "largura": 295,
+    "altura": 332,
+    "bytes": 172275,
+    "sha256": "5d98e4936bfbf70e70654fcd6e35cf42609a46fd11a78320ab4d5c1067e4ef98",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/07/teste-imagem-2.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "teste-imagem-2"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/turma-pre-ita-ime/teste-imagem-3-6de3436.png",
+    "categoria": "segmentos/turma-pre-ita-ime",
+    "largura": 294,
+    "altura": 332,
+    "bytes": 140359,
+    "sha256": "14f4101b7d324b2ce4bc1ffc907c5be3f51a6e04b2611f8b2f710273ce4277f9",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/07/teste-imagem-3.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "teste-imagem-3"
+    ]
+  },
+  {
+    "arquivo": "assets/segmentos/turma-pre-ita-ime/teste-imagem-6e1eb35.png",
+    "categoria": "segmentos/turma-pre-ita-ime",
+    "largura": 294,
+    "altura": 332,
+    "bytes": 174529,
+    "sha256": "a97eb057e806c079be82196b5bc4c0707865431244d8f1eeda766419c6b58166",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2023/07/teste-imagem.png",
+    "paginas": [
+      "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/"
+    ],
+    "uso": [
+      "imagem",
+      "arquivo vinculado"
+    ],
+    "alt_na_origem": [
+      "teste-imagem"
+    ]
+  },
+  {
+    "arquivo": "assets/unidades/boa-viagem-4474863.webp",
+    "categoria": "unidades",
+    "largura": 768,
+    "altura": 432,
+    "bytes": 215716,
+    "sha256": "76bfe0bfad35c869482618d8c006c95d3b7a7b5c88d486f20e6cb15620d9835e",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/Boa-viagem-.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/quem-somos/unidades/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/unidades/caruaru-45f65f4.webp",
+    "categoria": "unidades",
+    "largura": 768,
+    "altura": 416,
+    "bytes": 64542,
+    "sha256": "5e79ebf1ec867ca967083b5e94c7016954133ce4d24b9e1ed837edcf5b0ca61d",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/Caruaru-.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/quem-somos/unidades/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/unidades/casa-forte-2036768.webp",
+    "categoria": "unidades",
+    "largura": 768,
+    "altura": 421,
+    "bytes": 70174,
+    "sha256": "2fb4c951e970e1430e2bb86b9cc1cc085de9e431ff4783cf47caf4276b7cdf25",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/Casa-Forte-.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/quem-somos/unidades/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/unidades/compartilhados/1-banner-site-motivo-2024-desktop-1920x615-px-a57c797.webp",
+    "categoria": "unidades/compartilhados",
+    "largura": 1920,
+    "altura": 615,
+    "bytes": 131022,
+    "sha256": "ed669bc05983b192b60a2476a5a4221b5f6f639e64df814c103614294ae27f55",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/1-Banner_Site_MOTIVO-2024-Desktop-1920x615-px.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/unidades/",
+      "https://colegiomotivo.com.br/unidade/boa-viagem/",
+      "https://colegiomotivo.com.br/unidade/caruaru/",
+      "https://colegiomotivo.com.br/unidade/casa-forte/",
+      "https://colegiomotivo.com.br/unidade/petrolina/"
+    ],
+    "uso": [
+      "banner (min-width:768px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/unidades/compartilhados/1-banner-site-motivo-2024-mobile-430x430-px-cc7f0db.webp",
+    "categoria": "unidades/compartilhados",
+    "largura": 768,
+    "altura": 768,
+    "bytes": 75896,
+    "sha256": "6e15d250571d320e0e2b16344989d4e566c466ca6e978e1b51a74a62bed537cd",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/1-Banner_Site_MOTIVO-2024-Mobile-430x430-px.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/quem-somos/unidades/",
+      "https://colegiomotivo.com.br/unidade/boa-viagem/",
+      "https://colegiomotivo.com.br/unidade/caruaru/",
+      "https://colegiomotivo.com.br/unidade/casa-forte/",
+      "https://colegiomotivo.com.br/unidade/petrolina/"
+    ],
+    "uso": [
+      "banner (max-width:767px)"
+    ],
+    "alt_na_origem": []
+  },
+  {
+    "arquivo": "assets/unidades/petrolina-7a1af38.webp",
+    "categoria": "unidades",
+    "largura": 1080,
+    "altura": 1110,
+    "bytes": 58612,
+    "sha256": "ef9e2cb51ac97c069f358889fed0e8745cda7cebd9456963bc26cf4a3872555d",
+    "url_original": "https://colegiomotivo.com.br/wp-content/uploads/2024/04/Petrolina.webp",
+    "paginas": [
+      "https://colegiomotivo.com.br/",
+      "https://colegiomotivo.com.br/quem-somos/unidades/"
+    ],
+    "uso": [
+      "imagem"
+    ],
+    "alt_na_origem": []
+  }
+]

@@ -1,0 +1,338 @@
+{
+  "data_da_coleta": "2026-12-02",
+  "instituicao": {
+    "nome": "Colégio Motivo",
+    "fundacao": 2001,
+    "apresentacao": "Fundado em 2001, o Colégio Motivo atende famílias em Recife, Caruaru e Petrolina, da Educação Infantil ao Ensino Médio.",
+    "fonte": "https://colegiomotivo.com.br/quem-somos/conheca-o-motivo/"
+  },
+  "contato": {
+    "telefone": "(81) 2119-9777",
+    "email": "motivo@colegiomotivo.com.br",
+    "fonte": "https://colegiomotivo.com.br/contato/fale-conosco/"
+  },
+  "redes": {
+    "facebook": "https://www.facebook.com/colegiomotivo/",
+    "linkedin": "https://www.linkedin.com/in/col%C3%A9gio-motivo-85485b1a1",
+    "youtube": "https://www.youtube.com/@ColegioMotivo",
+    "instagram": "https://www.instagram.com/colegiomotivo/"
+  },
+  "fonte_redes": "https://colegiomotivo.com.br/",
+  "portal_atlas": "https://atlasedu.com.br/",
+  "identidade": {
+    "logotipo": "assets/marca/logo-motivo-colored-c2ad32d.png",
+    "cores": {
+      "primaria": "#EA721F",
+      "secundaria": "#54595F",
+      "texto": "#53565A",
+      "destaque": "#EA721F",
+      "fundos": [
+        "#FCFEF1",
+        "#F1F3EA"
+      ]
+    },
+    "tipografia": {
+      "familia": "Poppins",
+      "peso_titulo": 700,
+      "peso_texto": 400
+    },
+    "fonte": "https://colegiomotivo.com.br/wp-content/uploads/elementor/css/post-6.css"
+  },
+  "unidades": [
+    {
+      "nome": "Boa Viagem",
+      "cidade": "Recife",
+      "uf": "PE",
+      "endereco": "R. Alameda das Hortências – Imbiribeira, Recife – PE, 51150-001",
+      "telefone": "(81) 2119-9777",
+      "link_telefone": "tel:+558121199777",
+      "descricao": "Dois prédios atendem diferentes etapas escolares. A unidade tem laboratório e Casa de Estudo com apoio de professores.",
+      "imagem": "assets/unidades/boa-viagem-4474863.webp",
+      "tour_virtual": "https://colegiomotivo.com.br/wp-content/themes/hello-elementor-child/tour/boaviagem/index.htm",
+      "fonte": "https://colegiomotivo.com.br/unidade/boa-viagem/"
+    },
+    {
+      "nome": "Caruaru",
+      "cidade": "Caruaru",
+      "uf": "PE",
+      "endereco": "Av. Paulo Santos, 96 – Universitário, Caruaru – PE, 55016-833",
+      "telefone": "(81) 98285-1592",
+      "link_telefone": "tel:+5581982851592",
+      "descricao": "A unidade reúne áreas verdes e espaços ao ar livre para brincadeiras e atividades de aprendizagem.",
+      "imagem": "assets/unidades/caruaru-45f65f4.webp",
+      "tour_virtual": "https://colegiomotivo.com.br/wp-content/themes/hello-elementor-child/tour/caruaru/index.htm",
+      "fonte": "https://colegiomotivo.com.br/unidade/caruaru/"
+    },
+    {
+      "nome": "Casa Forte",
+      "cidade": "Recife",
+      "uf": "PE",
+      "endereco": "Av. Dezessete de Agosto, 1872 – Casa Forte, Recife – PE, 52061-540",
+      "telefone": "(81) 3441-6300",
+      "link_telefone": "tel:+558134416300",
+      "descricao": "Em uma área residencial do Recife, a escola reúne pátios, parques e um casarão histórico.",
+      "imagem": "assets/unidades/casa-forte-2036768.webp",
+      "tour_virtual": "https://colegiomotivo.com.br/wp-content/themes/hello-elementor-child/tour/casaforte/index.htm",
+      "fonte": "https://colegiomotivo.com.br/unidade/casa-forte/"
+    },
+    {
+      "nome": "Petrolina",
+      "cidade": "Petrolina",
+      "uf": "PE",
+      "endereco": "Av. Cardoso de Sá, 990 – Vila Eduardo, Petrolina – PE, 56302-110",
+      "telefone": "(87) 3862-2142",
+      "link_telefone": "tel:+558738622142",
+      "descricao": "A estrutura inclui laboratório de ciências, biblioteca, Casa de Estudos e um ateliê para a Educação Infantil.",
+      "imagem": "assets/unidades/petrolina-7a1af38.webp",
+      "tour_virtual": "https://colegiomotivo.com.br/wp-content/themes/hello-elementor-child/tour/petrolina/index.htm",
+      "fonte": "https://colegiomotivo.com.br/unidade/petrolina/"
+    }
+  ],
+  "segmentos": [
+    {
+      "nome": "Educação Infantil",
+      "descricao": "Brincadeiras, descobertas e experiências em grupo ajudam a criança a construir autonomia.",
+      "fonte": "https://colegiomotivo.com.br/segmentos/educacao-infantil/",
+      "imagem": "assets/segmentos/educacao-infantil/santecreative-126-e20c16f.webp"
+    },
+    {
+      "nome": "Ensino Fundamental – Anos Iniciais",
+      "descricao": "Leitura, escrita e matemática ganham sentido em situações que convidam os alunos a investigar e resolver problemas.",
+      "fonte": "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/",
+      "imagem": "assets/segmentos/ensino-fundamental-anos-iniciais/9-5130fc0.webp"
+    },
+    {
+      "nome": "Ensino Fundamental – Anos Finais",
+      "descricao": "O 9º ano inclui uma preparação para o Ensino Médio, com simulados nos formatos do SSA e do Enem.",
+      "fonte": "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/",
+      "imagem": "assets/segmentos/ensino-fundamental-anos-finais/santecreative-046-bf4315f.webp"
+    },
+    {
+      "nome": "Ensino Médio",
+      "descricao": "Acompanhamento pedagógico e preparação para vestibulares fazem parte da rotina dos estudantes.",
+      "fonte": "https://colegiomotivo.com.br/segmentos/ensino-medio/",
+      "imagem": "assets/segmentos/ensino-medio/santecreative-080-2f852f9.webp"
+    },
+    {
+      "nome": "Turma Pré-ITA/IME",
+      "descricao": "Na unidade Boa Viagem, a turma prepara estudantes para os vestibulares do ITA e do IME.",
+      "fonte": "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/",
+      "imagem": "assets/segmentos/turma-pre-ita-ime/img-motivo-gabriel-final-22-08-23-5397802.png"
+    }
+  ],
+  "programas": [
+    {
+      "nome": "Ensino Bilíngue",
+      "descricao": "O programa amplia a carga horária em inglês e trabalha a comunicação em diferentes contextos culturais.",
+      "fonte": "https://colegiomotivo.com.br/saiba-mais/ensino-bilingue/",
+      "imagem": "assets/programas/ensino-bilingue/banner-bilingue-desktop-e9cfebe.webp"
+    },
+    {
+      "nome": "Ensino Integral",
+      "descricao": "O período estendido combina estudo, esportes, alimentação e descanso.",
+      "fonte": "https://colegiomotivo.com.br/saiba-mais/ensino-integral/",
+      "imagem": "assets/programas/ensino-integral/banner-ens-integral-motivo-desktop-c3ade72.webp"
+    },
+    {
+      "nome": "Escolinhas",
+      "descricao": "Entre as modalidades apresentadas estão futsal, balé, judô, xadrez e vôlei.",
+      "fonte": "https://colegiomotivo.com.br/saiba-mais/escolinhas/",
+      "imagem": "assets/programas/escolinhas/banner-escolinhas-motivo-desktop-97c10d3.webp"
+    },
+    {
+      "nome": "Laboratório Inteligência de Vida (LIV)",
+      "descricao": "Programa de educação socioemocional que trabalha emoções e relações no cotidiano escolar.",
+      "fonte": "https://colegiomotivo.com.br/saiba-mais/laboratorio-inteligencia-de-vida/",
+      "imagem": "assets/programas/ensino-integral/banner-ens-integral-motivo-desktop-c3ade72.webp"
+    },
+    {
+      "nome": "Eventos",
+      "descricao": "A agenda institucional apresenta iniciativas como a Simulação ONU, a Noite da Poesia e o Motivo Cultural.",
+      "fonte": "https://colegiomotivo.com.br/saiba-mais/eventos/",
+      "imagem": "assets/programas/eventos/banner-eventos-motivo-desktop-b21fb2e.webp"
+    },
+    {
+      "nome": "Projetos pedagógicos",
+      "descricao": "A escola apresenta o Motivo MED e o projeto Matemática Essencial.",
+      "fonte": "https://colegiomotivo.com.br/saiba-mais/projetos-pedagogicos/",
+      "imagem": "assets/programas/projetos-pedagogicos/banner-projetos-pedagogicos-motivo-desktop-e701198.webp"
+    }
+  ],
+  "ingresso": {
+    "pagina": "https://colegiomotivo.com.br/estude-no-motivo/",
+    "acoes": [
+      {
+        "rotulo": "Pré-Inscrição 2027",
+        "url": "https://atlasedu.com.br/sismat/modules/campaigns/dUJ1SExkQVZUNk01TlNrUnQwMnc5cWdLSmpWVE02Q2l2UFZZcnR4MkxtV2NaRWlj/register"
+      },
+      {
+        "rotulo": "Matricule-se em 2026",
+        "url": "https://atlasedu.com.br/sismat/modules/campaigns/dUJ1SExkQVZUNk01TlNrUnQwMnc5cWdLSmpTU21Oa2dxRTcrdmY5a0pJY3dsZmEv/register"
+      }
+    ],
+    "campanha_2027": {
+      "fonte": "https://colegiomotivo.com.br/inscricoes2027/",
+      "acoes": [
+        {
+          "rotulo": "Educação Infantil",
+          "url": "https://atlasedu.com.br/sismat//modules/campaigns/dUJ1SExkQVZUNk01TlNrUnQwMnc5cWdMSnpjK25zVUppRGNrdVlLNmRmMktHcUVF/register?internalAccess=true"
+        },
+        {
+          "rotulo": "Fundamental | Anos Iniciais",
+          "url": "https://atlasedu.com.br/sismat/modules/campaigns/dUJ1SExkQVZUNk01TlNrUnQwMnc5cWdMSmpkNTUwY2RNNUUzbXBDd2wxRjdwSUt5/register?internalAccess=true"
+        },
+        {
+          "rotulo": "Fundamental | Anos Finais",
+          "url": "https://atlasedu.com.br/sismat/modules/campaigns/dUJ1SExkQVZUNk01TlNrUnQwMnc5cWdMSmpsOVI1NEI3ZFhUYVVKTS9ndjJEUGRt/register?internalAccess=true"
+        },
+        {
+          "rotulo": "Ensino Médio",
+          "url": "https://atlasedu.com.br/sismat/modules/campaigns/dUJ1SExkQVZUNk01TlNrUnQwMnc5cWdMSmppODdPZUQrVzUxZW1GZTlPbGEvVWxG/register?internalAccess=true"
+        },
+        {
+          "rotulo": "Turma Militar",
+          "url": "https://atlasedu.com.br/sismat/modules/campaigns/dUJ1SExkQVZUNk01TlNrUnQwMnc5cWdMSmppODdPZUQrVzUxZW1GZTlPbGEvVWxG/register?internalAccess=true"
+        },
+        {
+          "rotulo": "Acesse o Edital",
+          "url": "https://colegiomotivo.com.br/wp-content/uploads/2026/08/Edital_do_Programa_de_bolsas_do_Motivo_2027.pdf"
+        }
+      ],
+      "edital_local": "assets/campanha-2027/edital-do-programa-de-bolsas-do-motivo-2027-9214485.pdf"
+    }
+  },
+  "midias_externas": [
+    {
+      "pagina": "https://colegiomotivo.com.br/",
+      "urls": [
+        "https://www.youtube.com/embed/KgkhDjRhKvo",
+        "https://www.youtube.com/embed/MLoJYPde5B8",
+        "https://www.youtube.com/embed/fGAOCrlYkJ0",
+        "https://www.youtube.com/embed/iEcKHqzv2fw",
+        "https://www.youtube.com/embed/52dLuKwRrW0"
+      ]
+    },
+    {
+      "pagina": "https://colegiomotivo.com.br/unidade/boa-viagem/",
+      "urls": [
+        "https://colegiomotivo.com.br/wp-content/themes/hello-elementor-child/tour/boaviagem/index.htm"
+      ]
+    },
+    {
+      "pagina": "https://colegiomotivo.com.br/unidade/caruaru/",
+      "urls": [
+        "https://colegiomotivo.com.br/wp-content/themes/hello-elementor-child/tour/caruaru/index.htm"
+      ]
+    },
+    {
+      "pagina": "https://colegiomotivo.com.br/unidade/casa-forte/",
+      "urls": [
+        "https://colegiomotivo.com.br/wp-content/themes/hello-elementor-child/tour/casaforte/index.htm"
+      ]
+    },
+    {
+      "pagina": "https://colegiomotivo.com.br/unidade/petrolina/",
+      "urls": [
+        "https://colegiomotivo.com.br/wp-content/themes/hello-elementor-child/tour/petrolina/index.htm"
+      ]
+    }
+  ],
+  "paginas": [
+    {
+      "titulo": "Home - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/"
+    },
+    {
+      "titulo": "Fale Conosco - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/contato/fale-conosco/"
+    },
+    {
+      "titulo": "Estude no Motivo - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/estude-no-motivo/"
+    },
+    {
+      "titulo": "Portas Abertas | Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/inscricoes2027/"
+    },
+    {
+      "titulo": "Conheça o Motivo - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/quem-somos/conheca-o-motivo/"
+    },
+    {
+      "titulo": "Nossa História - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/quem-somos/nossa-historia/"
+    },
+    {
+      "titulo": "Nosso Time - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/quem-somos/nosso-time/"
+    },
+    {
+      "titulo": "Proposta - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/quem-somos/proposta/"
+    },
+    {
+      "titulo": "Unidades - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/quem-somos/unidades/"
+    },
+    {
+      "titulo": "Ensino Bilíngue - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/saiba-mais/ensino-bilingue/"
+    },
+    {
+      "titulo": "Ensino Integral - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/saiba-mais/ensino-integral/"
+    },
+    {
+      "titulo": "Escolinhas - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/saiba-mais/escolinhas/"
+    },
+    {
+      "titulo": "Eventos - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/saiba-mais/eventos/"
+    },
+    {
+      "titulo": "LIV - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/saiba-mais/laboratorio-inteligencia-de-vida/"
+    },
+    {
+      "titulo": "Projetos Pedagógicos - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/saiba-mais/projetos-pedagogicos/"
+    },
+    {
+      "titulo": "Educação Infantil - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/segmentos/educacao-infantil/"
+    },
+    {
+      "titulo": "Ensino Fundamental Anos finais - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-finais/"
+    },
+    {
+      "titulo": "Ensino Fundamental Anos Iniciais - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/segmentos/ensino-fundamental-anos-iniciais/"
+    },
+    {
+      "titulo": "Ensino Médio - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/segmentos/ensino-medio/"
+    },
+    {
+      "titulo": "Turma Pré ITA/IME - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/segmentos/turma-pre-ita-ime/"
+    },
+    {
+      "titulo": "Boa Viagem - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/unidade/boa-viagem/"
+    },
+    {
+      "titulo": "Caruaru - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/unidade/caruaru/"
+    },
+    {
+      "titulo": "Casa Forte - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/unidade/casa-forte/"
+    },
+    {
+      "titulo": "Petrolina - Colégio Motivo",
+      "url": "https://colegiomotivo.com.br/unidade/petrolina/"
+    }
+  ]
+}
