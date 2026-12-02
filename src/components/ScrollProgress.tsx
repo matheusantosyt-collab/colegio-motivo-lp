@@ -8,7 +8,7 @@ export function ScrollProgress() {
     <motion.div
       aria-hidden="true"
       className="fixed inset-x-0 top-0 z-[60] h-[3px] origin-left"
-      style={{ scaleX, background: 'linear-gradient(90deg in oklch, var(--color-sky), var(--color-brand), var(--color-brand-strong))' }}
+      style={{ scaleX, background: 'linear-gradient(90deg in oklch, var(--color-brand), var(--color-brand-strong))' }}
     />
   )
 }

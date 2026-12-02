@@ -4,23 +4,18 @@ import { Reveal } from '../components/Reveal'
 import { PerspectiveGallery } from '../components/PerspectiveGallery'
 import { content } from '../content'
 
-// matiz do degradê de cada etapa (oklch)
-const hues = [50, 235, 272, 20, 300]
-
-const items = content.etapas.map((e, i) => ({
+const items = content.etapas.map((e) => ({
   ...e,
   id: e.nome,
   title: e.curto,
   image: e.imagem,
-  hue: hues[i % hues.length],
 }))
 
 export function Etapas() {
   return (
     <section
       id="etapas"
-      className="section relative overflow-hidden"
-      style={{ background: 'linear-gradient(180deg in oklch, var(--color-sky-top), var(--color-sky-bottom))' }}
+      className="section relative overflow-hidden bg-sand"
     >
       <SectionHeader
         eyebrow="Etapas de ensino"

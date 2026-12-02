@@ -17,7 +17,7 @@ export function Resultados() {
   return (
     <section
       className="section relative overflow-hidden text-white"
-      style={{ background: 'radial-gradient(80% 60% at 85% 30% in oklch, oklch(0.66 0.17 55 / 0.55), transparent), linear-gradient(180deg in oklch, var(--color-orange-top), var(--color-orange-bottom))' }}
+      style={{ background: 'radial-gradient(70% 55% at 85% 25% in oklch, oklch(0.69 0.17 50 / 0.14), transparent), linear-gradient(180deg in oklch, var(--color-navy-deep), var(--color-ink))' }}
     >
       <div
         className="pointer-events-none absolute -right-40 -bottom-40 size-[34rem] rounded-full border-[56px] border-white/10"
@@ -26,8 +26,8 @@ export function Resultados() {
       <div className="relative mx-auto max-w-6xl px-5 md:px-8">
         <div className="flex flex-wrap items-center justify-between gap-8">
           <Reveal className="max-w-2xl">
-            <p className="eyebrow text-white">Resultados</p>
-            <SplitText className="section-title mt-3 text-white" parts={[['Preparação que '], ['abre portas.', 'text-ink']]} />
+            <p className="eyebrow text-brand">Resultados</p>
+            <SplitText className="section-title mt-3 text-white" parts={[['Preparação que '], ['abre portas.', 'text-brand']]} />
           </Reveal>
           <OrbitBadge text="Excelência que dá resultado • 25 anos • " className="w-36 text-white md:w-44">
             <span className="grid place-items-center leading-none">

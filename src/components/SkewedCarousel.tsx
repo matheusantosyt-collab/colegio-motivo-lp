@@ -4,13 +4,8 @@ import { useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 
 type Item = { id: string; image: string }
 
-// degradês da marca, um por card
-const tints = [
-  'linear-gradient(200deg in oklch, oklch(0.62 0.17 46 / 0.55), oklch(0.21 0.07 272 / 0.92) 70%)',
-  'linear-gradient(200deg in oklch, oklch(0.72 0.11 235 / 0.55), oklch(0.21 0.07 272 / 0.92) 70%)',
-  'linear-gradient(200deg in oklch, oklch(0.55 0.2 20 / 0.5), oklch(0.21 0.07 272 / 0.92) 70%)',
-  'linear-gradient(200deg in oklch, oklch(0.5 0.15 290 / 0.55), oklch(0.21 0.07 272 / 0.92) 70%)',
-]
+// mesmo degradê azul-marinho em todos os cards (laranja fica só nas ações)
+const tint = 'linear-gradient(200deg in oklch, oklch(0.36 0.14 272 / 0.35), oklch(0.21 0.07 272 / 0.92) 70%)'
 
 /**
  * Carrossel inclinado: cards em paralelogramo (skew) com degradê da marca;
@@ -62,7 +57,7 @@ export function SkewedCarousel<T extends Item>({ items, label, renderContent }: 
                   loading="lazy"
                   className="absolute inset-0 size-full scale-125 skew-x-6 object-cover transition-transform duration-700 group-focus-within:skew-x-0 group-hover:scale-110 group-hover:skew-x-0"
                 />
-                <div className="absolute inset-0" style={{ background: tints[i % tints.length] }} />
+                <div className="absolute inset-0" style={{ background: tint }} />
                 <div className="absolute inset-0 flex skew-x-6 flex-col justify-end p-6 text-white transition-transform duration-500 group-focus-within:skew-x-0 group-hover:skew-x-0">
                   {renderContent(it)}
                 </div>

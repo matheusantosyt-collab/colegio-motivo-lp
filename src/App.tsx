@@ -25,10 +25,7 @@ const c = {
   ink: 'var(--color-ink)',
   white: 'white',
   sand: 'var(--color-sand)',
-  skyTop: 'var(--color-sky-top)',
-  skyBottom: 'var(--color-sky-bottom)',
-  orangeTop: 'var(--color-orange-top)',
-  orangeBottom: 'var(--color-orange-bottom)',
+  navyDeep: 'var(--color-navy-deep)',
 }
 
 function Page() {
@@ -43,15 +40,15 @@ function Page() {
         <Hero />
         <Facts />
         <Proposta />
-        <Blend from={c.cream} to={c.skyTop} />
+        <Blend from={c.cream} to={c.sand} size="sm" />
         <Etapas />
-        <Blend from={c.skyBottom} to={c.ink} />
+        <Blend from={c.sand} to={c.ink} />
         <Programas />
         <Blend from={c.ink} to={c.cream} />
         <Unidades />
-        <Blend from={c.cream} to={c.orangeTop} />
+        <Blend from={c.cream} to={c.navyDeep} />
         <Resultados />
-        <Blend from={c.orangeBottom} to={c.white} />
+        <Blend from={c.ink} to={c.white} />
         <Galeria />
         <Blend from={c.white} to={c.sand} size="sm" />
         <CtaFinal />
