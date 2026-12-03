@@ -245,12 +245,12 @@
   aspect-ratio: 1;
   border-radius: 50%;
   will-change: transform;
-  animation: ambient-drift 26s ease-in-out infinite alternate;
+  animation: ambient-drift 15s ease-in-out infinite alternate;
 }
 .ambient-a { left: -18vmax; top: -10vmax; background: radial-gradient(closest-side, var(--blob-a), transparent); }
-.ambient-b { right: -20vmax; top: 18vh; background: radial-gradient(closest-side, var(--blob-b), transparent); animation-duration: 31s; animation-delay: -8s; --dx: -14vmax; --dy: 10vmax; }
-.ambient-c { left: 20vw; bottom: -30vmax; background: radial-gradient(closest-side, var(--blob-c), transparent); animation-duration: 37s; animation-delay: -15s; --dx: 12vmax; --dy: -12vmax; }
-.ambient-d { right: 10vw; top: -26vmax; width: 44vmax; background: radial-gradient(closest-side, var(--blob-d), transparent); animation-duration: 23s; animation-delay: -4s; --dx: -10vmax; --dy: 14vmax; }
+.ambient-b { right: -20vmax; top: 18vh; background: radial-gradient(closest-side, var(--blob-b), transparent); animation-duration: 19s; animation-delay: -8s; --dx: -14vmax; --dy: 10vmax; }
+.ambient-c { left: 20vw; bottom: -30vmax; background: radial-gradient(closest-side, var(--blob-c), transparent); animation-duration: 23s; animation-delay: -15s; --dx: 12vmax; --dy: -12vmax; }
+.ambient-d { right: 10vw; top: -26vmax; width: 44vmax; background: radial-gradient(closest-side, var(--blob-d), transparent); animation-duration: 13s; animation-delay: -4s; --dx: -10vmax; --dy: 14vmax; }
 @keyframes ambient-drift {
   0% { transform: translate3d(0, 0, 0) scale(1); }
   50% { transform: translate3d(calc(var(--dx, 12vmax) * 0.6), calc(var(--dy, 8vmax) * 1.1), 0) scale(1.12); }

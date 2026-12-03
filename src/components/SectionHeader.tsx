@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import { motion } from 'motion/react'
 import { Reveal } from './Reveal'
 import { SplitText } from './SplitText'
 
@@ -22,11 +23,11 @@ export function SectionHeader({ eyebrow, parts, lead, index, aside }: Props) {
     <Reveal className="mx-auto max-w-6xl px-5 md:px-8">
       <div className="flex items-center gap-4 text-heading">
         <p className="eyebrow shrink-0 text-eyebrow">{eyebrow}</p>
-        <span aria-hidden="true" className="h-px flex-1 bg-gradient-to-r from-current to-transparent opacity-25" />
+        <motion.span aria-hidden="true" initial={{ scaleX: 0 }} whileInView={{ scaleX: 1 }} viewport={{ once: true }} transition={{ duration: 1.2, delay: 0.2, ease: [0.22, 1, 0.36, 1] }} className="h-px flex-1 origin-left bg-gradient-to-r from-current to-transparent opacity-25" />
         {index && (
-          <span aria-hidden="true" className="text-xs font-semibold tabular-nums opacity-50">
+          <motion.span aria-hidden="true" initial={{ opacity: 0, x: 12 }} whileInView={{ opacity: 0.5, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6, delay: 0.9 }} className="text-xs font-semibold tabular-nums">
             {index}
-          </span>
+          </motion.span>
         )}
       </div>
       <div className="mt-4 flex flex-wrap items-end justify-between gap-x-10 gap-y-5">

@@ -1,4 +1,5 @@
-import { motion } from 'motion/react'
+import { motion, useScroll, useTransform } from 'motion/react'
+import { useRef } from 'react'
 import { ArrowUpRight } from 'lucide-react'
 import { Counter } from '../components/Counter'
 import { GlowCard } from '../components/GlowCard'
@@ -15,28 +16,36 @@ const itens = [
 ]
 
 const enter = (i: number) => ({
-  initial: { opacity: 0, y: 40, scale: 0.96 },
-  whileInView: { opacity: 1, y: 0, scale: 1 },
+  // vira de baixo para cima em 3D, um após o outro
+  initial: { opacity: 0, y: 80, rotateX: -28, scale: 0.9, filter: 'blur(8px)' },
+  whileInView: { opacity: 1, y: 0, rotateX: 0, scale: 1, filter: 'blur(0px)' },
   viewport: { once: true, margin: '-60px' },
-  transition: { type: 'spring' as const, stiffness: 150, damping: 20, delay: i * 0.08 },
+  style: { transformPerspective: 1200, transformOrigin: '50% 100%' },
+  transition: { type: 'spring' as const, stiffness: 120, damping: 18, delay: i * 0.12, filter: { duration: 0.6, delay: i * 0.12 } },
 })
 
 export function Resultados() {
+  const ref = useRef<HTMLElement>(null)
+  const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] })
+  // palavra de fundo desliza na horizontal e a foto faz paralaxe com a rolagem
+  const wordX = useTransform(scrollYProgress, [0, 1], ['-38%', '-62%'])
+  const photoY = useTransform(scrollYProgress, [0, 1], ['-8%', '8%'])
   return (
-    <section className="theme-dark section relative overflow-hidden bg-resultados text-white">
+    <section ref={ref} className="theme-dark section relative overflow-hidden bg-resultados text-white">
       {/* palavra gigante de fundo, recortada pela seção */}
-      <p
+      <motion.p
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-[0.18em] left-1/2 -translate-x-1/2 text-[min(22vw,20rem)] leading-none font-extrabold tracking-[-0.05em] whitespace-nowrap text-white/[0.035] select-none"
+        style={{ x: wordX }}
+        className="pointer-events-none absolute -bottom-[0.18em] left-1/2 text-[min(22vw,20rem)] leading-none font-extrabold tracking-[-0.05em] whitespace-nowrap text-white/[0.035] select-none"
       >
         preparação
-      </p>
+      </motion.p>
       <div className="relative mx-auto max-w-6xl px-5 md:px-8">
         <div className="flex flex-wrap items-end justify-between gap-8">
           <Reveal className="max-w-2xl">
             <div className="flex items-center gap-4">
               <p className="eyebrow text-brand">Resultados</p>
-              <span aria-hidden="true" className="h-px w-24 bg-gradient-to-r from-white/30 to-transparent" />
+              <motion.span aria-hidden="true" initial={{ scaleX: 0 }} whileInView={{ scaleX: 1 }} viewport={{ once: true }} transition={{ duration: 1.2, delay: 0.2, ease: [0.22, 1, 0.36, 1] }} className="h-px w-24 origin-left bg-gradient-to-r from-white/30 to-transparent" />
               <span aria-hidden="true" className="text-xs font-semibold tabular-nums opacity-50">
                 05
               </span>
@@ -55,11 +64,13 @@ export function Resultados() {
         <div className="mt-8 grid gap-3 sm:grid-cols-2 md:mt-12 lg:grid-cols-4">
           <motion.div {...enter(0)} className="sm:col-span-2 lg:row-span-2">
             <GlowCard className="h-full" innerClassName="min-h-[22rem]">
-              <img
-                src="assets/segmentos/turma-pre-ita-ime/pre-ita-card.webp"
-                alt="Estudantes da turma Pré-ITA/IME"
-                className="absolute inset-0 -z-20 size-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-105"
-              />
+              <motion.div style={{ y: photoY }} className="absolute -inset-y-[10%] inset-x-0 -z-20">
+                <img
+                  src="assets/segmentos/turma-pre-ita-ime/pre-ita-card.webp"
+                  alt="Estudantes da turma Pré-ITA/IME"
+                  className="size-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-105"
+                />
+              </motion.div>
               <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/55 to-ink/0" />
               <div className="flex h-full min-h-[22rem] flex-col justify-between p-6 md:p-8">
                 <span className="self-start rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-semibold tracking-[0.14em] uppercase backdrop-blur">
