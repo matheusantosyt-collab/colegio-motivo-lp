@@ -10,6 +10,7 @@ export function Unidades() {
   return (
     <section id="unidades" className="section overflow-hidden bg-unidades">
       <SectionHeader
+        index="04"
         eyebrow="Nossas unidades"
         parts={[['Perto de você em '], ['Recife, Caruaru e Petrolina.', 'text-accent']]}
         lead="Arraste os cards e faça o tour virtual para conhecer os espaços antes da visita."

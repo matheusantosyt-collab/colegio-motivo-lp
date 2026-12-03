@@ -14,6 +14,7 @@ export function Galeria() {
   return (
     <section className="section overflow-hidden bg-galeria">
       <SectionHeader
+        index="06"
         eyebrow="Vida no Motivo"
         parts={[['Um pouco do nosso '], ['dia a dia.', 'text-accent']]}
         lead="Escolinhas, projetos, eventos e o dia a dia em sala. Arraste, clique nas laterais ou use as setas."

@@ -132,12 +132,9 @@
   .bg-unidades { background: radial-gradient(35% 30% at 0% 50% in oklab, var(--glow-cool), transparent), radial-gradient(30% 25% at 100% 55% in oklab, var(--glow-warm), transparent); }
   .bg-resultados { background: radial-gradient(35% 30% at 100% 50% in oklab, var(--glow-cool), transparent), radial-gradient(35% 28% at 0% 45% in oklab, var(--glow-warm), transparent); }
   .bg-galeria { background: radial-gradient(40% 32% at 50% 50% in oklab, var(--glow-cool), transparent), radial-gradient(28% 22% at 100% 40% in oklab, var(--glow-warm), transparent); }
-  [data-theme='light'] .bg-proposta { background: radial-gradient(45% 60% at 100% 10% in oklab, oklch(0.69 0.17 50 / 0.09), transparent), linear-gradient(180deg in oklab, var(--color-cream), var(--color-sand)); }
-  [data-theme='light'] .bg-etapas { background: radial-gradient(50% 45% at 0% 20% in oklab, oklch(0.69 0.17 50 / 0.08), transparent), radial-gradient(60% 50% at 100% 60% in oklab, oklch(0.45 0.15 272 / 0.16), transparent), linear-gradient(180deg in oklab, var(--color-sand), var(--color-mist-deep)); }
-  [data-theme='light'] .bg-unidades { background: var(--color-cream); }
+  /* no claro, as seções claras são transparentes: o fundo vivo (Ambient) aparece por trás */
+  [data-theme='light'] :is(.bg-proposta, .bg-etapas, .bg-unidades, .bg-galeria, .bg-cta) { background: transparent; }
   [data-theme='light'] .bg-resultados { background: radial-gradient(70% 55% at 85% 25% in oklab, oklch(0.69 0.17 50 / 0.14), transparent), linear-gradient(180deg in oklab, var(--color-navy-deep), var(--color-ink)); }
-  [data-theme='light'] .bg-galeria { background: white; }
-  [data-theme='light'] .bg-cta { background: var(--color-sand); }
   /* transições em degradê entre seções: só existem no tema claro */
   .blend { display: none; }
   [data-theme='light'] .blend { display: block; }
@@ -225,3 +222,67 @@
   animation-play-state: paused !important;
 }
 
+
+/* ── Fundo ambiente (Ambient.tsx) ──────────────────────────────────────
+   Manchas = degradês radiais já suaves (sem filtro blur: só transform anima, barato). */
+:root {
+  --blob-a: oklch(0.45 0.16 272 / 0.55);
+  --blob-b: oklch(0.6 0.17 45 / 0.28);
+  --blob-c: oklch(0.38 0.13 262 / 0.5);
+  --blob-d: oklch(0.55 0.15 290 / 0.25);
+  --dots: oklch(1 0 0 / 0.07);
+}
+[data-theme='light'] {
+  --blob-a: oklch(0.82 0.08 272 / 0.75);
+  --blob-b: oklch(0.86 0.09 55 / 0.7);
+  --blob-c: oklch(0.88 0.06 240 / 0.7);
+  --blob-d: oklch(0.9 0.06 30 / 0.55);
+  --dots: oklch(0.36 0.14 272 / 0.11);
+}
+.ambient-blob {
+  position: absolute;
+  width: 62vmax;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  will-change: transform;
+  animation: ambient-drift 26s ease-in-out infinite alternate;
+}
+.ambient-a { left: -18vmax; top: -10vmax; background: radial-gradient(closest-side, var(--blob-a), transparent); }
+.ambient-b { right: -20vmax; top: 18vh; background: radial-gradient(closest-side, var(--blob-b), transparent); animation-duration: 31s; animation-delay: -8s; --dx: -14vmax; --dy: 10vmax; }
+.ambient-c { left: 20vw; bottom: -30vmax; background: radial-gradient(closest-side, var(--blob-c), transparent); animation-duration: 37s; animation-delay: -15s; --dx: 12vmax; --dy: -12vmax; }
+.ambient-d { right: 10vw; top: -26vmax; width: 44vmax; background: radial-gradient(closest-side, var(--blob-d), transparent); animation-duration: 23s; animation-delay: -4s; --dx: -10vmax; --dy: 14vmax; }
+@keyframes ambient-drift {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(calc(var(--dx, 12vmax) * 0.6), calc(var(--dy, 8vmax) * 1.1), 0) scale(1.12); }
+  100% { transform: translate3d(var(--dx, 12vmax), var(--dy, 8vmax), 0) scale(0.92); }
+}
+.ambient-dots {
+  background-image: radial-gradient(circle, var(--dots) 1.1px, transparent 1.6px);
+  background-size: 26px 26px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 20%, transparent 75%);
+}
+
+/* ── GlowCard ───────────────────────────────────────────────────────── */
+:root, .theme-dark {
+  --card-bg: oklch(0.27 0.08 272 / 0.72);
+  --card-light: oklch(0.69 0.17 50 / 0.18);
+  --card-edge: oklch(1 0 0 / 0.1);
+}
+[data-theme='light'] {
+  --card-bg: oklch(1 0 0 / 0.72);
+  --card-light: oklch(0.69 0.17 50 / 0.14);
+  --card-edge: oklch(0.21 0.07 272 / 0.1);
+}
+[data-theme='light'] .theme-dark {
+  --card-bg: oklch(0.27 0.08 272 / 0.72);
+  --card-light: oklch(0.69 0.17 50 / 0.18);
+  --card-edge: oklch(1 0 0 / 0.1);
+}
+.glow-card {
+  background:
+    conic-gradient(from var(--angle) in oklch, transparent 0deg, var(--color-brand) 50deg, oklch(0.55 0.18 262) 110deg, transparent 160deg) border-box,
+    linear-gradient(var(--card-edge), var(--card-edge)) border-box;
+  animation: border-spin 7s linear infinite;
+  box-shadow: var(--card-shadow);
+}
+.glow-card:hover { animation-duration: 2.5s; }

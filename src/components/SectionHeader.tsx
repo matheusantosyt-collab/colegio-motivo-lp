@@ -6,29 +6,33 @@ type Props = {
   eyebrow: string
   parts: [string, string?][]
   lead?: ReactNode
-  align?: 'left' | 'center'
-  /** conteúdo opcional à direita (só no alinhamento à esquerda) */
+  /** número editorial da seção, ex.: "01" */
+  index?: string
+  /** conteúdo opcional à direita, no lugar do lead */
   aside?: ReactNode
 }
 
 /**
- * Cabeçalho padrão de seção: mesma escala, mesmo ritmo em toda a página.
- * eyebrow (12px) → título (section-title) → lead (16–18px).
+ * Cabeçalho padrão de seção, em duas linhas:
+ * 1) linha editorial — rótulo, fio que atravessa a coluna e o número da seção;
+ * 2) título à esquerda e apoio à direita (com fio laranja), alinhados pela base.
  */
-export function SectionHeader({ eyebrow, parts, lead, align = 'left', aside }: Props) {
-  const center = align === 'center'
+export function SectionHeader({ eyebrow, parts, lead, index, aside }: Props) {
   return (
-    <Reveal
-      className={`mx-auto flex max-w-6xl flex-wrap gap-x-10 gap-y-5 px-5 md:px-8 ${
-        center ? 'flex-col items-center text-center' : 'items-end justify-between'
-      }`}
-    >
-      <div className={center ? 'max-w-2xl' : 'max-w-[40rem]'}>
-        <p className={`eyebrow ${center ? 'justify-center' : ''} text-eyebrow`}>{eyebrow}</p>
-        <SplitText className={"section-title mt-3 text-heading"} parts={parts} />
-        {center && lead && <p className={"lead mx-auto mt-4 max-w-md text-fg"}>{lead}</p>}
+    <Reveal className="mx-auto max-w-6xl px-5 md:px-8">
+      <div className="flex items-center gap-4 text-heading">
+        <p className="eyebrow shrink-0 text-eyebrow">{eyebrow}</p>
+        <span aria-hidden="true" className="h-px flex-1 bg-gradient-to-r from-current to-transparent opacity-25" />
+        {index && (
+          <span aria-hidden="true" className="text-xs font-semibold tabular-nums opacity-50">
+            {index}
+          </span>
+        )}
       </div>
-      {!center && (aside ?? (lead && <p className={"lead max-w-sm text-fg"}>{lead}</p>))}
+      <div className="mt-4 flex flex-wrap items-end justify-between gap-x-10 gap-y-5">
+        <SplitText className="section-title max-w-[40rem] text-heading" parts={parts} />
+        {aside ?? (lead && <p className="lead max-w-sm border-l-2 border-brand pl-4 text-fg">{lead}</p>)}
+      </div>
     </Reveal>
   )
 }

@@ -13,6 +13,7 @@ export function Programas() {
       items={items}
       header={
         <SectionHeader
+          index="03"
           eyebrow="Programas"
           parts={[['Muito além da '], ['sala de aula.', 'text-accent']]}
           lead="Bilíngue, integral, escolinhas, LIV, eventos e projetos — role para conhecer cada um."

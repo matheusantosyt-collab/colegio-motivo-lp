@@ -36,6 +36,7 @@ export function Proposta() {
       items={pilares.map((p) => ({ title: p.title, image: p.image, text: p.text, kicker: p.tag }))}
       header={
         <SectionHeader
+          index="01"
           eyebrow="Por que o Motivo"
           parts={[['Há 25 anos acompanhando cada etapa, '], ['do primeiro dia ao vestibular.', 'text-accent']]}
           lead="Role para passar pelos pilares da escola."
