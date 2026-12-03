@@ -1,6 +1,5 @@
 import { SectionHeader } from '../components/SectionHeader'
-import { Reveal } from '../components/Reveal'
-import { ElasticGallery } from '../components/ElasticGallery'
+import { PhotoStory } from '../components/PhotoStory'
 
 // TODO(revisar): textos de apoio redigidos para a LP; validar com a coordenação pedagógica.
 const pilares = [
@@ -32,17 +31,16 @@ const pilares = [
 
 export function Proposta() {
   return (
-    <section
-      className="section bg-proposta"
-    >
-      <SectionHeader
-        eyebrow="Por que o Motivo"
-        parts={[['Há 25 anos acompanhando cada etapa, '], ['do primeiro dia ao vestibular.', 'text-accent']]}
-        lead="Passe o mouse ou toque nos painéis para conhecer os pilares da escola."
-      />
-      <Reveal delay={0.1} className="mx-auto mt-8 max-w-6xl px-5 md:mt-12 md:px-8">
-        <ElasticGallery items={pilares} />
-      </Reveal>
-    </section>
+    <PhotoStory
+      className="bg-proposta"
+      items={pilares.map((p) => ({ title: p.title, image: p.image, text: p.text, kicker: p.tag }))}
+      header={
+        <SectionHeader
+          eyebrow="Por que o Motivo"
+          parts={[['Há 25 anos acompanhando cada etapa, '], ['do primeiro dia ao vestibular.', 'text-accent']]}
+          lead="Role para passar pelos pilares da escola."
+        />
+      }
+    />
   )
 }

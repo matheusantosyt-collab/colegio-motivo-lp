@@ -1,9 +1,8 @@
 import { fireEvent, render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { FanGallery } from './FanGallery'
-import { ElasticGallery } from './ElasticGallery'
+import { WarpCarousel, warpOffset } from './WarpCarousel'
+import { PhotoStory, storyIndex } from './PhotoStory'
 import { PerspectiveGallery } from './PerspectiveGallery'
-import { wheelPose } from './WorksWheel'
 import { SkewedCarousel } from './SkewedCarousel'
 
 const pilares = ['Acolhimento', 'Proposta', 'Protagonismo', 'Ética'].map((t) => ({
@@ -12,25 +11,42 @@ const pilares = ['Acolhimento', 'Proposta', 'Protagonismo', 'Ética'].map((t) =>
   image: `${t}.webp`,
 }))
 
-describe('FanGallery', () => {
-  it('mostra todas as fotos com legenda acessível', () => {
-    render(<FanGallery items={[{ src: 'a.webp', legenda: 'Balé' }, { src: 'b.webp', legenda: 'Futsal' }, { src: 'c.webp', legenda: 'Xadrez' }]} />)
-    expect(screen.getByAltText('Balé')).toBeInTheDocument()
+describe('WarpCarousel', () => {
+  it('mostra todas as fotos e troca a legenda pelas setas (em anel)', async () => {
+    const user = userEvent.setup()
+    render(<WarpCarousel label="Vida" items={[{ src: 'a.webp', legenda: 'Balé' }, { src: 'b.webp', legenda: 'Futsal' }, { src: 'c.webp', legenda: 'Xadrez' }]} />)
     expect(screen.getAllByRole('img')).toHaveLength(3)
+    const legenda = () => screen.getByText((_, el) => el?.getAttribute('aria-live') === 'polite').textContent
+    expect(legenda()).toBe('Balé')
+    await user.click(screen.getByRole('button', { name: 'Foto anterior' }))
+    expect(legenda()).toBe('Xadrez') // dá a volta
+  })
+
+  it('warpOffset: distância circular mais curta', () => {
+    expect(warpOffset(0, 0, 6)).toBe(0)
+    expect(warpOffset(1, 0, 6)).toBe(1)
+    expect(warpOffset(5, 0, 6)).toBe(-1)
+    expect(warpOffset(0, 5, 6)).toBe(1)
   })
 })
 
-describe('ElasticGallery', () => {
-  it('abre o primeiro painel e troca ao clicar em outro', async () => {
+describe('PhotoStory', () => {
+
+  it('storyIndex: divide a rolagem em trechos iguais, um por foto', () => {
+    expect(storyIndex(0, 4)).toBe(0)
+    expect(storyIndex(0.26, 4)).toBe(1)
+    expect(storyIndex(0.74, 4)).toBe(2)
+    expect(storyIndex(1, 4)).toBe(3)
+  })
+
+  it('mostra a ficha da primeira foto e troca pelos segmentos', async () => {
+    window.scrollTo = vi.fn() as unknown as typeof window.scrollTo
     const user = userEvent.setup()
-    render(<ElasticGallery items={pilares} />)
-    const tabs = screen.getAllByRole('button')
-    expect(tabs[0].getAttribute('aria-expanded')).toBe('true')
-    expect(screen.getByText('Texto de Acolhimento')).toBeInTheDocument()
-    await user.click(tabs[2])
-    expect(tabs[2].getAttribute('aria-expanded')).toBe('true')
-    expect(tabs[0].getAttribute('aria-expanded')).toBe('false')
-    expect(screen.getByText('Texto de Protagonismo')).toBeInTheDocument()
+    render(<PhotoStory items={pilares} header={<h2>Pilares</h2>} />)
+    expect(screen.getByRole('heading', { name: 'Acolhimento', level: 3 })).toBeInTheDocument()
+    await user.click(screen.getByRole('button', { name: /03 — Protagonismo/ }))
+    expect(await screen.findByText('Texto de Protagonismo')).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Foto anterior' })).not.toBeDisabled()
   })
 })
 
@@ -55,30 +71,6 @@ describe('PerspectiveGallery', () => {
     setup()
     await user.click(screen.getByRole('button', { name: /Finais/ }))
     expect(screen.getByText('detalhe Finais')).toBeInTheDocument()
-  })
-})
-
-describe('wheelPose (works wheel)', () => {
-  it('fechado: cards em anel 2D ao redor do título', () => {
-    const p = wheelPose({ i: 0, n: 4, open: 0, turn: 0, ringR: 100, drumR: 200 })
-    expect(p.x).toBeCloseTo(0)
-    expect(p.y).toBeCloseTo(-100) // primeiro card no topo do anel
-    expect(p.rotateY).toBeCloseTo(0)
-  })
-
-  it('aberto: o card da vez fica de frente, no centro', () => {
-    const p = wheelPose({ i: 2, n: 4, open: 1, turn: 2, ringR: 100, drumR: 200 })
-    expect(p.x).toBeCloseTo(0)
-    expect(p.y).toBeCloseTo(0)
-    expect(p.rotateY).toBeCloseTo(0)
-    expect(p.z).toBeCloseTo(0)
-  })
-
-  it('aberto: o vizinho gira para o lado e recua', () => {
-    const p = wheelPose({ i: 1, n: 4, open: 1, turn: 0, ringR: 100, drumR: 200 })
-    expect(p.rotateY).toBeCloseTo(90)
-    expect(p.x).toBeCloseTo(200)
-    expect(p.z).toBeLessThan(0)
   })
 })
 

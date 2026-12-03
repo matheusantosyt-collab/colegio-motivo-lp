@@ -1,5 +1,5 @@
 import { SectionHeader } from '../components/SectionHeader'
-import { FanGallery } from '../components/FanGallery'
+import { WarpCarousel } from '../components/WarpCarousel'
 
 const fotos = [
   { src: 'assets/programas/escolinhas/ballet-e560033.webp', legenda: 'Balé nas Escolinhas' },
@@ -16,10 +16,10 @@ export function Galeria() {
       <SectionHeader
         eyebrow="Vida no Motivo"
         parts={[['Um pouco do nosso '], ['dia a dia.', 'text-accent']]}
-        lead="Escolinhas, projetos, eventos e o dia a dia em sala. Passe o mouse (ou toque) para abrir o leque."
+        lead="Escolinhas, projetos, eventos e o dia a dia em sala. Arraste, clique nas laterais ou use as setas."
       />
-      <div className="mt-8 px-5 pb-10 md:mt-12">
-        <FanGallery items={fotos} />
+      <div className="mt-8 md:mt-12">
+        <WarpCarousel label="Vida no Motivo" items={fotos} />
       </div>
     </section>
   )
