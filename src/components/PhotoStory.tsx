@@ -92,7 +92,7 @@ export function PhotoStory({ items, header, id, className = '' }: { items: Story
                 transition={{ duration: 0.35, ease }}
               >
                 <p className="text-sm font-semibold text-heading tabular-nums">
-                  Nº {pad(active + 1)}
+                  {pad(active + 1)} de {pad(n)}
                   {it.kicker && <span className="ml-2 font-medium text-fg">· {it.kicker}</span>}
                 </p>
                 <h3 className="mt-2 text-2xl text-heading md:mt-3 md:text-4xl">{it.title}</h3>
@@ -111,16 +111,16 @@ export function PhotoStory({ items, header, id, className = '' }: { items: Story
                     onClick={() => goTo(i)}
                     className="group h-6 flex-1"
                   >
-                    <span className={`block h-[3px] rounded-full transition-all duration-500 ${i === active ? 'bg-brand' : i < active ? 'bg-heading/50' : 'bg-heading/15 group-hover:bg-heading/35'}`} />
+                    <span className={`block rounded-full transition-all duration-500 ${i === active ? 'h-[6px] bg-brand ring-2 ring-brand/25' : i < active ? 'h-[3px] bg-heading/50' : 'h-[3px] bg-heading/15 group-hover:bg-heading/35'}`} />
                   </button>
                 ))}
               </div>
               {/* no celular os segmentos bastam (as setas ficariam sob o botão de telefone) */}
               <div className="hidden gap-1.5 md:flex">
-                <button type="button" aria-label="Foto anterior" disabled={active === 0} onClick={() => goTo(active - 1)} className="grid size-9 place-items-center rounded-full border border-heading/15 text-heading transition hover:bg-heading/10 disabled:opacity-30">
+                <button type="button" aria-label="Foto anterior" title={active === 0 ? 'Você já está na primeira foto' : undefined} disabled={active === 0} onClick={() => goTo(active - 1)} className="grid size-9 place-items-center rounded-full border border-heading/15 text-heading transition hover:bg-heading/10 disabled:opacity-30">
                   <ArrowUp className="size-4" strokeWidth={2.25} />
                 </button>
-                <button type="button" aria-label="Próxima foto" disabled={active === n - 1} onClick={() => goTo(active + 1)} className="grid size-9 place-items-center rounded-full border border-heading/15 text-heading transition hover:bg-heading/10 disabled:opacity-30">
+                <button type="button" aria-label="Próxima foto" title={active === n - 1 ? 'Esta é a última foto' : undefined} disabled={active === n - 1} onClick={() => goTo(active + 1)} className="grid size-9 place-items-center rounded-full border border-heading/15 text-heading transition hover:bg-heading/10 disabled:opacity-30">
                   <ArrowDown className="size-4" strokeWidth={2.25} />
                 </button>
               </div>

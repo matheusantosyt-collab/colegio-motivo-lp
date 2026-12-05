@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from 'motion/react'
-import { ChevronLeft, ChevronRight } from 'lucide-react'
+import { Check, ChevronLeft, ChevronRight } from 'lucide-react'
 import { useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 
 type Item = { id: string; title: string; image: string; hue?: number }
@@ -72,7 +72,7 @@ export function PerspectiveGallery<T extends Item>({ items, label, renderDetail 
               aria-pressed={on}
               onClick={() => go(i)}
               style={{ height: w.on * 1.25 }}
-              className="relative shrink-0 overflow-hidden rounded-inner bg-ink-raised shadow-xl shadow-ink/25 outline-none focus-visible:ring-4 focus-visible:ring-brand"
+              className={`relative shrink-0 overflow-hidden rounded-inner bg-ink-raised shadow-xl shadow-ink/25 outline-none focus-visible:ring-4 focus-visible:ring-brand ${on ? 'ring-[3px] ring-brand' : ''}`}
               animate={{
                 width: on ? w.on : w.off,
                 rotateY: on ? 0 : d < 0 ? Math.min(38, 18 + abs * 6) : -Math.min(38, 18 + abs * 6),
@@ -94,6 +94,12 @@ export function PerspectiveGallery<T extends Item>({ items, label, renderDetail 
               <span className="absolute top-3 left-3 text-[0.7rem] font-semibold text-white/90 tabular-nums">
                 0{i + 1}
               </span>
+              {/* selecionada: cor + borda + ✓ (não depende só da cor) */}
+              {on && (
+                <span aria-hidden="true" className="absolute top-2.5 right-2.5 grid size-7 place-items-center rounded-full bg-brand text-white shadow-md">
+                  <Check className="size-4" strokeWidth={3} />
+                </span>
+              )}
               <span
                 className={`absolute inset-x-3 bottom-3 text-left leading-tight font-semibold text-white transition-all duration-500 ${
                   on ? 'text-lg md:text-xl' : 'text-[0.7rem] md:text-sm'
@@ -124,6 +130,7 @@ export function PerspectiveGallery<T extends Item>({ items, label, renderDetail 
           <button
             type="button"
             aria-label="Anterior"
+            title={active === 0 ? 'Você já está na primeira etapa' : undefined}
             disabled={active === 0}
             onClick={() => go(active - 1)}
             className="hairline grid size-11 place-items-center rounded-full bg-white text-navy transition hover:bg-brand-strong hover:text-white disabled:opacity-35"
@@ -131,11 +138,12 @@ export function PerspectiveGallery<T extends Item>({ items, label, renderDetail 
             <ChevronLeft className="size-5" strokeWidth={2.25} />
           </button>
           <span className="text-sm font-semibold text-heading/80 tabular-nums">
-            0{active + 1} / 0{items.length}
+            {active + 1} de {items.length}
           </span>
           <button
             type="button"
             aria-label="Próxima"
+            title={active === items.length - 1 ? 'Esta é a última etapa' : undefined}
             disabled={active === items.length - 1}
             onClick={() => go(active + 1)}
             className="hairline grid size-11 place-items-center rounded-full bg-white text-navy transition hover:bg-brand-strong hover:text-white disabled:opacity-35"

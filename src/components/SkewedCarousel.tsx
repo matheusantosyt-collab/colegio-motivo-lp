@@ -67,10 +67,10 @@ export function SkewedCarousel<T extends Item>({ items, label, renderContent }: 
         </motion.ul>
       </div>
       <div className="mx-auto mt-6 flex max-w-6xl justify-end gap-2 px-5">
-        <button type="button" aria-label="Anterior" disabled={index === 0} onClick={() => go(index - 1)} className="hairline grid size-11 place-items-center rounded-full bg-white text-navy transition hover:bg-brand-strong hover:text-white disabled:opacity-35">
+        <button type="button" aria-label="Anterior" title={index === 0 ? 'Você já está no início' : undefined} disabled={index === 0} onClick={() => go(index - 1)} className="hairline grid size-11 place-items-center rounded-full bg-white text-navy transition hover:bg-brand-strong hover:text-white disabled:opacity-35">
           <ChevronLeft className="size-5" strokeWidth={2.25} />
         </button>
-        <button type="button" aria-label="Próxima" disabled={index >= max} onClick={() => go(index + 1)} className="hairline grid size-11 place-items-center rounded-full bg-white text-navy transition hover:bg-brand-strong hover:text-white disabled:opacity-35">
+        <button type="button" aria-label="Próxima" title={index >= max ? 'Você chegou ao fim da lista' : undefined} disabled={index >= max} onClick={() => go(index + 1)} className="hairline grid size-11 place-items-center rounded-full bg-white text-navy transition hover:bg-brand-strong hover:text-white disabled:opacity-35">
           <ChevronRight className="size-5" strokeWidth={2.25} />
         </button>
       </div>

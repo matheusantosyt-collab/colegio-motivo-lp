@@ -129,10 +129,14 @@ export function WarpCarousel({ items, label }: { items: WarpItem[]; label: strin
         <p className="min-w-40 text-center text-sm font-semibold text-heading" aria-live="polite">
           {items[active].legenda}
         </p>
+
         <button type="button" aria-label="Próxima foto" onClick={() => go(Math.round(pos.get()) + 1)} className="hairline grid size-11 place-items-center rounded-full bg-white text-navy transition hover:bg-brand-strong hover:text-white">
           <ChevronRight className="size-5" strokeWidth={2.25} />
         </button>
       </div>
+      <p className="mt-2 text-center text-xs font-semibold text-heading/60 tabular-nums" aria-hidden="true">
+        {active + 1} de {items.length}
+      </p>
     </div>
   )
 }
