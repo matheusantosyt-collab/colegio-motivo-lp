@@ -1,86 +1,44 @@
 @import 'tailwindcss';
 
+/* Tela única: um quadro de 100dvh, sem rolagem de página. Os painéis trocam no lugar. */
+
+/* telas baixas (notebooks): esconde textos secundários para tudo caber */
+@custom-variant tall (@media (min-height: 800px));
+
 @theme {
-  /* uma única família em todo o site; hierarquia só por peso e tamanho */
   --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
 
-  /* raios padrão: card externo e conteúdo interno (interno = externo − padding 8px) */
   --radius-card: 28px;
   --radius-inner: 20px;
 
-  /* Marca: laranja #EA721F + azul-marinho do logo rgb(40 55 135) */
+  /* Marca: laranja #EA721F + azul-marinho do logo */
   --color-brand: oklch(0.69 0.17 50);
   --color-brand-strong: oklch(0.54 0.17 40);
-  --color-brand-ink: oklch(0.55 0.17 42); /* laranja para texto em fundo claro: ≥4.5:1 */
   --color-brand-soft: oklch(0.93 0.05 60);
   --color-navy: oklch(0.36 0.14 272);
+  --color-navy-deep: oklch(0.29 0.11 272);
   --color-ink: oklch(0.21 0.07 272);
-  --color-ink-raised: oklch(0.27 0.08 272); /* superfícies elevadas no escuro */
-  --color-navy-deep: oklch(0.29 0.11 272); /* topo das seções escuras em degradê */
-
-  /* Regra 60/30/10 — escuro: 60% marinho · 30% claros (cards, fotos, texto) · 10% laranja
-                     claro:  60% papel/névoa · 30% marinho (hero, Programas, Resultados, CTA, rodapé) · 10% laranja
-     Laranja só em ações e pontos de atenção: botões, rótulos, números, ícones. */
-  /* neutros puxados para o azul-marinho do logo (matiz 272), não para o verde-amarelo */
-  --color-cream: oklch(0.985 0.004 272); /* papel: fundo base */
-  --color-sand: oklch(0.955 0.013 272); /* névoa: painéis e superfícies */
-  --color-mist-deep: oklch(0.87 0.045 272); /* fim do degradê claro, antes do marinho */
-  --color-text: oklch(0.44 0.008 260); /* #53565A */
+  --color-ink-raised: oklch(0.27 0.08 272);
+  --color-cream: oklch(0.985 0.004 272);
+  --color-sand: oklch(0.955 0.013 272);
+  --color-text: oklch(0.44 0.008 260);
 
   --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* ── Temas ─────────────────────────────────────────────────────────────
-   escuro (?tema=escuro): fundo marinho contínuo, na pegada do hero
-   claro (padrão): papel + névoa, seções escuras pontuais
-   As seções usam só estes tokens; nenhuma cor de fundo/texto fixa. */
-:root {
-  --page: var(--color-ink);
-  --fg: oklch(1 0 0 / 0.75);
-  --heading: oklch(1 0 0);
-  --accent: var(--color-brand);
-  --eyebrow: var(--color-brand);
-  --card-shadow: 0 30px 60px -24px oklch(0 0 0 / 0.5);
-  --glow-cool: oklch(0.4 0.15 272 / 0.45);
-  --glow-warm: oklch(0.69 0.17 50 / 0.12);
-}
-[data-theme='light'] {
-  --page: var(--color-cream);
-  --fg: var(--color-text);
-  --heading: var(--color-ink);
-  --accent: var(--color-navy);
-  --eyebrow: var(--color-brand-ink);
-  --card-shadow: 0 24px 48px -24px oklch(0.21 0.07 272 / 0.25);
-}
-
-/* trecho sempre escuro dentro do tema claro (ex.: Programas) */
-.theme-dark {
-  --fg: oklch(1 0 0 / 0.75);
-  --heading: oklch(1 0 0);
-  --accent: var(--color-brand);
-  --eyebrow: var(--color-brand);
-  --card-shadow: 0 30px 60px -24px oklch(0 0 0 / 0.5);
-  color: var(--fg);
-}
-
-@theme inline {
-  --color-page: var(--page);
-  --color-fg: var(--fg);
-  --color-heading: var(--heading);
-  --color-accent: var(--accent);
-  --color-eyebrow: var(--eyebrow);
-}
-
 @layer base {
-  html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 5rem;
+  html,
+  body,
+  #root {
+    height: 100%;
+    overflow: hidden; /* a página nunca rola */
+    overscroll-behavior: none;
   }
   body {
-    @apply bg-page font-sans text-fg antialiased;
+    @apply bg-ink font-sans text-white/75 antialiased;
   }
   h1, h2, h3 {
-    @apply font-bold text-ink;
+    @apply font-bold text-white;
     letter-spacing: -0.03em;
     text-wrap: balance;
   }
@@ -91,198 +49,93 @@
 }
 
 @layer components {
-  .btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[0.95rem] font-semibold transition duration-300;
-    transition-timing-function: var(--ease-out-soft);
-  }
   .btn-brand {
-    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[0.95rem] font-semibold transition duration-300 text-white;
-    background: linear-gradient(180deg in oklch, oklch(0.585 0.175 46), var(--color-brand-strong)); /* branco ≥4.5:1 */
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-[0.95rem] font-semibold text-white transition duration-300;
+    background: linear-gradient(180deg in oklch, oklch(0.585 0.175 46), var(--color-brand-strong));
     box-shadow: 0 1px 0 rgb(255 255 255 / 25%) inset, 0 10px 24px -10px oklch(0.62 0.18 45 / 70%);
   }
   .btn-brand:hover { @apply -translate-y-0.5; }
-  .btn-ghost-light {
-    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[0.95rem] font-semibold transition duration-300 text-white backdrop-blur-md;
-    background: rgb(255 255 255 / 10%);
-    border: 1px solid rgb(255 255 255 / 28%);
+  .btn-glass {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-[0.95rem] font-semibold text-white backdrop-blur-md transition duration-300;
+    background: rgb(255 255 255 / 8%);
+    border: 1px solid rgb(255 255 255 / 18%);
   }
-  .btn-ghost-light:hover { background: rgb(255 255 255 / 18%); }
-  .btn-navy { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[0.95rem] font-semibold transition duration-300 bg-navy text-white; }
-  .btn-navy:hover { @apply -translate-y-0.5; }
+  .btn-glass:hover { background: rgb(255 255 255 / 16%); }
 
   .eyebrow {
-    @apply inline-flex items-center gap-2 text-xs font-semibold tracking-[0.18em] uppercase;
+    @apply inline-flex items-center gap-2 text-[0.7rem] font-semibold tracking-[0.2em] text-brand uppercase;
   }
-  /* escala tipográfica: títulos de seção 32→52px, lead 16→18px */
-  .section-title {
-    @apply text-[clamp(2rem,2.6vw+1rem,3.25rem)] leading-[1.06];
-  }
-  /* títulos de destaque (hero e CTA final) */
-  .display-title {
-    @apply text-[clamp(2.25rem,4.4vw,3.75rem)] leading-[1.02] font-extrabold;
+  /* títulos dos painéis: escalam pela altura da tela, para tudo caber sem rolar */
+  .panel-title {
+    font-size: clamp(1.75rem, min(4.6vh, 3.2vw), 3.4rem);
+    @apply leading-[1.04] font-extrabold;
     letter-spacing: -0.035em;
   }
-  /* ritmo vertical único para todas as seções */
-  .section { @apply py-16 md:py-24; }
-  /* card de conteúdo claro padrão */
-  .card { @apply rounded-card bg-white p-6 text-text md:p-7; box-shadow: var(--card-shadow); border: 1px solid rgb(0 0 0 / 8%); }
-  /* fundos por seção — escuro: brilhos longe das bordas (sem emenda); claro: degradês */
-  .bg-proposta { background: radial-gradient(35% 30% at 0% 55% in oklab, var(--glow-cool), transparent), radial-gradient(30% 25% at 100% 35% in oklab, var(--glow-warm), transparent); }
-  .bg-etapas { background: radial-gradient(35% 30% at 100% 45% in oklab, var(--glow-cool), transparent), radial-gradient(28% 22% at 0% 60% in oklab, var(--glow-warm), transparent); }
-  .bg-unidades { background: radial-gradient(35% 30% at 0% 50% in oklab, var(--glow-cool), transparent), radial-gradient(30% 25% at 100% 55% in oklab, var(--glow-warm), transparent); }
-  .bg-resultados { background: radial-gradient(35% 30% at 100% 50% in oklab, var(--glow-cool), transparent), radial-gradient(35% 28% at 0% 45% in oklab, var(--glow-warm), transparent); }
-  .bg-galeria { background: radial-gradient(40% 32% at 50% 50% in oklab, var(--glow-cool), transparent), radial-gradient(28% 22% at 100% 40% in oklab, var(--glow-warm), transparent); }
-  /* no claro, as seções claras são transparentes: o fundo vivo (Ambient) aparece por trás */
-  [data-theme='light'] :is(.bg-proposta, .bg-etapas, .bg-unidades, .bg-galeria, .bg-cta) { background: transparent; }
-  [data-theme='light'] .bg-resultados { background: radial-gradient(70% 55% at 85% 25% in oklab, oklch(0.69 0.17 50 / 0.14), transparent), linear-gradient(180deg in oklab, var(--color-navy-deep), var(--color-ink)); }
-  /* transições em degradê entre seções: só existem no tema claro */
-  .blend { display: none; }
-  [data-theme='light'] .blend { display: block; }
-
-  .story-head .section-title { font-size: clamp(1.75rem, 1.2vw + 1.1rem, 2.5rem); }
-  .story-head .lead { @apply text-base; }
-  .lead {
-    @apply text-base leading-relaxed md:text-lg;
+  .hero-title {
+    font-size: clamp(2.3rem, min(7.6vh, 6vw), 6.5rem);
+    @apply leading-[0.95] font-extrabold;
+    letter-spacing: -0.045em;
   }
-  .hairline { border: 1px solid rgb(0 0 0 / 10%); }
-  .hairline-light { border: 1px solid rgb(255 255 255 / 12%); }
-
-  /* Laterais suaves para carrosséis */
-  .edge-fade {
-    mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+  .glass {
+    @apply backdrop-blur-xl;
+    background: oklch(0.27 0.08 272 / 0.55);
+    border: 1px solid oklch(1 0 0 / 0.1);
   }
   .no-scrollbar { scrollbar-width: none; }
   .no-scrollbar::-webkit-scrollbar { display: none; }
-
-  /* Grão sutil */
-  .grain::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    opacity: 0.08;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  }
 }
 
-
-/* ---------- Motion kit ---------- */
-@keyframes marquee { to { transform: translateX(-100%); } }
-.marquee-track { animation: marquee linear infinite; }
-.marquee:hover .marquee-track { animation-play-state: paused; }
-
-@keyframes spin-slow { to { transform: rotate(360deg); } }
-.orbit-spin { animation: spin-slow 18s linear infinite; }
-
-@keyframes float-y {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-10px); }
+/* grão sutil por cima de tudo */
+.grain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.06;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
-.float-y { animation: float-y 5s ease-in-out infinite; }
 
-/* Borda em gradiente girando */
+/* fundo vivo: manchas da marca que derivam devagar */
+.blob {
+  position: absolute;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  will-change: transform;
+  animation: drift 16s ease-in-out infinite alternate;
+}
+@keyframes drift {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(calc(var(--dx, 10vmax) * 0.6), calc(var(--dy, 6vmax) * 1.1), 0) scale(1.12); }
+  100% { transform: translate3d(var(--dx, 10vmax), var(--dy, 6vmax), 0) scale(0.92); }
+}
+
+/* borda em degradê girando (cards de destaque) */
 @property --angle {
   syntax: '<angle>';
   initial-value: 0deg;
   inherits: false;
 }
-@keyframes border-spin { to { --angle: 360deg; } }
-.border-glow {
+.glow-border {
+  border: 1px solid transparent;
   background:
-    linear-gradient(var(--color-ink), var(--color-ink)) padding-box,
-    conic-gradient(from var(--angle) in oklch, var(--color-brand), oklch(0.36 0.14 272), var(--color-ink), oklch(0.36 0.14 272), var(--color-brand)) border-box;
-  border: 2px solid transparent;
-  animation: border-spin 6s linear infinite;
+    linear-gradient(var(--color-ink-raised), var(--color-ink-raised)) padding-box,
+    conic-gradient(from var(--angle) in oklch, transparent 0deg, var(--color-brand) 50deg, oklch(0.55 0.18 262) 110deg, transparent 160deg) border-box,
+    linear-gradient(oklch(1 0 0 / 0.1), oklch(1 0 0 / 0.1)) border-box;
+  animation: spin-angle 7s linear infinite;
 }
+@keyframes spin-angle { to { --angle: 360deg; } }
 
-/* Brilho que atravessa o botão */
-.shine { position: relative; overflow: hidden; isolation: isolate; }
+.shine { position: relative; overflow: hidden; }
 .shine::after {
   content: '';
   position: absolute;
   inset: 0;
-  z-index: -1;
-  background: linear-gradient(110deg, transparent 35%, rgb(255 255 255 / 0.4) 50%, transparent 65%);
+  background: linear-gradient(110deg, transparent 35%, rgb(255 255 255 / 35%) 50%, transparent 65%);
   transform: translateX(-120%);
-  animation: shine 3.6s ease-in-out infinite;
+  animation: shine 4.5s ease-in-out infinite;
 }
-@keyframes shine {
-  0%, 55% { transform: translateX(-120%); }
-  80%, 100% { transform: translateX(120%); }
-}
+@keyframes shine { 0%, 60% { transform: translateX(-120%); } 100% { transform: translateX(120%); } }
 
-/* Texto vazado (contorno) */
-.text-outline {
-  color: transparent;
-  -webkit-text-stroke: 1.5px rgb(255 255 255 / 0.6);
-}
-
-/* Animações em loop pausadas enquanto fora da tela (ver pauseOffscreen.ts) */
-.offscreen, .offscreen *, .offscreen::after, .offscreen *::after {
-  animation-play-state: paused !important;
-}
-
-
-/* ── Fundo ambiente (Ambient.tsx) ──────────────────────────────────────
-   Manchas = degradês radiais já suaves (sem filtro blur: só transform anima, barato). */
-:root {
-  --blob-a: oklch(0.45 0.16 272 / 0.55);
-  --blob-b: oklch(0.6 0.17 45 / 0.28);
-  --blob-c: oklch(0.38 0.13 262 / 0.5);
-  --blob-d: oklch(0.55 0.15 290 / 0.25);
-  --dots: oklch(1 0 0 / 0.07);
-}
-[data-theme='light'] {
-  --blob-a: oklch(0.82 0.08 272 / 0.75);
-  --blob-b: oklch(0.86 0.09 55 / 0.7);
-  --blob-c: oklch(0.88 0.06 240 / 0.7);
-  --blob-d: oklch(0.9 0.06 30 / 0.55);
-  --dots: oklch(0.36 0.14 272 / 0.11);
-}
-.ambient-blob {
-  position: absolute;
-  width: 62vmax;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  will-change: transform;
-  animation: ambient-drift 15s ease-in-out infinite alternate;
-}
-.ambient-a { left: -18vmax; top: -10vmax; background: radial-gradient(closest-side, var(--blob-a), transparent); }
-.ambient-b { right: -20vmax; top: 18vh; background: radial-gradient(closest-side, var(--blob-b), transparent); animation-duration: 19s; animation-delay: -8s; --dx: -14vmax; --dy: 10vmax; }
-.ambient-c { left: 20vw; bottom: -30vmax; background: radial-gradient(closest-side, var(--blob-c), transparent); animation-duration: 23s; animation-delay: -15s; --dx: 12vmax; --dy: -12vmax; }
-.ambient-d { right: 10vw; top: -26vmax; width: 44vmax; background: radial-gradient(closest-side, var(--blob-d), transparent); animation-duration: 13s; animation-delay: -4s; --dx: -10vmax; --dy: 14vmax; }
-@keyframes ambient-drift {
-  0% { transform: translate3d(0, 0, 0) scale(1); }
-  50% { transform: translate3d(calc(var(--dx, 12vmax) * 0.6), calc(var(--dy, 8vmax) * 1.1), 0) scale(1.12); }
-  100% { transform: translate3d(var(--dx, 12vmax), var(--dy, 8vmax), 0) scale(0.92); }
-}
-.ambient-dots {
-  background-image: radial-gradient(circle, var(--dots) 1.1px, transparent 1.6px);
-  background-size: 26px 26px;
-  mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 20%, transparent 75%);
-}
-
-/* ── GlowCard ───────────────────────────────────────────────────────── */
-:root, .theme-dark {
-  --card-bg: oklch(0.27 0.08 272 / 0.72);
-  --card-light: oklch(0.69 0.17 50 / 0.18);
-  --card-edge: oklch(1 0 0 / 0.1);
-}
-[data-theme='light'] {
-  --card-bg: oklch(1 0 0 / 0.72);
-  --card-light: oklch(0.69 0.17 50 / 0.14);
-  --card-edge: oklch(0.21 0.07 272 / 0.1);
-}
-[data-theme='light'] .theme-dark {
-  --card-bg: oklch(0.27 0.08 272 / 0.72);
-  --card-light: oklch(0.69 0.17 50 / 0.18);
-  --card-edge: oklch(1 0 0 / 0.1);
-}
-.glow-card {
-  background:
-    conic-gradient(from var(--angle) in oklch, transparent 0deg, var(--color-brand) 50deg, oklch(0.55 0.18 262) 110deg, transparent 160deg) border-box,
-    linear-gradient(var(--card-edge), var(--card-edge)) border-box;
-  animation: border-spin 7s linear infinite;
-  box-shadow: var(--card-shadow);
-}
-.glow-card:hover { animation-duration: 2.5s; }
+/* fio fino de borda (modal de inscrição) */
+.hairline { border: 1px solid rgb(0 0 0 / 10%); }
